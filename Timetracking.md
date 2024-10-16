@@ -11,9 +11,10 @@
 
 ### ISSUES
 
-|iid|title          |spent |total estimate|
-|---|---            |---   |---           |
-|1  |Weekly Standups|0h 00m|0h 00m        |
+|iid|title           |spent |total estimate|
+|---|---             |---   |---           |
+|2  |Project Proposal|0h 00m|0h 00m        |
+|1  |Weekly Standups |0h 00m|0h 00m        |
 
 ### MERGE REQUESTS
 
