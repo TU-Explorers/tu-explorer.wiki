@@ -2,16 +2,16 @@
 
 |Week   |Josef Rabmer<br>@11911128|Alexander Martin Karl Stromberger<br>@11915290|Alex Ploner<br>@12024704|Leonhard Ender<br>@12027408|Ilija Kulic<br>@12433704|
 |---    |---                      |---                                           |---                     |---                        |---                     |
-|2024-42|1h 45m                   |0h 45m                                        |0h 45m                  |1h 45m                     |1h 45m                  |
+|2024-42|1h 45m                   |0h 45m                                        |1h 45m                  |1h 45m                     |1h 45m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 6h 45m
+* **total spent**: 7h 45m
 
 * **Josef Rabmer @11911128**: 1h 45m
 * **Alexander Martin Karl Stromberger @11915290**: 0h 45m
-* **Alex Ploner @12024704**: 0h 45m
+* **Alex Ploner @12024704**: 1h 45m
 * **Leonhard Ender @12027408**: 1h 45m
 * **Ilija Kulic @12433704**: 1h 45m
 
@@ -19,7 +19,7 @@
 
 |iid|title                  |spent |total estimate|
 |---|---                    |---   |---           |
-|4  |Internal Meetings      |3h 00m|0h 00m        |
+|4  |Internal Meetings      |4h 00m|0h 00m        |
 |3  |Management Reviews (MR)|0h 00m|0h 00m        |
 |2  |Project Proposal       |0h 00m|0h 00m        |
 |1  |Weekly Standups        |3h 45m|0h 00m        |
@@ -33,6 +33,7 @@
 
 |user                                       |date                   |type |iid|time  |
 |---                                        |---                    |---  |---|---   |
+|Alex Ploner @12024704                      |2024-10-16 11:10:55.919|Issue|4  |1h 00m|
 |Josef Rabmer @11911128                     |2024-10-16 11:10:20.867|Issue|4  |1h 00m|
 |Ilija Kulic @12433704                      |2024-10-16 11:10:18.959|Issue|4  |1h 00m|
 |Leonhard Ender @12027408                   |2024-10-16 11:10:13.107|Issue|4  |1h 00m|
