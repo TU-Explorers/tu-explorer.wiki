@@ -1,9 +1,11 @@
 ---
 title: Kickoff
 ---
+
 # Kickoff
 
 October 16th 2024
+
 Attendance: 
 | Matrikelnummer | Last Name | First Name | Email | 
 | -------- | -------- | -------- | ------- |
