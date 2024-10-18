@@ -1,1 +1,0 @@
-Describe the tech stack that we want to use based on the product and features we want to build
