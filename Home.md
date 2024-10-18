@@ -1,9 +1,9 @@
 # TODOs:
 
-- [ ] Define list of important [[Features]]
-- [ ] List [[Data Sources]] required for project and how to extract/use data
-- [ ] Write [[Project Proposal]]
-- [ ] Decide on [[Tech Stack]] that we want to use
+- [ ] Define list of important [[Features|docs/Features]]
+- [ ] List [[Data Sources|docs/Data-Sources]]]] required for project and how to extract/use data
+- [ ] Write [[Project Proposal|docs/Project-Proposal]]]]
+- [ ] Decide on [[Tech Stack|docs/Tech-Stack]]]] that we want to use
 
 # Time tracking
 You have to keep track of the time you spend on the project and its features or tasks.
