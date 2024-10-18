@@ -20,7 +20,7 @@
 
 |iid|title                       |spent |total estimate|
 |---|---                         |---   |---           |
-|8  |Documentation Setup         |0h 00m|0h 00m        |
+|8  |Wiki/Documentation Setup    |0h 00m|0h 00m        |
 |7  |Document Testing Strategy   |0h 00m|0h 00m        |
 |6  |Information Slider Prototype|0h 00m|0h 00m        |
 |5  |Floor Change UI Prototype   |0h 00m|0h 00m        |
