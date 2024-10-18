@@ -2,17 +2,17 @@
 
 |Week   |Josef Rabmer<br>@11911128|Alexander Martin Karl Stromberger<br>@11915290|Alex Ploner<br>@12024704|Leonhard Ender<br>@12027408|Marko Vranjes<br>@12402384|Ilija Kulic<br>@12433704|
 |---    |---                      |---                                           |---                     |---                        |---                       |---                     |
-|2024-42|1h 45m                   |0h 45m                                        |1h 45m                  |5h 45m                     |0h 45m                    |1h 45m                  |
+|2024-42|1h 45m                   |0h 45m                                        |1h 45m                  |6h 15m                     |0h 45m                    |1h 45m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 12h 30m
+* **total spent**: 13h 00m
 
 * **Josef Rabmer @11911128**: 1h 45m
 * **Alexander Martin Karl Stromberger @11915290**: 0h 45m
 * **Alex Ploner @12024704**: 1h 45m
-* **Leonhard Ender @12027408**: 5h 45m
+* **Leonhard Ender @12027408**: 6h 15m
 * **Marko Vranjes @12402384**: 0h 45m
 * **Ilija Kulic @12433704**: 1h 45m
 
@@ -21,7 +21,7 @@
 |iid|title                                |spent |total estimate|
 |---|---                                  |---   |---           |
 |9  |Project Management (SCRUM) Guidelines|0h 00m|0h 00m        |
-|8  |Wiki/Documentation Setup             |0h 00m|0h 00m        |
+|8  |Wiki/Documentation Setup             |0h 30m|0h 00m        |
 |7  |Document Testing Strategy            |0h 00m|0h 00m        |
 |6  |Information Slider Prototype         |0h 00m|0h 00m        |
 |5  |Floor Change UI Prototype            |0h 00m|0h 00m        |
@@ -39,6 +39,7 @@
 
 |user                                       |date                   |type |iid|time  |
 |---                                        |---                    |---  |---|---   |
+|Leonhard Ender @12027408                   |2024-10-18 18:19:56.974|Issue|8  |0h 30m|
 |Leonhard Ender @12027408                   |2024-10-18 17:23:19.432|Issue|2  |4h 00m|
 |Marko Vranjes @12402384                    |2024-10-18 12:40:07.968|Issue|1  |0h 45m|
 |Alex Ploner @12024704                      |2024-10-16 11:10:55.919|Issue|4  |1h 00m|
