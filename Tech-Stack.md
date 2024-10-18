@@ -18,5 +18,7 @@ We are using an existing **GeoServer** run by the TU Wien. It contains all of th
 # Database
 To store all the data that we will accumulate from different sources, we will use **MongoDB**. Because our data is mainly unstructured and includes room data, events, buildings and general geo-data among other things, a document database was our choice. Another advantage is MongoDB's native support of geo-spatial data. A link to the documentation can be found [here](https://www.mongodb.com/docs/).
 
+MongoDB also has connectors and plugins allowing our elastic search service to directly access the DB.
+
 # Search Service
 For a capable search solution, we will use **Elasticsearch**. It is an established leader in the field and the go-to tool for complex search. An overview of the project can be found [here](https://www.elastic.co/elasticsearch). 
