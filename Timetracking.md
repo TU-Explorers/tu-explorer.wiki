@@ -18,16 +18,17 @@
 
 ### ISSUES
 
-|iid|title                       |spent |total estimate|
-|---|---                         |---   |---           |
-|8  |Wiki/Documentation Setup    |0h 00m|0h 00m        |
-|7  |Document Testing Strategy   |0h 00m|0h 00m        |
-|6  |Information Slider Prototype|0h 00m|0h 00m        |
-|5  |Floor Change UI Prototype   |0h 00m|0h 00m        |
-|4  |Internal Meetings           |4h 00m|0h 00m        |
-|3  |Management Reviews (MR)     |0h 00m|0h 00m        |
-|2  |Project Proposal            |4h 00m|0h 00m        |
-|1  |Weekly Standups             |4h 30m|0h 00m        |
+|iid|title                                |spent |total estimate|
+|---|---                                  |---   |---           |
+|9  |Project Management (SCRUM) Guidelines|0h 00m|0h 00m        |
+|8  |Wiki/Documentation Setup             |0h 00m|0h 00m        |
+|7  |Document Testing Strategy            |0h 00m|0h 00m        |
+|6  |Information Slider Prototype         |0h 00m|0h 00m        |
+|5  |Floor Change UI Prototype            |0h 00m|0h 00m        |
+|4  |Internal Meetings                    |4h 00m|0h 00m        |
+|3  |Management Reviews (MR)              |0h 00m|0h 00m        |
+|2  |Project Proposal                     |4h 00m|0h 00m        |
+|1  |Weekly Standups                      |4h 30m|0h 00m        |
 
 ### MERGE REQUESTS
 
