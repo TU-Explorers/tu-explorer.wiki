@@ -18,12 +18,13 @@
 
 ### ISSUES
 
-|iid|title                  |spent |total estimate|
-|---|---                    |---   |---           |
-|4  |Internal Meetings      |4h 00m|0h 00m        |
-|3  |Management Reviews (MR)|0h 00m|0h 00m        |
-|2  |Project Proposal       |0h 00m|0h 00m        |
-|1  |Weekly Standups        |4h 30m|0h 00m        |
+|iid|title                    |spent |total estimate|
+|---|---                      |---   |---           |
+|5  |Floor Change UI Prototype|0h 00m|0h 00m        |
+|4  |Internal Meetings        |4h 00m|0h 00m        |
+|3  |Management Reviews (MR)  |0h 00m|0h 00m        |
+|2  |Project Proposal         |0h 00m|0h 00m        |
+|1  |Weekly Standups          |4h 30m|0h 00m        |
 
 ### MERGE REQUESTS
 
