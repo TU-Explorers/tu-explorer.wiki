@@ -1,3 +1,6 @@
+---
+title: 18-10 Project Proposal Meeting
+---
 # Project Proposal Meeting
 
 October 18th 2024
