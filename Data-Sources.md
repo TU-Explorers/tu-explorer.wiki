@@ -1,0 +1,1 @@
+We need to clearly define what data we are gonna use and how we are gonna get it. What data exactly are we getting from the Geo server ? Just map data or does it also have room data (what can be seen when clicking on it) What additional data are we gonna use ? Things like Personal Information of professors from tiss, maybe events and locations of HTU events
