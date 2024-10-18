@@ -1,3 +1,4 @@
 ---
-title: 21-10 Project Proposal Meeting 2
+title: 10/21 Project Proposal Meeting 2
 ---
+
