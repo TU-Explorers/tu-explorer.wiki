@@ -1,3 +1,9 @@
+# TODOs:
+
+- [ ] Define list of important [[Features]]
+- [ ] List [[Data Sources]] required for project and how to extract/use data
+- [ ] Write [[Project Proposal]]
+
 # Time tracking
 You have to keep track of the time you spend on the project and its features or tasks.
 In order to transparently do so, create tickets in the provided Gitlab project corresponding to the tasks you perform.
