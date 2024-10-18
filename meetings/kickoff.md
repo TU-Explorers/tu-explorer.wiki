@@ -1,6 +1,7 @@
 ---
-title: 16-10 Kickoff
+title: 10/16 Kickoff
 ---
+
 
 
 # Kickoff
