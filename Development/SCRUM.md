@@ -1,0 +1,1 @@
+This page documents how we implement SCRUM
