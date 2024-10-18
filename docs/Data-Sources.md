@@ -2,7 +2,8 @@ We need to clearly define what data we are gonna use and how we are gonna get it
 
 # Data Sources
 ## HTU Events
-**API**: https://events.htu.at/api
+**API**: `https://events.htu.at/api`
+
 **Returns**: JSON objects
 
 Sample request body in order to get array of events:
@@ -22,8 +23,70 @@ Sample request body to get detailed info about a particular event:
 * Begin date and time of event
 * address and geo coordinates of events
 
-Basically all information we need to display on our page we can get from their api.
+Basically all information we need for our page we can get from their api.
+
+**Other:** Also possible to get `.ics` file of events.
 
 
+## Mensa Menu
+**No API**: needs to be scraped
 
+**Page URL**: `https://www.mensen.at/`
+
+How to scrape:
+* set cookie as follows: `mensenExtLocation=52; Path=/; Domain=www.mensen.at; Expires=Wed, 16 Apr 2025 19:32:06 GMT;`
+    * where `mensenExtLocation` is the mensa.
+* Then make request to `https://www.mensen.at/`
+* Get fields of interest using css-path or xpath.
+
+
+## TISS
+### 1. Information of staff members
+
+**API**: `https://tiss.tuwien.ac.at/api/`
+
+**API documentation**: `https://tiss.tuwien.ac.at/api/dokumentation`
+
+#### Search by TISS id
+**Get user information by tiss id**: `https://tiss.tuwien.ac.at/api/person/v22/id/{:tiss_id}`
+
+Returns all information that can be found in the Business Card section of a specific person on TISS.
+
+Example for tiss id: `215561`
+
+#### Search by Name
+**Search by name**: `https://tiss.tuwien.ac.at/api/person/v22/psuche?q=weinhofer%20gerhard&max_treffer=50`
+
+Gets all information about the persons found.
+
+Returns the same information for the single persons as if they where searched by tiss id.
+
+
+### 2. Personal Calendar
+* Using iCal token
+* Must be manually added by user
+
+Sample of information contained for an entry:
+```yaml
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20241018T202446Z
+DTSTART;TZID=Europe/Vienna:20241002T130000
+DTEND;TZID=Europe/Vienna:20241002T150000
+SUMMARY:185.291 VU Formal Methods in Computer Science
+LOCATION:EI 5 Hochenegg HS
+CATEGORIES:COURSE
+DESCRIPTION:Lecture
+UID:20241106T210414Z-5042628@tiss.tuwien.ac.at
+END:VEVENT
+BEGIN:VEVENT
+```
+
+### 3. Room information
+
+TODO:
+
+## Geo Server
+
+TODO:
 
