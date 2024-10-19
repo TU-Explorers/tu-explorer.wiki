@@ -94,7 +94,7 @@ BEGIN:VEVENT
 
 ### 3. Room information
 
-**No API**: needst to be scraped
+**No API**: needs to be scraped
 
 **Page URL**: `https://tiss.tuwien.ac.at/events/selectRoom.xhtml`
 
