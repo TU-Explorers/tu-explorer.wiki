@@ -82,6 +82,15 @@ UID:20241106T210414Z-5042628@tiss.tuwien.ac.at
 END:VEVENT
 BEGIN:VEVENT
 ```
+### 3. Lecture information (if needed)
+**API**: https://tiss.tuwien.ac.at/api/course/{:courseNumber-Semester}
+
+**example**: https://tiss.tuwien.ac.at/api/course/011001-2019S
+
+**returns**: XML containing all information about lecture (in german and english).
+
+**Not contained**: Lecture dates and time
+
 
 ### 3. Room information
 
