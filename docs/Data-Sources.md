@@ -39,6 +39,7 @@ How to scrape:
 * Then make request to `https://www.mensen.at/`
 * Get fields of interest using css-path or xpath.
 
+**Other**: Information only in german.
 
 ## TISS
 ### 1. Information of staff members
