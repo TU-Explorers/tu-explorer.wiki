@@ -2,19 +2,19 @@
 
 |Week   |Josef Rabmer<br>@11911128|Alexander Martin Karl Stromberger<br>@11915290|Alex Ploner<br>@12024704|Leonhard Ender<br>@12027408|Marko Vranjes<br>@12402384|Ilija Kulic<br>@12433704|
 |---    |---                      |---                                           |---                     |---                        |---                       |---                     |
-|2024-42|7h 45m                   |4h 45m                                        |8h 45m                  |6h 15m                     |0h 45m                    |1h 45m                  |
+|2024-42|7h 45m                   |4h 45m                                        |8h 45m                  |6h 15m                     |0h 45m                    |4h 45m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 30h 00m
+* **total spent**: 33h 00m
 
 * **Josef Rabmer @11911128**: 7h 45m
 * **Alexander Martin Karl Stromberger @11915290**: 4h 45m
 * **Alex Ploner @12024704**: 8h 45m
 * **Leonhard Ender @12027408**: 6h 15m
 * **Marko Vranjes @12402384**: 0h 45m
-* **Ilija Kulic @12433704**: 1h 45m
+* **Ilija Kulic @12433704**: 4h 45m
 
 ### ISSUES
 
@@ -27,7 +27,7 @@
 |5  |Floor Change UI Prototype            |0h 00m |0h 00m        |
 |4  |Internal Meetings                    |4h 00m |0h 00m        |
 |3  |Management Reviews (MR)              |0h 00m |0h 00m        |
-|2  |Project Proposal                     |21h 00m|0h 00m        |
+|2  |Project Proposal                     |24h 00m|0h 00m        |
 |1  |Weekly Standups                      |4h 30m |0h 00m        |
 
 ### MERGE REQUESTS
@@ -39,6 +39,7 @@
 
 |user                                       |date                   |type |iid|time  |
 |---                                        |---                    |---  |---|---   |
+|Ilija Kulic @12433704                      |2024-10-19 15:25:38.984|Issue|2  |3h 00m|
 |Josef Rabmer @11911128                     |2024-10-19 00:05:33.144|Issue|2  |2h 00m|
 |Alex Ploner @12024704                      |2024-10-18 22:46:22.264|Issue|2  |3h 00m|
 |Josef Rabmer @11911128                     |2024-10-18 20:20:06.393|Issue|2  |4h 00m|
