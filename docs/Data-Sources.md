@@ -85,7 +85,7 @@ BEGIN:VEVENT
 ### 3. Lecture information (if needed)
 **API**: https://tiss.tuwien.ac.at/api/course/{:courseNumber-Semester}
 
-**example**: https://tiss.tuwien.ac.at/api/course/011001-2019S
+**example**: https://tiss.tuwien.ac.at/api/course/259605-2024W
 
 **returns**: XML containing all information about lecture (in german and english).
 
