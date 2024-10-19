@@ -94,8 +94,9 @@ BEGIN:VEVENT
 
 ### 3. Room information
 
-**No API** needst to be scraped
-**Page URL** `https://tiss.tuwien.ac.at/events/selectRoom.xhtml`
+**No API**: needst to be scraped
+
+**Page URL**: `https://tiss.tuwien.ac.at/events/selectRoom.xhtml`
 
 ## Geo Server
 
