@@ -2,6 +2,7 @@
 title: Architecture
 ---
 
+
 ```mermaid
 classDiagram
     class POIType{
@@ -78,6 +79,11 @@ classDiagram
 
 
 ```
+
+## Deployment Diagram (C4)
+WIP
+
+
 ```mermaid
 C4Deployment
 title TUW Navigator Deployment
