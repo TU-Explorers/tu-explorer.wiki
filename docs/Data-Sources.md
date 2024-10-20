@@ -104,7 +104,28 @@ BEGIN:VEVENT
 
 ## Geo Server
 
-TODO:
+**API**: `https://maps.tuwien.ac.at/geoserver/wms`
 
-`https://maps.tuwien.ac.at/geoserver/web/?9`
+**Documentation**: `https://maps.tuwien.ac.at/geoserver/web/`
+
+### 1. Get information about clicked point on map
+
+**Sample request**: `https://maps.tuwien.ac.at/geoserver/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&FORMAT=image%2Fpng&TRANSPARENT=true&QUERY_LAYERS=indrz%3Afloor_0_0&LAYERS=indrz%3Afloor_0_0&TILED=true&INFO_FORMAT=application%2Fjson&FEATURE_COUNT=50&I=50&J=50&CRS=EPSG%3A3857&STYLES=&WIDTH=101&HEIGHT=101&BBOX=1822259.5138954353%2C6139531.979749329%2C1822262.895585875%2C6139535.361439768`
+
+**Sample response**
+```json
+{"type":"FeatureCollection","features":[{"type":"Feature","id":"spaces_0_0.fid-16dac256_192a8f278e0_8d4","geometry":{"type":"MultiPolygon","coordinates":[[[[1822274.15,6139526.67],[1822262.07,6139520.29],[1822259.15,6139524.62],[1822253.44,6139535.48],[1822251.61,6139540.21],[1822263.69,6139546.59],[1822264.14,6139545.73],[1822264.98,6139546.17],[1822265.81,6139544.57],[1822264.98,6139544.13],[1822265.15,6139543.8],[1822266.16,6139544.33],[1822266.24,6139544.17],[1822266.31,6139544.21],[1822267.47,6139541.99],[1822267.41,6139541.95],[1822267.49,6139541.81],[1822266.48,6139541.28],[1822272.63,6139529.56],[1822272.83,6139529.67],[1822273.46,6139528.47],[1822273.26,6139528.37],[1822274.15,6139526.67],[1822274.15,6139526.67]]]]},"geometry_name":"geom","properties":{"id":1083482,"short_name":"EI 8 Pötzl HS","long_name":"allgemeine Funktionen und Räume","room_code":"CDEG08","wing":"CD","room_description":"EI 8 Pötzl HS","space_type_id":6,"capacity":137,"category_de":"allgemeine Funktionen und Räume","category_en":"allgemeine Funktionen und Räume","floor_num":0,"floor_name":"EG"},"bbox":[1822251.61,6139520.29,1822274.15,6139546.59]},{"type":"Feature","id":"cartolines_0_0.fid-16dac256_192a8f278e0_8d6","geometry":{"type":"MultiLineString","coordinates":[[[1822266.31,6139537.05],[1822257.46,6139532.37],[1822257.72,6139531.87],[1822266.57,6139536.55],[1822266.31,6139537.05]]]},"geometry_name":"geom","properties":{"id":66723494,"short_name":null},"bbox":[1822257.46,6139531.87,1822266.57,6139537.05]},{"type":"Feature","id":"cartolines_0_0.fid-16dac256_192a8f278e0_8e1","geometry":{"type":"MultiLineString","coordinates":[[[1822261.44,6139533.69],[1822260.79,6139533.35],[1822261.13,6139532.7],[1822261.78,6139533.04],[1822261.44,6139533.69]]]},"geometry_name":"geom","properties":{"id":66723470,"short_name":null},"bbox":[1822260.79,6139532.7,1822261.78,6139533.69]}],"totalFeatures":"unknown","numberReturned":3,"timeStamp":"2024-10-20T08:02:16.521Z","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:EPSG::3857"}},"bbox":[1822251.61,6139520.29,1822274.15,6139546.59]}
+```
+The response contains:
+* coordinates of MultiPolygon (the shape of the room)
+* properties about the room
+    * name of room
+    * room code
+    * capacity
+    * floor_num
+    * floor_name
+* bbox
+
+
+
 
