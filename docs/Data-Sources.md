@@ -154,3 +154,42 @@ Response contains:
 
 **Other**: `search_term` needs to be at least 4 characters long in order for the search to return a result.
 
+
+### 3. Get all rooms of TU (including elevators, bathrooms, ...)
+
+**Endpoint**: `http://maps.tuwien.ac.at/api/v1/space/?limit=5000000&offset=0`
+
+**Sample information for one room**:
+
+```json
+{"id": 1082244, "type": "Feature", "geometry":
+    {"type": "MultiPolygon", "coordinates": [...]},
+    "properties": {
+         "short_name": "Gang",
+         "long_name": "allgemeine Funktionen und Räume",
+         "name": "Gang", "floor_num": 1.0, "room_code": "AA0101",
+         "fk_building": null, "building_name": null,
+         "fk_building_floor": 1, "room_external_id": null,
+         "room_description": "Gang", "space_type": 44,
+         "floor_name": "01", "type_name": "Hallway",
+         "category_en": "allgemeine Funktionen und Räume",
+         "category_de": "allgemeine Funktionen und Räume",
+         "capacity": null, "wing": "AA", "id": 1082244,
+         "space_type_id": 44, "src_icon": "space"
+    }
+}
+```
+
+### 4. Other maybe helpful endpoints
+```json
+{
+    "users": "http://maps.tuwien.ac.at/api/v1/users/",
+    "groups": "http://maps.tuwien.ac.at/api/v1/groups/",
+    "floor": "http://maps.tuwien.ac.at/api/v1/floor/",
+    "campus": "http://maps.tuwien.ac.at/api/v1/campus/",
+    "buildings": "http://maps.tuwien.ac.at/api/v1/buildings/",
+    "space": "http://maps.tuwien.ac.at/api/v1/space/",
+    "wing": "http://maps.tuwien.ac.at/api/v1/wing/",
+    "orgcode": "http://maps.tuwien.ac.at/api/v1/orgcode/"
+}
+```
