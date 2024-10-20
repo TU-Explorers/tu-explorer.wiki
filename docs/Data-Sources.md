@@ -102,6 +102,44 @@ BEGIN:VEVENT
 
 **Page URL**: `https://tiss.tuwien.ac.at/events/selectRoom.xhtml`
 
+
+### 5. Room schedule
+
+**API**: `https://tiss.tuwien.ac.at/events/roomSchedule.xhtml`
+
+**Sample Request**:
+
+URL: `POST https://tiss.tuwien.ac.at/events/roomSchedule.xhtml`
+BODY:
+```
+jakarta.faces.partial.ajax=true&jakarta.faces.source=calendarForm%3Aschedule&jakarta.faces.partial.execute=calendarForm%3Aschedule&jakarta.faces.partial.render=calendarForm%3Aschedule&calendarForm%3Aschedule=calendarForm%3Aschedule&calendarForm%3Aschedule_event=true&calendarForm%3Aschedule_start=2024-10-13T22%3A00%3A00.000Z&calendarForm%3Aschedule_end=2024-10-20T22%3A00%3A00.000Z&calendarForm%3AscheduleDate_input=2024-10-20&calendarForm%3AselectBuildingLb=AA&calendarForm%3AselectRoomLb=ABL&calendarForm%3Aschedule_view=timeGridWeek&calendarForm_SUBMIT=1&jakarta.faces.ViewState=ZDQ1NTExNzUyMzMyNTQyZTAwMDAwMDA1&jakarta.faces.ClientWindow=5499
+```
+
+**Sample response**:
+Returns XML containing JSON
+```xml
+<?xml version="1.0" encoding="UTF-8"?><partial-response id="j_id__v_0"><changes><update id="calendarForm:schedule"><![CDATA[{"events":[{"allDay":false,"overlap":false,"start":"2024-10-14T00:00:00+02:00","end":"2024-10-14T14:00:00+02:00","classNames":"event_group","id":"5d948dbd-8712-43f4-ab1f-b9cf27ba549c","title":"253.G65 VU Spatial Design - Gruppe C 2"},{"allDay":false,"overlap":false,"start":"2024-10-14T09:00:00+02:00","end":"2024-10-14T14:00:00+02:00","classNames":"event_group","id":"5d9a2df5-618d-4ef4-b57e-d1f6d9358c4c","title":"253.G65 VU Spatial Design - Gruppe C 1"},{"allDay":false,"overlap":false,"start":"2024-10-14T14:00:00+02:00","end":"2024-10-14T19:00:00+02:00","classNames":"event_group","id":"b388b465-8c2b-405a-aa9f-b092829aae73","title":"253.G65 VU Spatial Design - Gruppe E 2"},{"allDay":false,"overlap":false,"start":"2024-10-14T14:00:00+02:00","end":"2024-10-14T19:00:00+02:00","classNames":"event_group","id":"91c1b3ca-20a5-41a3-9521-a2052badbe93","title":"253.G65 VU Spatial Design - Gruppe E 1"},{"allDay":false,"overlap":false,"start":"2024-10-14T19:00:00+02:00","end":"2024-10-14T22:00:00+02:00","classNames":"event_room_tu_learn","id":"4c669df5-57cf-4f7d-b687-5a31c4eee506","title":"roomTUlearn"},{"allDay":false,"overlap":false,"start":"2024-10-15T08:00:00+02:00","end":"2024-10-15T13:00:00+02:00","classNames":"event_room_tu_learn","id":"75e1f2e5-cc8b-4bc0-9865-f1f9ef5bb4f9","title":"roomTUlearn"},{"allDay":false,"overlap":false,"start":"2024-10-15T13:00:00+02:00","end":"2024-10-15T19:00:00+02:00","classNames":"event_course","id":"bbd665b8-af47-47df-b7c3-6d92709a843b","title":"264.219 VU Zeichnen und Visuelle Sprachen 1"},{"allDay":false,"overlap":false,"start":"2024-10-15T19:00:00+02:00","end":"2024-10-15T22:00:00+02:00","classNames":"event_room_tu_learn","id":"d6d1ac0b-985c-4178-9525-630fb4662b9d","title":"roomTUlearn"},{"allDay":false,"overlap":false,"start":"2024-10-16T08:00:00+02:00","end":"2024-10-16T13:00:00+02:00","classNames":"event_room_tu_learn","id":"d363731a-58ae-4a43-b4b0-f795768f9be9","title":"roomTUlearn"},{"allDay":false,"overlap":false,"start":"2024-10-16T13:00:00+02:00","end":"2024-10-16T19:00:00+02:00","classNames":"event_course","id":"ca2a1d6e-5d96-4155-90cd-d6b1189dfd01","title":"264.219 VU Zeichnen und Visuelle Sprachen 1"},{"allDay":false,"overlap":false,"start":"2024-10-16T19:00:00+02:00","end":"2024-10-16T22:00:00+02:00","classNames":"event_course","id":"5fb7c809-a37e-43cc-b3c6-0e8bbca870d1","title":"264.124 UE Freehand Drawing 1"},{"allDay":false,"overlap":false,"start":"2024-10-17T08:00:00+02:00","end":"2024-10-17T13:00:00+02:00","classNames":"event_room_tu_learn","id":"1dc27214-65ca-4ece-9551-ead73feb5e72","title":"roomTUlearn"},{"allDay":false,"overlap":false,"start":"2024-10-17T13:00:00+02:00","end":"2024-10-17T19:00:00+02:00","classNames":"event_course","id":"e6b54beb-b3cc-418e-9601-91e88f1f217f","title":"264.219 VU Zeichnen und Visuelle Sprachen 1"},{"allDay":false,"overlap":false,"start":"2024-10-17T19:00:00+02:00","end":"2024-10-17T22:00:00+02:00","classNames":"event_org","id":"ba1f7a24-fa88-494f-be37-859f89565008","title":"E080 Modellbauworkshop - alles ums Modell - How to Modell?"},{"allDay":false,"overlap":false,"start":"2024-10-18T08:00:00+02:00","end":"2024-10-18T22:00:00+02:00","classNames":"event_room_tu_learn","id":"02f696aa-889a-4c8c-8f39-401b71d19abf","title":"roomTUlearn"}]}]]></update><update id="j_id__v_0:jakarta.faces.ViewState:1"><![CDATA[ZDQ1NTExNzUyMzMyNTQyZTAwMDAwMDA1]]></update><update id="j_id__v_0:jakarta.faces.ClientWindow:1"><![CDATA[5499]]></update></changes></partial-response>
+```
+
+Sample of JSON object contained in XML response:
+```json
+{
+  "events": [
+      {
+        "allDay": false,
+        "overlap": false,
+        "start": "2024-10-14T00:00:00+02:00",
+        "end": "2024-10-14T14:00:00+02:00",
+        "classNames": "event_group",
+        "id": "5d948dbd-8712-43f4-ab1f-b9cf27ba549c",
+        "title": "253.G65VU Spatial Design - Gruppe C2"
+      },
+      ...
+  ]
+}
+```
+
+
 ## Geo Server
 
 **API**: `https://maps.tuwien.ac.at/geoserver/wms`
