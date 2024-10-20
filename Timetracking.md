@@ -2,16 +2,16 @@
 
 |Week   |Josef Rabmer<br>@11911128|Alexander Stromberger<br>@11915290|Alex Ploner<br>@12024704|Leonhard Ender<br>@12027408|Marko Vranjes<br>@12402384|Ilija Kulic<br>@12433704|
 |---    |---                      |---                               |---                     |---                        |---                       |---                     |
-|2024-42|7h 45m                   |5h 45m                            |10h 15m                 |6h 15m                     |0h 45m                    |4h 45m                  |
+|2024-42|7h 45m                   |5h 45m                            |12h 00m                 |6h 15m                     |0h 45m                    |4h 45m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 35h 30m
+* **total spent**: 37h 15m
 
 * **Josef Rabmer @11911128**: 7h 45m
 * **Alexander Stromberger @11915290**: 5h 45m
-* **Alex Ploner @12024704**: 10h 15m
+* **Alex Ploner @12024704**: 12h 00m
 * **Leonhard Ender @12027408**: 6h 15m
 * **Marko Vranjes @12402384**: 0h 45m
 * **Ilija Kulic @12433704**: 4h 45m
@@ -28,7 +28,7 @@
 |5  |Floor Change UI Prototype            |0h 00m |0h 00m        |
 |4  |Internal Meetings                    |4h 00m |0h 00m        |
 |3  |Management Reviews (MR)              |0h 00m |0h 00m        |
-|2  |Project Proposal                     |25h 30m|0h 00m        |
+|2  |Project Proposal                     |27h 15m|0h 00m        |
 |1  |Weekly Standups                      |4h 30m |0h 00m        |
 
 ### MERGE REQUESTS
@@ -40,6 +40,7 @@
 
 |user                           |date                   |type |iid|time  |
 |---                            |---                    |---  |---|---   |
+|Alex Ploner @12024704          |2024-10-20 11:45:20.577|Issue|2  |1h 45m|
 |Alex Ploner @12024704          |2024-10-19 19:25:09.846|Issue|2  |1h 30m|
 |Alexander Stromberger @11915290|2024-10-19 18:54:38.360|Issue|10 |1h 00m|
 |Ilija Kulic @12433704          |2024-10-19 15:25:38.984|Issue|2  |3h 00m|
