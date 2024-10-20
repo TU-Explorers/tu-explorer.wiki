@@ -105,6 +105,7 @@ BEGIN:VEVENT
 ## Geo Server
 
 **API**: `https://maps.tuwien.ac.at/geoserver/wms`
+**Other API**: `https://maps.tuwien.ac.at/api/v1/`
 
 **Documentation**: `https://maps.tuwien.ac.at/geoserver/web/`
 
