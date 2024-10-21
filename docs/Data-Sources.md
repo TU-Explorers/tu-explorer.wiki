@@ -110,6 +110,7 @@ BEGIN:VEVENT
 **Sample Request**:
 
 URL: `POST https://tiss.tuwien.ac.at/events/roomSchedule.xhtml`
+
 BODY:
 ```
 jakarta.faces.partial.ajax=true&jakarta.faces.source=calendarForm%3Aschedule&jakarta.faces.partial.execute=calendarForm%3Aschedule&jakarta.faces.partial.render=calendarForm%3Aschedule&calendarForm%3Aschedule=calendarForm%3Aschedule&calendarForm%3Aschedule_event=true&calendarForm%3Aschedule_start=2024-10-13T22%3A00%3A00.000Z&calendarForm%3Aschedule_end=2024-10-20T22%3A00%3A00.000Z&calendarForm%3AscheduleDate_input=2024-10-20&calendarForm%3AselectBuildingLb=AA&calendarForm%3AselectRoomLb=ABL&calendarForm%3Aschedule_view=timeGridWeek&calendarForm_SUBMIT=1&jakarta.faces.ViewState=ZDQ1NTExNzUyMzMyNTQyZTAwMDAwMDA1&jakarta.faces.ClientWindow=5499
@@ -138,7 +139,7 @@ Sample of JSON object contained in XML response:
   ]
 }
 ```
-
+**Other**: Could be possible that we need to make requests using puppeteer/playwright because endpoint checks if JS is supported and User-Agent.
 
 ## Geo Server
 
