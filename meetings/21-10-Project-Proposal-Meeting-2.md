@@ -1,8 +1,6 @@
 ---
 title: 10/21 Project Proposal Meeting 2
 ---
-# Project Proposal Meeting 2
-
 October 21st 2024
 
 Attendance: 
@@ -19,7 +17,7 @@ Attendance:
 ### We did:
 
 - Proofread (and extend) the project proposal
-- Vote on remaining tech stack decicions
+- Finalize remaining tech stack decisions
     - React as frontend framework
     - Quarkus (JavaEE) as backend framework
 - Create slides for project proposal meeting
