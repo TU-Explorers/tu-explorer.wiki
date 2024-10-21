@@ -3,17 +3,17 @@
 |Week   |Josef Rabmer<br>@11911128|Alexander Stromberger<br>@11915290|Alex Ploner<br>@12024704|Leonhard Ender<br>@12027408|Marko Vranjes<br>@12402384|Ilija Kulic<br>@12433704|
 |---    |---                      |---                               |---                     |---                        |---                       |---                     |
 |2024-42|7h 45m                   |5h 45m                            |12h 00m                 |6h 15m                     |0h 45m                    |4h 45m                  |
-|2024-43|0h 00m                   |0h 00m                            |0h 00m                  |0h 30m                     |3h 00m                    |0h 00m                  |
+|2024-43|3h 00m                   |3h 00m                            |0h 00m                  |3h 30m                     |3h 00m                    |0h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 40h 45m
+* **total spent**: 49h 45m
 
-* **Josef Rabmer @11911128**: 7h 45m
-* **Alexander Stromberger @11915290**: 5h 45m
+* **Josef Rabmer @11911128**: 10h 45m
+* **Alexander Stromberger @11915290**: 8h 45m
 * **Alex Ploner @12024704**: 12h 00m
-* **Leonhard Ender @12027408**: 6h 45m
+* **Leonhard Ender @12027408**: 9h 45m
 * **Marko Vranjes @12402384**: 3h 45m
 * **Ilija Kulic @12433704**: 4h 45m
 
@@ -29,7 +29,7 @@
 |5  |Floor Change UI Prototype            |0h 00m |0h 00m        |
 |4  |Internal Meetings                    |4h 00m |0h 00m        |
 |3  |Management Reviews (MR)              |0h 00m |0h 00m        |
-|2  |Project Proposal                     |30h 15m|0h 00m        |
+|2  |Project Proposal                     |39h 15m|0h 00m        |
 |1  |Weekly Standups                      |4h 30m |0h 00m        |
 
 ### MERGE REQUESTS
@@ -41,6 +41,9 @@
 
 |user                           |date                   |type |iid|time  |
 |---                            |---                    |---  |---|---   |
+|Josef Rabmer @11911128         |2024-10-21 19:00:40.221|Issue|2  |3h 00m|
+|Alexander Stromberger @11915290|2024-10-21 19:00:36.466|Issue|2  |3h 00m|
+|Leonhard Ender @12027408       |2024-10-21 19:00:30.888|Issue|2  |3h 00m|
 |Leonhard Ender @12027408       |2024-10-21 18:29:33.783|Issue|8  |0h 30m|
 |Marko Vranjes @12402384        |2024-10-21 14:29:15.119|Issue|2  |3h 00m|
 |Alex Ploner @12024704          |2024-10-20 11:45:20.577|Issue|2  |1h 45m|
