@@ -1,10 +1,10 @@
 ---
 title: 10/18 Project Proposal Meeting
 ---
-
 # Project Proposal Meeting
 
 October 18th 2024
+13:00 - 17:00
 
 Attendance: 
 | Matrikelnummer | Last Name | First Name | Email | 
@@ -19,10 +19,10 @@ Attendance:
 
 ### We did:
 
-- Lock down features and anti-features (see Proposal)
-- Decide on tech stack (see Proposal)
-    - Discussion on Java EE vs. Flask (or similar) in Backend:
+- Lock down features and anti-features (see [[Project Proposal|docs/Project-Proposal]])
+- Discuss tech stack
+    - Java EE vs. Flask (or similar) in Backend:
     More structured, better maintainability vs. quicker prototyping, lean design
     - MongoDB as database because it handles geo data well
 - Come up with initial architecture sketch (see [Architecture](/docs/architecture))
-- Distribute workload for proposal
+- Assign tasks for proposal
