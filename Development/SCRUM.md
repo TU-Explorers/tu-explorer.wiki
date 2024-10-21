@@ -1,6 +1,6 @@
 This page documents how we implement SCRUM
 
-see also [slides on TUWEL](https://tuwel.tuwien.ac.at/mod/resource/view.php?id=1776883)
+see also [slides on TUWEL](https://tuwel.tuwien.ac.at/mod/resource/view.php?id=1776883) and [Artifacts on TUWEL](https://tuwel.tuwien.ac.at/mod/page/view.php?id=199566)
 
 
 
