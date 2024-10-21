@@ -2,6 +2,7 @@
 title: 10/21 Project Proposal Meeting 2
 ---
 October 21st 2024
+16:00 - 19:00
 
 Attendance: 
 | Matrikelnummer | Last Name | First Name | Email | 
