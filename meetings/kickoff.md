@@ -4,9 +4,11 @@ title: 10/16 Kickoff
 
 
 
+
 # Kickoff
 
 October 16th 2024
+9:30 - 10:15
 
 Attendance: 
 | Matrikelnummer | Last Name | First Name | Email | 
