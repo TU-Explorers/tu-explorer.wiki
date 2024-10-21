@@ -1,5 +1,7 @@
 This page documents how we implement SCRUM
 
+see also [slides on TUWEL](https://tuwel.tuwien.ac.at/mod/resource/view.php?id=1776883)
+
 
 
 # Time tracking
