@@ -3,14 +3,14 @@
 |Week   |Josef Rabmer<br>@11911128|Alexander Stromberger<br>@11915290|Alex Ploner<br>@12024704|Leonhard Ender<br>@12027408|Marko Vranjes<br>@12402384|Ilija Kulic<br>@12433704|
 |---    |---                      |---                               |---                     |---                        |---                       |---                     |
 |2024-42|7h 45m                   |5h 45m                            |12h 00m                 |6h 15m                     |0h 45m                    |4h 45m                  |
-|2024-43|3h 00m                   |3h 00m                            |3h 00m                  |4h 30m                     |6h 00m                    |3h 00m                  |
+|2024-43|4h 00m                   |3h 00m                            |3h 00m                  |4h 30m                     |6h 00m                    |3h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 59h 45m
+* **total spent**: 60h 45m
 
-* **Josef Rabmer @11911128**: 10h 45m
+* **Josef Rabmer @11911128**: 11h 45m
 * **Alexander Stromberger @11915290**: 8h 45m
 * **Alex Ploner @12024704**: 15h 00m
 * **Leonhard Ender @12027408**: 10h 45m
@@ -21,6 +21,7 @@
 
 |iid|title                                |spent  |total estimate|
 |---|---                                  |---    |---           |
+|11 |Project Contract                     |0h 00m |0h 00m        |
 |10 |Web App Mockups                      |1h 00m |0h 00m        |
 |9  |Project Management (SCRUM) Guidelines|0h 00m |0h 00m        |
 |8  |Wiki/Documentation Setup             |1h 00m |0h 00m        |
@@ -29,7 +30,7 @@
 |5  |Floor Change UI Prototype            |0h 00m |0h 00m        |
 |4  |Internal Meetings                    |4h 00m |0h 00m        |
 |3  |Management Reviews (MR)              |0h 00m |0h 00m        |
-|2  |Project Proposal                     |49h 15m|0h 00m        |
+|2  |Project Proposal                     |50h 15m|0h 00m        |
 |1  |Weekly Standups                      |4h 30m |0h 00m        |
 
 ### MERGE REQUESTS
@@ -41,6 +42,7 @@
 
 |user                           |date                   |type |iid|time  |
 |---                            |---                    |---  |---|---   |
+|Josef Rabmer @11911128         |2024-10-22 13:57:48.716|Issue|2  |1h 00m|
 |Leonhard Ender @12027408       |2024-10-22 13:57:28.240|Issue|2  |1h 00m|
 |Alex Ploner @12024704          |2024-10-21 19:43:01.683|Issue|2  |3h 00m|
 |Ilija Kulic @12433704          |2024-10-21 19:05:15.682|Issue|2  |3h 00m|
