@@ -1,3 +1,5 @@
-For the project's features, refer to the project contract and the proposal. This page documents any changes made to the original contract during development. 
+| #     | Feat. | Actors        | Use-Case                    | Prio. | Eff. | Vers. | Resp. |
+| ----- | ----- | ------------- | --------------------------- | ----- | ---- | ----- | ----- |
+| 1.1   | xxx  | xxx         | xxx                     | H     | 5    | 0.1.0 |  |
 
-**Changelog**:
+## Changes
