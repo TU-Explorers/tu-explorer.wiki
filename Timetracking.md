@@ -3,18 +3,18 @@
 |Week   |Josef Rabmer<br>@11911128|Alexander Stromberger<br>@11915290|Alex Ploner<br>@12024704|Leonhard Ender<br>@12027408|Marko Vranjes<br>@12402384|Ilija Kulic<br>@12433704|
 |---    |---                      |---                               |---                     |---                        |---                       |---                     |
 |2024-42|7h 45m                   |5h 45m                            |12h 00m                 |6h 15m                     |0h 45m                    |4h 45m                  |
-|2024-43|4h 00m                   |3h 00m                            |4h 00m                  |4h 30m                     |7h 00m                    |4h 00m                  |
+|2024-43|4h 00m                   |3h 00m                            |4h 00m                  |4h 30m                     |8h 00m                    |4h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 63h 45m
+* **total spent**: 64h 45m
 
 * **Josef Rabmer @11911128**: 11h 45m
 * **Alexander Stromberger @11915290**: 8h 45m
 * **Alex Ploner @12024704**: 16h 00m
 * **Leonhard Ender @12027408**: 10h 45m
-* **Marko Vranjes @12402384**: 7h 45m
+* **Marko Vranjes @12402384**: 8h 45m
 * **Ilija Kulic @12433704**: 8h 45m
 
 ### ISSUES
@@ -28,7 +28,7 @@
 |7  |Document Testing Strategy            |0h 00m |0h 00m        |
 |6  |Information Slider Prototype         |0h 00m |0h 00m        |
 |5  |Floor Change UI Prototype            |0h 00m |0h 00m        |
-|4  |Internal Meetings                    |4h 00m |0h 00m        |
+|4  |Internal Meetings                    |5h 00m |0h 00m        |
 |3  |Management Reviews (MR)              |0h 00m |0h 00m        |
 |2  |Project Proposal                     |53h 15m|0h 00m        |
 |1  |Weekly Standups                      |4h 30m |0h 00m        |
@@ -42,6 +42,7 @@
 
 |user                           |date                   |type |iid|time  |
 |---                            |---                    |---  |---|---   |
+|Marko Vranjes @12402384        |2024-10-22 14:01:23.194|Issue|4  |1h 00m|
 |Marko Vranjes @12402384        |2024-10-22 13:58:43.906|Issue|2  |1h 00m|
 |Ilija Kulic @12433704          |2024-10-22 13:58:14.765|Issue|2  |1h 00m|
 |Alex Ploner @12024704          |2024-10-22 13:58:03.127|Issue|2  |1h 00m|
