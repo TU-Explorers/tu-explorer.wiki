@@ -1,27 +1,31 @@
 This page contains information about how we test the project.
 
-- What tools do we use for automated testing for the various components (frontend/backend etc.)
-    - Is there anything worth knowing about these tools (limitations etc.)
-    - Are there guidelines for writing tests or minimum working examples
-- Which kinds of tests do we write (unit tests, integration tests, full end-to-end tests)
-    - Anything worth knowing when writing tests (do's, dont's)
-- How do we test components like search or the import service
-- Is there anything we can't test or have to test manually
+# Testing Scope
+When testing we focus on the core components: backend (Quarkus with MongoDB and Elasticsearch) and frontend (React). The data sources and crawlers used to gather data are excluded from testing. The primary objective is to validate system functionality and compatibility, following a Test-Driven Development (TDD) approach.
 
 
-## Information from TUWEL (see [here](https://tuwel.tuwien.ac.at/mod/page/view.php?id=199566)):
+**Backend**:
+* Unit Testing
+   * Tools: JUnit for testing, Mockito for mocking dependencies
+* Component Testing
+   * Tools: JUnit for testing, Mockito for mocking dependencies
+* Integration Testing
+   * Objective: Ensure the REST APIs work as expected
+   * Tools: REST-Assured with Quarkus
 
-> Testplanning
-> 
-> The testplan describes your strategy to make sure the application you develop is correct and works according to the specification.
-> Make clear which part of the software is tested how and when (Testscope) and how you are going to handle the results (TestTestresponisibility).
-> There are different kinds of tests:
-> 
->     Unit Tests:
->     validate that a single classes or module works correct
->     Component Tests:
->     validate that a complete component, which consists of multiple classes, works correct
->     Integration Test:
->     validate that dependent components work together as expected
->     System Tests:
->     validate the complete system against the specification using manuel tests or ui testing frameworks
+**Frontend**:
+* Integration Testing
+  * Objective: Ensure that components are visible and display the right content under specific conditions
+  * Tools: Vitest with React Testing Library and jsdom
+
+**System Testing**:
+* The usability tests will be performed manually
+* The end-to-end tests will be performed manually
+
+# Summary of Tools
+| **Type of Testing** | **Tools** |
+|-----|-----|
+| Unit Testing (Backend) | JUnit, Mockito |
+| Component Testing (Backend) | JUnit, Mockito |
+| Integration Testing (Backend) | [REST-Assured](https://quarkus.io/guides/getting-started-testing) with Quarks |
+| Integration Testing (Frontend) | [Vitest](https://vitest.dev/guide/) with [React Testing Library](https://testing-library.com/docs/react-testing-library/intro/) and [jsdom](https://github.com/jsdom/jsdom) |
