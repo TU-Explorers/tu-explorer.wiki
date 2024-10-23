@@ -3,16 +3,16 @@
 |Week   |Josef Rabmer<br>@11911128|Alexander Stromberger<br>@11915290|Alex Ploner<br>@12024704|Leonhard Ender<br>@12027408|Marko Vranjes<br>@12402384|Ilija Kulic<br>@12433704|
 |---    |---                      |---                               |---                     |---                        |---                       |---                     |
 |2024-42|7h 45m                   |5h 45m                            |12h 00m                 |6h 15m                     |0h 45m                    |4h 45m                  |
-|2024-43|4h 00m                   |3h 00m                            |5h 00m                  |4h 30m                     |8h 00m                    |4h 00m                  |
+|2024-43|4h 00m                   |3h 00m                            |6h 30m                  |4h 30m                     |8h 00m                    |4h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 65h 45m
+* **total spent**: 67h 15m
 
 * **Josef Rabmer @11911128**: 11h 45m
 * **Alexander Stromberger @11915290**: 8h 45m
-* **Alex Ploner @12024704**: 17h 00m
+* **Alex Ploner @12024704**: 18h 30m
 * **Leonhard Ender @12027408**: 10h 45m
 * **Marko Vranjes @12402384**: 8h 45m
 * **Ilija Kulic @12433704**: 8h 45m
@@ -25,7 +25,7 @@
 |10 |Web App Mockups                      |1h 00m |0h 00m        |
 |9  |Project Management (SCRUM) Guidelines|0h 00m |0h 00m        |
 |8  |Wiki/Documentation Setup             |1h 00m |0h 00m        |
-|7  |Document Testing Strategy            |0h 00m |0h 00m        |
+|7  |Document Testing Strategy            |1h 30m |0h 00m        |
 |6  |Information Slider Prototype         |0h 00m |0h 00m        |
 |5  |Floor Change UI Prototype            |0h 00m |0h 00m        |
 |4  |Internal Meetings                    |5h 00m |0h 00m        |
@@ -42,6 +42,7 @@
 
 |user                           |date                   |type |iid|time  |
 |---                            |---                    |---  |---|---   |
+|Alex Ploner @12024704          |2024-10-23 21:16:30.094|Issue|7  |1h 30m|
 |Alex Ploner @12024704          |2024-10-23 13:57:12.266|Issue|11 |1h 00m|
 |Marko Vranjes @12402384        |2024-10-22 14:01:23.194|Issue|4  |1h 00m|
 |Marko Vranjes @12402384        |2024-10-22 13:58:43.906|Issue|2  |1h 00m|
