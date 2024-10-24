@@ -2,6 +2,8 @@ This page documents how we implement SCRUM
 
 see also [slides on TUWEL](https://tuwel.tuwien.ac.at/mod/resource/view.php?id=1776883) and [Artifacts page on TUWEL](https://tuwel.tuwien.ac.at/mod/page/view.php?id=199566)
 
+# Cost Estimation 
+We will use an [online scrum poker tool](https://planningpokeronline.com/) to estimate the effort of all features in the iceberg list.
 
 
 # Time tracking
