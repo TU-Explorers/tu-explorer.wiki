@@ -3,15 +3,15 @@
 |Week   |Josef Rabmer<br>@11911128|Alexander Stromberger<br>@11915290|Alex Ploner<br>@12024704|Leonhard Ender<br>@12027408|Marko Vranjes<br>@12402384|Ilija Kulic<br>@12433704|
 |---    |---                      |---                               |---                     |---                        |---                       |---                     |
 |2024-42|7h 45m                   |5h 45m                            |12h 00m                 |6h 15m                     |0h 45m                    |4h 45m                  |
-|2024-43|8h 30m                   |7h 30m                            |9h 00m                  |9h 00m                     |11h 30m                   |8h 00m                  |
+|2024-43|8h 30m                   |10h 30m                           |9h 00m                  |9h 00m                     |11h 30m                   |8h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 90h 45m
+* **total spent**: 93h 45m
 
 * **Josef Rabmer @11911128**: 16h 15m
-* **Alexander Stromberger @11915290**: 13h 15m
+* **Alexander Stromberger @11915290**: 16h 15m
 * **Alex Ploner @12024704**: 21h 00m
 * **Leonhard Ender @12027408**: 15h 15m
 * **Marko Vranjes @12402384**: 12h 15m
@@ -31,7 +31,7 @@
 |5  |Floor Change UI Prototype              |0h 00m |0h 00m        |
 |4  |Internal Meetings                      |5h 00m |0h 00m        |
 |3  |Management Reviews (MR)                |0h 00m |0h 00m        |
-|2  |Project Proposal                       |53h 15m|0h 00m        |
+|2  |Project Proposal                       |56h 15m|0h 00m        |
 |1  |Weekly Standups                        |4h 30m |0h 00m        |
 
 ### MERGE REQUESTS
@@ -43,6 +43,7 @@
 
 |user                           |date                   |type |iid|time  |
 |---                            |---                    |---  |---|---   |
+|Alexander Stromberger @11915290|2024-10-25 16:29:51.303|Issue|2  |3h 00m|
 |Alexander Stromberger @11915290|2024-10-25 16:29:26.755|Issue|10 |0h 30m|
 |Ilija Kulic @12433704          |2024-10-25 16:28:50.087|Issue|11 |1h 30m|
 |Ilija Kulic @12433704          |2024-10-25 16:28:01.390|Issue|11 |2h 30m|
