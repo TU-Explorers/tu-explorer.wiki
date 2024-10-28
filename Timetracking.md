@@ -4,17 +4,17 @@
 |---    |---                      |---                               |---                     |---                        |---                       |---                     |
 |2024-42|7h 45m                   |5h 45m                            |12h 00m                 |6h 15m                     |0h 45m                    |4h 45m                  |
 |2024-43|8h 30m                   |10h 30m                           |9h 00m                  |9h 00m                     |11h 30m                   |8h 00m                  |
-|2024-44|1h 00m                   |0h 00m                            |0h 00m                  |0h 00m                     |0h 00m                    |0h 00m                  |
+|2024-44|1h 00m                   |0h 00m                            |0h 00m                  |1h 00m                     |0h 00m                    |0h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 94h 45m
+* **total spent**: 95h 45m
 
 * **Josef Rabmer @11911128**: 17h 15m
 * **Alexander Stromberger @11915290**: 16h 15m
 * **Alex Ploner @12024704**: 21h 00m
-* **Leonhard Ender @12027408**: 15h 15m
+* **Leonhard Ender @12027408**: 16h 15m
 * **Marko Vranjes @12402384**: 12h 15m
 * **Ilija Kulic @12433704**: 12h 45m
 
@@ -23,7 +23,7 @@
 |iid|title                                  |spent  |total estimate|
 |---|---                                    |---    |---           |
 |12 |TU Wien Veranstaltungskalender Analysis|0h 00m |0h 00m        |
-|11 |Project Contract                       |25h 00m|0h 00m        |
+|11 |Project Contract                       |26h 00m|0h 00m        |
 |10 |Web App Mockups                        |1h 30m |0h 00m        |
 |9  |Project Management (SCRUM) Guidelines  |0h 00m |0h 00m        |
 |8  |Wiki/Documentation Setup               |1h 00m |0h 00m        |
@@ -44,6 +44,7 @@
 
 |user                           |date                   |type |iid|time  |
 |---                            |---                    |---  |---|---   |
+|Leonhard Ender @12027408       |2024-10-28 19:03:17.778|Issue|11 |1h 00m|
 |Josef Rabmer @11911128         |2024-10-28 19:00:51.515|Issue|11 |1h 00m|
 |Alexander Stromberger @11915290|2024-10-25 16:29:51.303|Issue|2  |3h 00m|
 |Alexander Stromberger @11915290|2024-10-25 16:29:26.755|Issue|10 |0h 30m|
