@@ -1,6 +1,7 @@
 ---
 title: 10/25 Project Contract Meeting
 ---
+
 October 25th 2024
 14:00 - 16:30
 
