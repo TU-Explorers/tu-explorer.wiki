@@ -1,6 +1,7 @@
 ---
 title: 10/22 Project Proposal Presentation
 ---
+
 October 22nd 2024
 13:00 - 14:00
 
