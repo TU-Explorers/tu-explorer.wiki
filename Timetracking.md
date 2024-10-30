@@ -22,6 +22,7 @@
 
 |iid|title                                  |spent  |total estimate|
 |---|---                                    |---    |---           |
+|18 |Docker Compose                         |0h 00m |0h 00m        |
 |17 |Advanced Mockups                       |0h 00m |0h 00m        |
 |16 |Importer Setup                         |0h 00m |0h 00m        |
 |15 |Backend to Frontend API                |0h 00m |0h 00m        |
