@@ -22,6 +22,8 @@
 
 |iid|title                                  |spent  |total estimate|
 |---|---                                    |---    |---           |
+|14 |Backend Setup                          |0h 00m |0h 00m        |
+|13 |Frontend Setup                         |0h 00m |0h 00m        |
 |12 |TU Wien Veranstaltungskalender Analysis|0h 00m |0h 00m        |
 |11 |Project Contract                       |26h 00m|0h 00m        |
 |10 |Web App Mockups                        |1h 30m |0h 00m        |
