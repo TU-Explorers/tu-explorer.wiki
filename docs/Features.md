@@ -39,4 +39,17 @@ Taken directly from from the [[Project Contract|docs/Project-Contract]].
 - User generated content (room tags, map data)
 - Searching for anything that is not a location or not associated with one
 
+### Non-Functional Requirements
+- The website should load map data and respond to user interactions (e.g., panning, zooming, or searching) within 2 seconds.
+- The website should be easy to use, with an intuitive interface that allows users to search, navigate maps, and find information with minimal learning required.
+- The user should be able to perform key tasks (e.g., search for a location, view directions, and view events) within 3-4 clicks.
+- The system should handle failures gracefully. If a third-party map API becomes unavailable, the website should show an appropriate error message and continue functioning in a reduced capacity. 
+- All communication between the frontend and the backend must be encrypted by HTTPS.
+- The system should be developed in a modular way, allowing individual components (e.g., the map interface, search function, data sources) to be updated or replaced independently of the rest of the system.
+- The system should be designed to allow future extensions, such as adding new features, without requiring a complete system overhaul.
+- The website should be compatible with the common browsers Google Chrome v129 and Mozilla Firefox v129.
+- The site should be responsive, ensuring it works on standard laptops (13’’) and standard mobile devices such as iPhone 15 and Samsung Galaxy S24.
+- The codebase should be sufficiently documented, following clear and consistent coding standards to facilitate understanding by all team members or future developers.
+
+
 ## Changelog
