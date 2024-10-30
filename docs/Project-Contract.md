@@ -1,1 +1,1 @@
-[ASE_Project_Contract.pdf](uploads/84b275736f6ef7b44446c5b8bb627a90/ASE_Project_Contract.pdf)
+The [Project Contract](uploads/84b275736f6ef7b44446c5b8bb627a90/ASE_Project_Contract.pdf) was agreed upon in [[MR1|meetings/06_MR1]], where it was presented with [these slides](uploads/f9ce969db20e99832d02b314d654a7b5/Project_Contract_Slides.pdf). Any changes made during the project will be documented in the [[Features|docs/Features]] page.
