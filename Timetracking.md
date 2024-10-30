@@ -4,19 +4,19 @@
 |---    |---                      |---                               |---                     |---                        |---                       |---                     |
 |2024-42|7h 45m                   |5h 45m                            |12h 00m                 |6h 15m                     |0h 45m                    |4h 45m                  |
 |2024-43|8h 30m                   |10h 30m                           |9h 00m                  |9h 00m                     |11h 30m                   |8h 00m                  |
-|2024-44|2h 00m                   |0h 45m                            |1h 00m                  |2h 00m                     |2h 00m                    |0h 00m                  |
+|2024-44|2h 00m                   |0h 45m                            |1h 00m                  |2h 00m                     |2h 00m                    |1h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 101h 30m
+* **total spent**: 102h 30m
 
 * **Josef Rabmer @11911128**: 18h 15m
 * **Alexander Stromberger @11915290**: 17h 00m
 * **Alex Ploner @12024704**: 22h 00m
 * **Leonhard Ender @12027408**: 17h 15m
 * **Marko Vranjes @12402384**: 14h 15m
-* **Ilija Kulic @12433704**: 12h 45m
+* **Ilija Kulic @12433704**: 13h 45m
 
 ### ISSUES
 
@@ -37,7 +37,7 @@
 |6  |Information Slider Prototype           |0h 00m |0h 00m        |
 |5  |Floor Change UI Prototype              |0h 00m |0h 00m        |
 |4  |Internal Meetings                      |6h 00m |0h 00m        |
-|3  |Management Reviews (MR)                |4h 45m |0h 00m        |
+|3  |Management Reviews (MR)                |5h 45m |0h 00m        |
 |2  |Project Proposal                       |56h 15m|0h 00m        |
 |1  |Weekly Standups                        |4h 30m |0h 00m        |
 
@@ -50,6 +50,7 @@
 
 |user                           |date                   |type |iid|time  |
 |---                            |---                    |---  |---|---   |
+|Ilija Kulic @12433704          |2024-10-30 10:58:06.280|Issue|3  |1h 00m|
 |Marko Vranjes @12402384        |2024-10-30 10:48:01.052|Issue|4  |1h 00m|
 |Alexander Stromberger @11915290|2024-10-30 10:08:18.504|Issue|3  |0h 45m|
 |Alex Ploner @12024704          |2024-10-30 10:08:10.050|Issue|3  |1h 00m|
