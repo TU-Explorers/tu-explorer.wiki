@@ -22,7 +22,7 @@
 
 |iid|title                                  |spent  |total estimate|
 |---|---                                    |---    |---           |
-|15 |Backend API                            |0h 00m |0h 00m        |
+|15 |Backend to Frontend API                |0h 00m |0h 00m        |
 |14 |Backend Setup                          |0h 00m |0h 00m        |
 |13 |Frontend Setup                         |0h 00m |0h 00m        |
 |12 |TU Wien Veranstaltungskalender Analysis|0h 00m |0h 00m        |
