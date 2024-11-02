@@ -16,7 +16,7 @@ When testing we focus on the core components: backend (Quarkus with MongoDB and 
 **Frontend**:
 * Integration Testing
   * Objective: Ensure that components are visible and display the right content under specific conditions
-  * Tools: Vitest with React Testing Library and jsdom
+  * Tools: Vitest with React Testing Librart, jsdom, and jest-dom
 
 **System Testing**:
 * The usability tests will be performed manually
@@ -28,4 +28,4 @@ When testing we focus on the core components: backend (Quarkus with MongoDB and 
 | Unit Testing (Backend) | JUnit, Mockito |
 | Component Testing (Backend) | JUnit, Mockito |
 | Integration Testing (Backend) | [REST-Assured](https://quarkus.io/guides/getting-started-testing) with Quarks |
-| Integration Testing (Frontend) | [Vitest](https://vitest.dev/guide/) with [React Testing Library](https://testing-library.com/docs/react-testing-library/intro/) and [jsdom](https://github.com/jsdom/jsdom) |
+| Integration Testing (Frontend) | [Vitest](https://vitest.dev/guide/) with [React Testing Library](https://testing-library.com/docs/react-testing-library/intro/), [jsdom](https://github.com/jsdom/jsdom), and [jest-dom](https://github.com/testing-library/jest-dom) |
