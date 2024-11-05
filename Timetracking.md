@@ -5,15 +5,15 @@
 |2024-42|7h 45m                   |5h 45m                            |12h 00m                 |6h 15m                     |0h 45m                    |4h 45m                  |
 |2024-43|8h 30m                   |10h 30m                           |9h 00m                  |9h 00m                     |11h 30m                   |8h 00m                  |
 |2024-44|2h 00m                   |2h 00m                            |2h 00m                  |5h 00m                     |2h 00m                    |2h 00m                  |
-|2024-45|2h 00m                   |0h 00m                            |0h 00m                  |0h 00m                     |0h 00m                    |0h 00m                  |
+|2024-45|2h 00m                   |3h 00m                            |0h 00m                  |0h 00m                     |0h 00m                    |0h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 110h 45m
+* **total spent**: 113h 45m
 
 * **Josef Rabmer @11911128**: 20h 15m
-* **Alexander Stromberger @11915290**: 18h 15m
+* **Alexander Stromberger @11915290**: 21h 15m
 * **Alex Ploner @12024704**: 23h 00m
 * **Leonhard Ender @12027408**: 20h 15m
 * **Marko Vranjes @12402384**: 14h 15m
@@ -26,7 +26,7 @@
 |18 |Docker Compose                         |0h 00m |0h 00m        |
 |17 |Advanced Mockups                       |2h 00m |0h 00m        |
 |16 |Importer Setup                         |0h 00m |0h 00m        |
-|15 |Backend API Specification              |0h 00m |0h 00m        |
+|15 |Backend API Specification              |3h 00m |0h 00m        |
 |14 |Backend Setup                          |0h 00m |0h 00m        |
 |13 |Frontend Setup                         |0h 00m |0h 00m        |
 |12 |TU Wien Veranstaltungskalender Analysis|0h 00m |0h 00m        |
@@ -51,6 +51,7 @@
 
 |user                           |date                   |type |iid|time  |
 |---                            |---                    |---  |---|---   |
+|Alexander Stromberger @11915290|2024-11-05 10:12:59.597|Issue|15 |3h 00m|
 |Josef Rabmer @11911128         |2024-11-04 22:53:57.609|Issue|17 |2h 00m|
 |Leonhard Ender @12027408       |2024-10-30 18:32:29.887|Issue|8  |2h 00m|
 |Alex Ploner @12024704          |2024-10-30 10:59:31.371|Issue|4  |1h 00m|
