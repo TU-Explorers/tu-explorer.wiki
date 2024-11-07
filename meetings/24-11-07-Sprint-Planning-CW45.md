@@ -2,6 +2,7 @@
 title: 11/07 Spring Planning CW45
 ---
 
+
 # Spring Planning, Week 45
 
 Date
@@ -22,6 +23,9 @@ Attendance:
 - Double-check existing setups, merge branches
 - Docker compose/Kubernetes?
 - Add frontend testing framework?
+
+### TODO:
+- Spend time for JF this week
 
 ### We did:
 - ...
