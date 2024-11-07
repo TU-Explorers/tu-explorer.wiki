@@ -40,7 +40,7 @@
 |4  |Internal Meetings                      |10h 00m|0h 00m        |
 |3  |Management Reviews (MR)                |6h 00m |0h 00m        |
 |2  |Project Proposal                       |56h 15m|0h 00m        |
-|1  |Weekly Standups                        |5h 00m |0h 00m        |
+|1  |Weekly Standups (Jour Fixe)            |5h 00m |0h 00m        |
 
 ### MERGE REQUESTS
 
