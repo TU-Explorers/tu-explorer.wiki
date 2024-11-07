@@ -23,6 +23,7 @@
 
 |iid|title                                  |spent  |total estimate|
 |---|---                                    |---    |---           |
+|19 |Kubernetes Deployment                  |0h 00m |0h 00m        |
 |18 |Docker Compose                         |0h 00m |0h 00m        |
 |17 |Advanced Mockups                       |2h 00m |0h 00m        |
 |16 |Importer Setup                         |2h 00m |0h 00m        |
