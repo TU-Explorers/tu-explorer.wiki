@@ -46,8 +46,9 @@
 
 ### MERGE REQUESTS
 
-|iid|title|spent|total estimate|
-|---|---  |---  |---           |
+|iid|title        |spent |total estimate|
+|---|---          |---   |---           |
+|1  |Backend setup|0h 00m|0h 00m        |
 
 ### TIME RECORDS
 
