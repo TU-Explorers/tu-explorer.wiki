@@ -29,7 +29,7 @@
 |18 |Docker Compose                                            |0h 00m |0h 00m        |
 |17 |Advanced Mockups                                          |2h 00m |0h 00m        |
 |16 |Importer Setup                                            |2h 00m |0h 00m        |
-|15 |Backend API Specification                                 |3h 00m |0h 00m        |
+|15 |Backend: API Specification                                |3h 00m |0h 00m        |
 |14 |Backend Setup                                             |2h 00m |0h 00m        |
 |13 |Frontend Setup                                            |2h 00m |0h 00m        |
 |12 |TU Wien Veranstaltungskalender Analysis                   |0h 00m |0h 00m        |
