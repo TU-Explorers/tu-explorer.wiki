@@ -21,28 +21,29 @@
 
 ### ISSUES
 
-|iid|title                                  |spent  |total estimate|
-|---|---                                    |---    |---           |
-|20 |CI/CD Pipeline                         |0h 00m |0h 00m        |
-|19 |Kubernetes Deployment                  |1h 00m |0h 00m        |
-|18 |Docker Compose                         |0h 00m |0h 00m        |
-|17 |Advanced Mockups                       |2h 00m |0h 00m        |
-|16 |Importer Setup                         |2h 00m |0h 00m        |
-|15 |Backend API Specification              |3h 00m |0h 00m        |
-|14 |Backend Setup                          |2h 00m |0h 00m        |
-|13 |Frontend Setup                         |2h 00m |0h 00m        |
-|12 |TU Wien Veranstaltungskalender Analysis|0h 00m |0h 00m        |
-|11 |Project Contract                       |26h 00m|0h 00m        |
-|10 |Web App Mockups                        |1h 30m |0h 00m        |
-|9  |Project Management (SCRUM) Guidelines  |0h 00m |0h 00m        |
-|8  |Wiki/Documentation Setup               |3h 00m |0h 00m        |
-|7  |Document Testing Strategy              |1h 30m |0h 00m        |
-|6  |Information Slider Prototype           |0h 00m |0h 00m        |
-|5  |Floor Change UI Prototype              |0h 00m |0h 00m        |
-|4  |Internal Meetings                      |11h 00m|0h 00m        |
-|3  |Management Reviews (MR)                |6h 00m |0h 00m        |
-|2  |Project Proposal                       |56h 15m|0h 00m        |
-|1  |Weekly Standups (Jour Fixe)            |7h 00m |0h 00m        |
+|iid|title                                                     |spent  |total estimate|
+|---|---                                                       |---    |---           |
+|21 |Backend: Implement API spec (scope GeoObjects and Impoter)|0h 00m |0h 00m        |
+|20 |CI/CD Pipeline                                            |0h 00m |0h 00m        |
+|19 |Kubernetes Deployment                                     |1h 00m |0h 00m        |
+|18 |Docker Compose                                            |0h 00m |0h 00m        |
+|17 |Advanced Mockups                                          |2h 00m |0h 00m        |
+|16 |Importer Setup                                            |2h 00m |0h 00m        |
+|15 |Backend API Specification                                 |3h 00m |0h 00m        |
+|14 |Backend Setup                                             |2h 00m |0h 00m        |
+|13 |Frontend Setup                                            |2h 00m |0h 00m        |
+|12 |TU Wien Veranstaltungskalender Analysis                   |0h 00m |0h 00m        |
+|11 |Project Contract                                          |26h 00m|0h 00m        |
+|10 |Web App Mockups                                           |1h 30m |0h 00m        |
+|9  |Project Management (SCRUM) Guidelines                     |0h 00m |0h 00m        |
+|8  |Wiki/Documentation Setup                                  |3h 00m |0h 00m        |
+|7  |Document Testing Strategy                                 |1h 30m |0h 00m        |
+|6  |Information Slider Prototype                              |0h 00m |0h 00m        |
+|5  |Floor Change UI Prototype                                 |0h 00m |0h 00m        |
+|4  |Internal Meetings                                         |11h 00m|0h 00m        |
+|3  |Management Reviews (MR)                                   |6h 00m |0h 00m        |
+|2  |Project Proposal                                          |56h 15m|0h 00m        |
+|1  |Weekly Standups (Jour Fixe)                               |7h 00m |0h 00m        |
 
 ### MERGE REQUESTS
 
