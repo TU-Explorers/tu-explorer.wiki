@@ -5,14 +5,14 @@
 |2024-42|7h 45m                   |5h 45m                            |12h 00m                 |6h 15m                     |0h 45m                    |4h 45m                  |
 |2024-43|8h 30m                   |10h 30m                           |9h 00m                  |9h 00m                     |11h 30m                   |8h 00m                  |
 |2024-44|2h 00m                   |2h 00m                            |2h 00m                  |5h 00m                     |2h 00m                    |2h 00m                  |
-|2024-45|2h 50m                   |3h 30m                            |0h 50m                  |2h 30m                     |2h 00m                    |2h 30m                  |
+|2024-45|3h 50m                   |3h 30m                            |0h 50m                  |2h 30m                     |2h 00m                    |2h 30m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 122h 55m
+* **total spent**: 123h 55m
 
-* **Josef Rabmer @11911128**: 21h 05m
+* **Josef Rabmer @11911128**: 22h 05m
 * **Alexander Stromberger @11915290**: 21h 45m
 * **Alex Ploner @12024704**: 23h 50m
 * **Leonhard Ender @12027408**: 22h 45m
@@ -24,7 +24,7 @@
 |iid|title                                  |spent  |total estimate|
 |---|---                                    |---    |---           |
 |20 |CI/CD Pipeline                         |0h 00m |0h 00m        |
-|19 |Kubernetes Deployment                  |0h 00m |0h 00m        |
+|19 |Kubernetes Deployment                  |1h 00m |0h 00m        |
 |18 |Docker Compose                         |0h 00m |0h 00m        |
 |17 |Advanced Mockups                       |2h 00m |0h 00m        |
 |16 |Importer Setup                         |2h 00m |0h 00m        |
@@ -53,6 +53,7 @@
 
 |user                           |date                   |type |iid|time   |
 |---                            |---                    |---  |---|---    |
+|Josef Rabmer @11911128         |2024-11-09 15:15:57.765|Issue|19 |1h 00m |
 |Alex Ploner @12024704          |2024-11-09 14:37:50.035|Issue|4  |0h 20m |
 |Alex Ploner @12024704          |2024-11-09 14:37:17.674|Issue|1  |0h 30m |
 |Josef Rabmer @11911128         |2024-11-09 14:21:31.940|Issue|4  |0h 20m |
