@@ -5,16 +5,16 @@
 |2024-42|7h 45m                   |5h 45m                            |12h 00m                 |6h 15m                     |0h 45m                    |4h 45m                  |
 |2024-43|8h 30m                   |10h 30m                           |9h 00m                  |9h 00m                     |11h 30m                   |8h 00m                  |
 |2024-44|2h 00m                   |2h 00m                            |2h 00m                  |5h 00m                     |2h 00m                    |2h 00m                  |
-|2024-45|2h 50m                   |3h 30m                            |0h 30m                  |2h 30m                     |2h 00m                    |2h 30m                  |
+|2024-45|2h 50m                   |3h 30m                            |0h 50m                  |2h 30m                     |2h 00m                    |2h 30m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 122h 35m
+* **total spent**: 122h 55m
 
 * **Josef Rabmer @11911128**: 21h 05m
 * **Alexander Stromberger @11915290**: 21h 45m
-* **Alex Ploner @12024704**: 23h 30m
+* **Alex Ploner @12024704**: 23h 50m
 * **Leonhard Ender @12027408**: 22h 45m
 * **Marko Vranjes @12402384**: 16h 15m
 * **Ilija Kulic @12433704**: 17h 15m
@@ -38,7 +38,7 @@
 |7  |Document Testing Strategy              |1h 30m |0h 00m        |
 |6  |Information Slider Prototype           |0h 00m |0h 00m        |
 |5  |Floor Change UI Prototype              |0h 00m |0h 00m        |
-|4  |Internal Meetings                      |10h 20m|0h 00m        |
+|4  |Internal Meetings                      |10h 40m|0h 00m        |
 |3  |Management Reviews (MR)                |6h 00m |0h 00m        |
 |2  |Project Proposal                       |56h 15m|0h 00m        |
 |1  |Weekly Standups (Jour Fixe)            |7h 00m |0h 00m        |
@@ -52,6 +52,7 @@
 
 |user                           |date                   |type |iid|time   |
 |---                            |---                    |---  |---|---    |
+|Alex Ploner @12024704          |2024-11-09 14:37:50.035|Issue|4  |0h 20m |
 |Alex Ploner @12024704          |2024-11-09 14:37:17.674|Issue|1  |0h 30m |
 |Josef Rabmer @11911128         |2024-11-09 14:21:31.940|Issue|4  |0h 20m |
 |Josef Rabmer @11911128         |2024-11-09 14:20:53.330|Issue|1  |0h 30m |
