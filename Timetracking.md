@@ -50,79 +50,81 @@
 
 ### TIME RECORDS
 
-|user                           |date                   |type |iid|time  |
-|---                            |---                    |---  |---|---   |
-|Josef Rabmer @11911128         |2024-11-09 14:20:14.005|Issue|1  |0h 30m|
-|Leonhard Ender @12027408       |2024-11-07 23:49:54.828|Issue|1  |0h 30m|
-|Ilija Kulic @12433704          |2024-11-07 17:18:24.996|Issue|1  |0h 30m|
-|Leonhard Ender @12027408       |2024-11-07 13:37:20.644|Issue|14 |2h 00m|
-|Marko Vranjes @12402384        |2024-11-05 12:42:47.726|Issue|13 |2h 00m|
-|Alexander Stromberger @11915290|2024-11-05 10:33:43.489|Issue|1  |0h 30m|
-|Ilija Kulic @12433704          |2024-11-05 10:16:28.540|Issue|16 |2h 00m|
-|Alexander Stromberger @11915290|2024-11-05 10:12:59.597|Issue|15 |3h 00m|
-|Josef Rabmer @11911128         |2024-11-04 22:53:57.609|Issue|17 |2h 00m|
-|Leonhard Ender @12027408       |2024-10-30 18:32:29.887|Issue|8  |2h 00m|
-|Alex Ploner @12024704          |2024-10-30 10:59:31.371|Issue|4  |1h 00m|
-|Ilija Kulic @12433704          |2024-10-30 10:58:45.010|Issue|4  |1h 00m|
-|Alexander Stromberger @11915290|2024-10-30 10:58:43.590|Issue|4  |1h 00m|
-|Leonhard Ender @12027408       |2024-10-30 10:58:39.359|Issue|4  |1h 00m|
-|Alexander Stromberger @11915290|2024-10-30 10:58:37.626|Issue|3  |0h 15m|
-|Ilija Kulic @12433704          |2024-10-30 10:58:06.280|Issue|3  |1h 00m|
-|Marko Vranjes @12402384        |2024-10-30 10:48:01.052|Issue|4  |1h 00m|
-|Alexander Stromberger @11915290|2024-10-30 10:08:18.504|Issue|3  |0h 45m|
-|Alex Ploner @12024704          |2024-10-30 10:08:10.050|Issue|3  |1h 00m|
-|Leonhard Ender @12027408       |2024-10-30 10:07:25.062|Issue|3  |1h 00m|
-|Josef Rabmer @11911128         |2024-10-30 10:07:17.881|Issue|3  |1h 00m|
-|Marko Vranjes @12402384        |2024-10-30 09:57:01.528|Issue|3  |1h 00m|
-|Leonhard Ender @12027408       |2024-10-28 19:03:17.778|Issue|11 |1h 00m|
-|Josef Rabmer @11911128         |2024-10-28 19:00:51.515|Issue|11 |1h 00m|
-|Alexander Stromberger @11915290|2024-10-25 16:29:51.303|Issue|2  |3h 00m|
-|Alexander Stromberger @11915290|2024-10-25 16:29:26.755|Issue|10 |0h 30m|
-|Ilija Kulic @12433704          |2024-10-25 16:28:50.087|Issue|11 |1h 30m|
-|Ilija Kulic @12433704          |2024-10-25 16:28:01.390|Issue|11 |2h 30m|
-|Alex Ploner @12024704          |2024-10-25 16:27:39.615|Issue|11 |2h 30m|
-|Alexander Stromberger @11915290|2024-10-25 16:27:33.387|Issue|11 |1h 00m|
-|Josef Rabmer @11911128         |2024-10-25 16:27:19.165|Issue|11 |2h 00m|
-|Leonhard Ender @12027408       |2024-10-25 16:27:18.453|Issue|11 |2h 00m|
-|Josef Rabmer @11911128         |2024-10-25 16:27:02.143|Issue|11 |2h 30m|
-|Leonhard Ender @12027408       |2024-10-25 16:26:56.880|Issue|11 |2h 30m|
-|Alexander Stromberger @11915290|2024-10-25 16:26:54.840|Issue|11 |3h 00m|
-|Marko Vranjes @12402384        |2024-10-25 16:26:18.478|Issue|11 |2h 30m|
-|Marko Vranjes @12402384        |2024-10-25 16:25:31.949|Issue|11 |1h 00m|
-|Alex Ploner @12024704          |2024-10-23 21:16:30.094|Issue|7  |1h 30m|
-|Alex Ploner @12024704          |2024-10-23 13:57:12.266|Issue|11 |1h 00m|
-|Marko Vranjes @12402384        |2024-10-22 14:01:23.194|Issue|4  |1h 00m|
-|Marko Vranjes @12402384        |2024-10-22 13:58:43.906|Issue|2  |1h 00m|
-|Ilija Kulic @12433704          |2024-10-22 13:58:14.765|Issue|2  |1h 00m|
-|Alex Ploner @12024704          |2024-10-22 13:58:03.127|Issue|2  |1h 00m|
-|Josef Rabmer @11911128         |2024-10-22 13:57:48.716|Issue|2  |1h 00m|
-|Leonhard Ender @12027408       |2024-10-22 13:57:28.240|Issue|2  |1h 00m|
-|Alex Ploner @12024704          |2024-10-21 19:43:01.683|Issue|2  |3h 00m|
-|Ilija Kulic @12433704          |2024-10-21 19:05:15.682|Issue|2  |3h 00m|
-|Marko Vranjes @12402384        |2024-10-21 19:00:48.922|Issue|2  |3h 00m|
-|Josef Rabmer @11911128         |2024-10-21 19:00:40.221|Issue|2  |3h 00m|
-|Alexander Stromberger @11915290|2024-10-21 19:00:36.466|Issue|2  |3h 00m|
-|Leonhard Ender @12027408       |2024-10-21 19:00:30.888|Issue|2  |3h 00m|
-|Leonhard Ender @12027408       |2024-10-21 18:29:33.783|Issue|8  |0h 30m|
-|Marko Vranjes @12402384        |2024-10-21 14:29:15.119|Issue|2  |3h 00m|
-|Alex Ploner @12024704          |2024-10-20 11:45:20.577|Issue|2  |1h 45m|
-|Alex Ploner @12024704          |2024-10-19 19:25:09.846|Issue|2  |1h 30m|
-|Alexander Stromberger @11915290|2024-10-19 18:54:38.360|Issue|10 |1h 00m|
-|Ilija Kulic @12433704          |2024-10-19 15:25:38.984|Issue|2  |3h 00m|
-|Josef Rabmer @11911128         |2024-10-19 00:05:33.144|Issue|2  |2h 00m|
-|Alex Ploner @12024704          |2024-10-18 22:46:22.264|Issue|2  |3h 00m|
-|Josef Rabmer @11911128         |2024-10-18 20:20:06.393|Issue|2  |4h 00m|
-|Alex Ploner @12024704          |2024-10-18 19:49:01.920|Issue|2  |4h 00m|
-|Alexander Stromberger @11915290|2024-10-18 18:46:22.582|Issue|2  |4h 00m|
-|Leonhard Ender @12027408       |2024-10-18 18:19:56.974|Issue|8  |0h 30m|
-|Leonhard Ender @12027408       |2024-10-18 17:23:19.432|Issue|2  |4h 00m|
-|Marko Vranjes @12402384        |2024-10-18 12:40:07.968|Issue|1  |0h 45m|
-|Alex Ploner @12024704          |2024-10-16 11:10:55.919|Issue|4  |1h 00m|
-|Josef Rabmer @11911128         |2024-10-16 11:10:20.867|Issue|4  |1h 00m|
-|Ilija Kulic @12433704          |2024-10-16 11:10:18.959|Issue|4  |1h 00m|
-|Leonhard Ender @12027408       |2024-10-16 11:10:13.107|Issue|4  |1h 00m|
-|Ilija Kulic @12433704          |2024-10-16 11:09:16.661|Issue|1  |0h 45m|
-|Leonhard Ender @12027408       |2024-10-16 11:07:38.698|Issue|1  |0h 45m|
-|Alex Ploner @12024704          |2024-10-16 11:06:56.322|Issue|1  |0h 45m|
-|Alexander Stromberger @11915290|2024-10-16 11:06:29.211|Issue|1  |0h 45m|
-|Josef Rabmer @11911128         |2024-10-16 11:03:44.484|Issue|1  |0h 45m|
+|user                           |date                   |type |iid|time   |
+|---                            |---                    |---  |---|---    |
+|Josef Rabmer @11911128         |2024-11-09 14:20:53.330|Issue|1  |0h 30m |
+|Josef Rabmer @11911128         |2024-11-09 14:20:33.386|Issue|1  |0h -30m|
+|Josef Rabmer @11911128         |2024-11-09 14:20:14.005|Issue|1  |0h 30m |
+|Leonhard Ender @12027408       |2024-11-07 23:49:54.828|Issue|1  |0h 30m |
+|Ilija Kulic @12433704          |2024-11-07 17:18:24.996|Issue|1  |0h 30m |
+|Leonhard Ender @12027408       |2024-11-07 13:37:20.644|Issue|14 |2h 00m |
+|Marko Vranjes @12402384        |2024-11-05 12:42:47.726|Issue|13 |2h 00m |
+|Alexander Stromberger @11915290|2024-11-05 10:33:43.489|Issue|1  |0h 30m |
+|Ilija Kulic @12433704          |2024-11-05 10:16:28.540|Issue|16 |2h 00m |
+|Alexander Stromberger @11915290|2024-11-05 10:12:59.597|Issue|15 |3h 00m |
+|Josef Rabmer @11911128         |2024-11-04 22:53:57.609|Issue|17 |2h 00m |
+|Leonhard Ender @12027408       |2024-10-30 18:32:29.887|Issue|8  |2h 00m |
+|Alex Ploner @12024704          |2024-10-30 10:59:31.371|Issue|4  |1h 00m |
+|Ilija Kulic @12433704          |2024-10-30 10:58:45.010|Issue|4  |1h 00m |
+|Alexander Stromberger @11915290|2024-10-30 10:58:43.590|Issue|4  |1h 00m |
+|Leonhard Ender @12027408       |2024-10-30 10:58:39.359|Issue|4  |1h 00m |
+|Alexander Stromberger @11915290|2024-10-30 10:58:37.626|Issue|3  |0h 15m |
+|Ilija Kulic @12433704          |2024-10-30 10:58:06.280|Issue|3  |1h 00m |
+|Marko Vranjes @12402384        |2024-10-30 10:48:01.052|Issue|4  |1h 00m |
+|Alexander Stromberger @11915290|2024-10-30 10:08:18.504|Issue|3  |0h 45m |
+|Alex Ploner @12024704          |2024-10-30 10:08:10.050|Issue|3  |1h 00m |
+|Leonhard Ender @12027408       |2024-10-30 10:07:25.062|Issue|3  |1h 00m |
+|Josef Rabmer @11911128         |2024-10-30 10:07:17.881|Issue|3  |1h 00m |
+|Marko Vranjes @12402384        |2024-10-30 09:57:01.528|Issue|3  |1h 00m |
+|Leonhard Ender @12027408       |2024-10-28 19:03:17.778|Issue|11 |1h 00m |
+|Josef Rabmer @11911128         |2024-10-28 19:00:51.515|Issue|11 |1h 00m |
+|Alexander Stromberger @11915290|2024-10-25 16:29:51.303|Issue|2  |3h 00m |
+|Alexander Stromberger @11915290|2024-10-25 16:29:26.755|Issue|10 |0h 30m |
+|Ilija Kulic @12433704          |2024-10-25 16:28:50.087|Issue|11 |1h 30m |
+|Ilija Kulic @12433704          |2024-10-25 16:28:01.390|Issue|11 |2h 30m |
+|Alex Ploner @12024704          |2024-10-25 16:27:39.615|Issue|11 |2h 30m |
+|Alexander Stromberger @11915290|2024-10-25 16:27:33.387|Issue|11 |1h 00m |
+|Josef Rabmer @11911128         |2024-10-25 16:27:19.165|Issue|11 |2h 00m |
+|Leonhard Ender @12027408       |2024-10-25 16:27:18.453|Issue|11 |2h 00m |
+|Josef Rabmer @11911128         |2024-10-25 16:27:02.143|Issue|11 |2h 30m |
+|Leonhard Ender @12027408       |2024-10-25 16:26:56.880|Issue|11 |2h 30m |
+|Alexander Stromberger @11915290|2024-10-25 16:26:54.840|Issue|11 |3h 00m |
+|Marko Vranjes @12402384        |2024-10-25 16:26:18.478|Issue|11 |2h 30m |
+|Marko Vranjes @12402384        |2024-10-25 16:25:31.949|Issue|11 |1h 00m |
+|Alex Ploner @12024704          |2024-10-23 21:16:30.094|Issue|7  |1h 30m |
+|Alex Ploner @12024704          |2024-10-23 13:57:12.266|Issue|11 |1h 00m |
+|Marko Vranjes @12402384        |2024-10-22 14:01:23.194|Issue|4  |1h 00m |
+|Marko Vranjes @12402384        |2024-10-22 13:58:43.906|Issue|2  |1h 00m |
+|Ilija Kulic @12433704          |2024-10-22 13:58:14.765|Issue|2  |1h 00m |
+|Alex Ploner @12024704          |2024-10-22 13:58:03.127|Issue|2  |1h 00m |
+|Josef Rabmer @11911128         |2024-10-22 13:57:48.716|Issue|2  |1h 00m |
+|Leonhard Ender @12027408       |2024-10-22 13:57:28.240|Issue|2  |1h 00m |
+|Alex Ploner @12024704          |2024-10-21 19:43:01.683|Issue|2  |3h 00m |
+|Ilija Kulic @12433704          |2024-10-21 19:05:15.682|Issue|2  |3h 00m |
+|Marko Vranjes @12402384        |2024-10-21 19:00:48.922|Issue|2  |3h 00m |
+|Josef Rabmer @11911128         |2024-10-21 19:00:40.221|Issue|2  |3h 00m |
+|Alexander Stromberger @11915290|2024-10-21 19:00:36.466|Issue|2  |3h 00m |
+|Leonhard Ender @12027408       |2024-10-21 19:00:30.888|Issue|2  |3h 00m |
+|Leonhard Ender @12027408       |2024-10-21 18:29:33.783|Issue|8  |0h 30m |
+|Marko Vranjes @12402384        |2024-10-21 14:29:15.119|Issue|2  |3h 00m |
+|Alex Ploner @12024704          |2024-10-20 11:45:20.577|Issue|2  |1h 45m |
+|Alex Ploner @12024704          |2024-10-19 19:25:09.846|Issue|2  |1h 30m |
+|Alexander Stromberger @11915290|2024-10-19 18:54:38.360|Issue|10 |1h 00m |
+|Ilija Kulic @12433704          |2024-10-19 15:25:38.984|Issue|2  |3h 00m |
+|Josef Rabmer @11911128         |2024-10-19 00:05:33.144|Issue|2  |2h 00m |
+|Alex Ploner @12024704          |2024-10-18 22:46:22.264|Issue|2  |3h 00m |
+|Josef Rabmer @11911128         |2024-10-18 20:20:06.393|Issue|2  |4h 00m |
+|Alex Ploner @12024704          |2024-10-18 19:49:01.920|Issue|2  |4h 00m |
+|Alexander Stromberger @11915290|2024-10-18 18:46:22.582|Issue|2  |4h 00m |
+|Leonhard Ender @12027408       |2024-10-18 18:19:56.974|Issue|8  |0h 30m |
+|Leonhard Ender @12027408       |2024-10-18 17:23:19.432|Issue|2  |4h 00m |
+|Marko Vranjes @12402384        |2024-10-18 12:40:07.968|Issue|1  |0h 45m |
+|Alex Ploner @12024704          |2024-10-16 11:10:55.919|Issue|4  |1h 00m |
+|Josef Rabmer @11911128         |2024-10-16 11:10:20.867|Issue|4  |1h 00m |
+|Ilija Kulic @12433704          |2024-10-16 11:10:18.959|Issue|4  |1h 00m |
+|Leonhard Ender @12027408       |2024-10-16 11:10:13.107|Issue|4  |1h 00m |
+|Ilija Kulic @12433704          |2024-10-16 11:09:16.661|Issue|1  |0h 45m |
+|Leonhard Ender @12027408       |2024-10-16 11:07:38.698|Issue|1  |0h 45m |
+|Alex Ploner @12024704          |2024-10-16 11:06:56.322|Issue|1  |0h 45m |
+|Alexander Stromberger @11915290|2024-10-16 11:06:29.211|Issue|1  |0h 45m |
+|Josef Rabmer @11911128         |2024-10-16 11:03:44.484|Issue|1  |0h 45m |
