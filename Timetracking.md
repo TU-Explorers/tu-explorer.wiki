@@ -5,14 +5,14 @@
 |2024-42|7h 45m                   |5h 45m                            |12h 00m                 |6h 15m                     |0h 45m                    |4h 45m                  |
 |2024-43|8h 30m                   |10h 30m                           |9h 00m                  |9h 00m                     |11h 30m                   |8h 00m                  |
 |2024-44|2h 00m                   |2h 00m                            |2h 00m                  |5h 00m                     |2h 00m                    |2h 00m                  |
-|2024-45|2h 30m                   |3h 30m                            |0h 00m                  |2h 30m                     |2h 00m                    |2h 30m                  |
+|2024-45|2h 50m                   |3h 30m                            |0h 00m                  |2h 30m                     |2h 00m                    |2h 30m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 121h 45m
+* **total spent**: 122h 05m
 
-* **Josef Rabmer @11911128**: 20h 45m
+* **Josef Rabmer @11911128**: 21h 05m
 * **Alexander Stromberger @11915290**: 21h 45m
 * **Alex Ploner @12024704**: 23h 00m
 * **Leonhard Ender @12027408**: 22h 45m
@@ -38,7 +38,7 @@
 |7  |Document Testing Strategy              |1h 30m |0h 00m        |
 |6  |Information Slider Prototype           |0h 00m |0h 00m        |
 |5  |Floor Change UI Prototype              |0h 00m |0h 00m        |
-|4  |Internal Meetings                      |10h 00m|0h 00m        |
+|4  |Internal Meetings                      |10h 20m|0h 00m        |
 |3  |Management Reviews (MR)                |6h 00m |0h 00m        |
 |2  |Project Proposal                       |56h 15m|0h 00m        |
 |1  |Weekly Standups (Jour Fixe)            |6h 30m |0h 00m        |
@@ -52,6 +52,7 @@
 
 |user                           |date                   |type |iid|time   |
 |---                            |---                    |---  |---|---    |
+|Josef Rabmer @11911128         |2024-11-09 14:21:31.940|Issue|4  |0h 20m |
 |Josef Rabmer @11911128         |2024-11-09 14:20:53.330|Issue|1  |0h 30m |
 |Josef Rabmer @11911128         |2024-11-09 14:20:33.386|Issue|1  |0h -30m|
 |Josef Rabmer @11911128         |2024-11-09 14:20:14.005|Issue|1  |0h 30m |
