@@ -1,6 +1,7 @@
 ---
-title: meetings/Sprint Planning CW46
+title: Sprint Planning CW46
 ---
+
 
 # Sprint Planning, Week 46
 
