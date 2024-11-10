@@ -23,6 +23,8 @@
 
 |iid|title                                                      |spent  |total estimate|
 |---|---                                                        |---    |---           |
+|24 |Frontend Room Info WIndow                                  |0h 00m |0h 00m        |
+|23 |Frontend Search                                            |0h 00m |0h 00m        |
 |22 |Elasticsearch Setup                                        |0h 00m |0h 00m        |
 |21 |Backend: Implement API spec (scope GeoObjects and Importer)|0h 00m |0h 00m        |
 |20 |CI/CD Pipeline                                             |0h 00m |0h 00m        |
