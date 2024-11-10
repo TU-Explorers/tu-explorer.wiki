@@ -1,4 +1,7 @@
-# Spring Planning, Week ...
+---
+title: Sprint Planning
+---
+# Sprint Planning, Week ...
 
 Date
 Time
