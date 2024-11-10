@@ -1,9 +1,10 @@
 ---
 title: meetings/Sprint Planning CW46
 ---
+
 # Sprint Planning, Week 46
 
-November 11th 2024, Time?
+November 11th 2024, 18:00 - 19:00
 
 Attendance: 
 | Matrikelnummer | Last Name | First Name | Email | 
