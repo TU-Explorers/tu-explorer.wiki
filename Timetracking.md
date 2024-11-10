@@ -50,10 +50,11 @@
 
 ### MERGE REQUESTS
 
-|iid|title                         |spent |total estimate|
-|---|---                           |---   |---           |
-|2  |Added initial backend API spec|0h 20m|0h 00m        |
-|1  |Backend setup                 |0h 10m|0h 00m        |
+|iid|title                                         |spent |total estimate|
+|---|---                                           |---   |---           |
+|3  |Added docker-compose file for local deployment|0h 00m|0h 00m        |
+|2  |Added initial backend API spec                |0h 20m|0h 00m        |
+|1  |Backend setup                                 |0h 10m|0h 00m        |
 
 ### TIME RECORDS
 
