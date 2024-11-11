@@ -6,18 +6,18 @@
 |2024-43|8h 30m                   |10h 30m                           |9h 00m                  |9h 00m                     |11h 30m                   |8h 00m                  |
 |2024-44|2h 00m                   |2h 00m                            |2h 00m                  |5h 00m                     |2h 00m                    |2h 00m                  |
 |2024-45|3h 50m                   |3h 40m                            |0h 50m                  |3h 40m                     |2h 00m                    |5h 30m                  |
-|2024-46|3h 00m                   |0h 00m                            |0h 00m                  |0h 00m                     |3h 00m                    |0h 00m                  |
+|2024-46|3h 00m                   |0h 00m                            |0h 00m                  |0h 00m                     |3h 20m                    |0h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 134h 15m
+* **total spent**: 134h 35m
 
 * **Josef Rabmer @11911128**: 25h 05m
 * **Alexander Stromberger @11915290**: 21h 55m
 * **Alex Ploner @12024704**: 23h 50m
 * **Leonhard Ender @12027408**: 23h 55m
-* **Marko Vranjes @12402384**: 19h 15m
+* **Marko Vranjes @12402384**: 19h 35m
 * **Ilija Kulic @12433704**: 20h 15m
 
 ### ISSUES
@@ -44,7 +44,7 @@
 |7  |Document Testing Strategy                                  |1h 30m |0h 00m        |
 |6  |Information Slider Prototype                               |0h 00m |0h 00m        |
 |5  |Floor Change UI Prototype                                  |0h 00m |0h 00m        |
-|4  |Internal Meetings                                          |12h 00m|0h 00m        |
+|4  |Internal Meetings                                          |12h 20m|0h 00m        |
 |3  |Management Reviews (MR)                                    |6h 00m |0h 00m        |
 |2  |Project Proposal                                           |56h 15m|0h 00m        |
 |1  |Weekly Standups (Jour Fixe)                                |7h 00m |0h 00m        |
@@ -62,6 +62,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Marko Vranjes @12402384        |2024-11-11 18:03:38.399|Issue        |4  |0h 20m |
 |Marko Vranjes @12402384        |2024-11-11 17:59:12.725|Issue        |13 |2h 00m |
 |Josef Rabmer @11911128         |2024-11-11 14:11:27.522|Issue        |20 |3h 00m |
 |Marko Vranjes @12402384        |2024-11-11 09:35:46.746|Issue        |4  |1h 00m |
