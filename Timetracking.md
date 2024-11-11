@@ -6,25 +6,25 @@
 |2024-43|8h 30m                   |10h 30m                           |9h 00m                  |9h 00m                     |11h 30m                   |8h 00m                  |
 |2024-44|2h 00m                   |2h 00m                            |2h 00m                  |5h 00m                     |2h 00m                    |2h 00m                  |
 |2024-45|3h 50m                   |3h 40m                            |0h 50m                  |3h 40m                     |2h 00m                    |5h 30m                  |
-|2024-46|4h 00m                   |0h 00m                            |1h 00m                  |1h 15m                     |4h 20m                    |1h 30m                  |
+|2024-46|4h 00m                   |0h 00m                            |1h 00m                  |1h 15m                     |4h 20m                    |2h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 140h 20m
+* **total spent**: 140h 50m
 
 * **Josef Rabmer @11911128**: 26h 05m
 * **Alexander Stromberger @11915290**: 21h 55m
 * **Alex Ploner @12024704**: 24h 50m
 * **Leonhard Ender @12027408**: 25h 10m
 * **Marko Vranjes @12402384**: 20h 35m
-* **Ilija Kulic @12433704**: 21h 45m
+* **Ilija Kulic @12433704**: 22h 15m
 
 ### ISSUES
 
 |iid|title                                                      |spent  |total estimate|
 |---|---                                                        |---    |---           |
-|30 |Multi-Stage Dockerfile - frontend                          |0h 00m |0h 00m        |
+|30 |Multi-Stage Dockerfile - frontend                          |0h 30m |0h 00m        |
 |29 |Wiki Logs for Meetings                                     |0h 15m |0h 00m        |
 |28 |wiki: add ant design to tech stack docs                    |0h 00m |0h 00m        |
 |27 |Importer: Datasources TISS + GeoServer for room data       |0h 00m |0h 00m        |
@@ -71,6 +71,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Ilija Kulic @12433704          |2024-11-11 23:32:51.226|Issue        |30 |0h 30m |
 |Ilija Kulic @12433704          |2024-11-11 23:32:35.757|Issue        |25 |0h 30m |
 |Alex Ploner @12024704          |2024-11-11 20:38:44.241|Issue        |4  |1h 00m |
 |Ilija Kulic @12433704          |2024-11-11 19:21:17.246|Issue        |4  |1h 00m |
