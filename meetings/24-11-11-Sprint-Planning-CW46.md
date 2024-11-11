@@ -1,8 +1,6 @@
 ---
 title: 11/11 Sprint Planning CW46
 ---
-
-
 # Sprint Planning, Week 46
 
 November 11th 2024, 18:00 - 19:00
@@ -50,7 +48,7 @@ Attendance:
 - Use multi-stage docker files to build the backend
 - Add ant design to tech stack
 
-### Organisational
+### Organizational
 - Marko can't be there in person for JF tomorrow 
   - Tutor has been contacted, but no reply yet
   - Marko will join remotely from the bus if possible
