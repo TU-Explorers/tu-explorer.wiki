@@ -54,6 +54,7 @@
 
 |iid|title                                                |spent |total estimate|
 |---|---                                                  |---   |---           |
+|5  |Importer service setup                               |0h 00m|0h 00m        |
 |4  |Frontend app repository skeleton with map library PoC|0h 00m|0h 00m        |
 |3  |Added docker-compose file for local deployment       |0h 00m|0h 00m        |
 |2  |Added initial backend API spec                       |0h 20m|0h 00m        |
