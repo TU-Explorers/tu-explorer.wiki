@@ -1,7 +1,7 @@
 This page contains information about how we test the project.
 
 # Testing Scope
-When testing we focus on the core components: backend (Quarkus with MongoDB and Elasticsearch) and frontend (React). The data sources and crawlers used to gather data are excluded from testing. The primary objective is to validate system functionality and compatibility, following a Test-Driven Development (TDD) approach.
+When testing we focus on the core components: backend (Quarkus with MongoDB and Elasticsearch) and frontend (React). For data sources and importers used to gather data we just implement a few basic integration tests for testing the sanity of the setup. The primary objective is to validate system functionality and compatibility, following a Test-Driven Development (TDD) approach.
 
 
 **Backend**:
@@ -17,6 +17,11 @@ When testing we focus on the core components: backend (Quarkus with MongoDB and 
 * Integration Testing
   * Objective: Ensure that components are visible and display the right content under specific conditions
   * Tools: Vitest with React Testing Librart, jsdom, and jest-dom
+
+**Data Sources & Importers**
+* Integration Testing
+  * Objective: Test the sanity of the setup. Are the data soruces available/online, does the scraping work.
+  * Out of scope: automated checking for correct structure of data gathered.
 
 **System Testing**:
 * The usability tests will be performed manually
