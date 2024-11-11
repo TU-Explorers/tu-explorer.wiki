@@ -59,6 +59,8 @@
 
 |iid|title                                                |spent |total estimate|
 |---|---                                                  |---   |---           |
+|7  |Frontend app dockerfile                              |0h 00m|0h 00m        |
+|6  |multistage build dockerfile - quarkus jvm mode       |0h 00m|0h 00m        |
 |5  |Importer service setup                               |0h 00m|0h 00m        |
 |4  |Frontend app repository skeleton with map library PoC|0h 00m|0h 00m        |
 |3  |Added docker-compose file for local deployment       |0h 00m|0h 00m        |
