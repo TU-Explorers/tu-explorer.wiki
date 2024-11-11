@@ -2,6 +2,7 @@
 title: 11/11 Sprint Planning CW46
 ---
 
+
 # Sprint Planning, Week 46
 
 November 11th 2024, 18:00 - 19:00
@@ -22,31 +23,31 @@ Attendance:
 - API spec (#15): is undergoing very minor changes, will be merged later today
 - Docker compose (#18): done, will be merged today
   - new issue (#25) for creating (multi-stage) docker files
-- frontend setup (#13): merge request filed today, will be reviewed by tomorrow
-- importer setup (#16): merged 
-- testing strategy wiki page (#7): done
+- Frontend setup (#13): merge request filed today, will be reviewed by tomorrow
+- Importer setup (#16): merged 
+- Testing strategy wiki page (#7): done
 - SCRUM guidelines (#9) and Veranstaltungskalender Analysis (#12) remain in backlog
 - CI/CD pipeline (#20) will be done in next sprint
 
 
 ### Planning for Next Sprint:
-- three issues for frontend: search (#23), info window (#24), and map rework (#26)
-- one issue for setting up elasticsearch (#22)
-- one issue for gathering room data from tiss and the geoserver to facilitate search (#27)
-- one issue for implementing api spec in backend (#21)
+- Three issues for frontend: search (#23), info window (#24), and map rework (#26)
+- One issue for setting up elasticsearch (#22)
+- One issue for gathering room data from tiss and the geoserver to facilitate search (#27)
+- One issue for implementing api spec in backend (#21)
 
 
 ### General Discussion:
-- should we work contract-first on the backend?
-  - implement api as good as we can OR generate resources from spec
-  - will be decided by Josef and AlexS next week
-- what happens if the importer tries to add the same event twice?
-  - importer has to guarantee that no event is added twice with different ids (i.e. the ids have to be built deterministically) 
+- Should we work contract-first on the backend?
+  - Implement api as good as we can OR generate resources from spec
+  - Will be decided by Josef and AlexS next week
+- What happens if the importer tries to add the same event twice?
+  - Importer has to guarantee that no event is added twice with different ids (i.e. the ids have to be built deterministically) 
 
 
-### Decisions:
-- extend sprints to 2 weeks
-- use multi-stage docker files to build the backend
+### Misc. Decisions:
+- Extend sprints to 2 weeks
+- Use multi-stage docker files to build the backend
 - Add ant design to tech stack
 
 ### Organisational
