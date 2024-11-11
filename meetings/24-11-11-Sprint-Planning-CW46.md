@@ -1,6 +1,7 @@
 ---
 title: 11/11 Sprint Planning CW46
 ---
+
 # Sprint Planning, Week 46
 
 November 11th 2024, 18:00 - 19:00
@@ -16,7 +17,7 @@ Attendance:
 | 11911128 | Rabmer 	    | Josef 	| josef.rabmer@tuwien.ac.at           |
 
 
-### Discussion of last sprint:
+### Discussion of Last Sprint:
 - Backend setup (#14): merged
 - API spec (#15): is undergoing very minor changes, will be merged later today
 - Docker compose (#18): done, will be merged today
@@ -28,7 +29,7 @@ Attendance:
 - CI/CD pipeline (#20) will be done in next sprint
 
 
-### Planning for next sprint:
+### Planning for Next Sprint:
 - three issues for frontend: search (#23), info window (#24), and map rework (#26)
 - one issue for setting up elasticsearch (#22)
 - one issue for gathering room data from tiss and the geoserver to facilitate search (#27)
