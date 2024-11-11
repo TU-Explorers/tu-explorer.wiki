@@ -24,7 +24,7 @@
 
 |iid|title                                                      |spent  |total estimate|
 |---|---                                                        |---    |---           |
-|25 |Multi-Stage Docker Files for Backend                       |0h 00m |0h 00m        |
+|25 |Multi-Stage Docker Files for frontend-app and backend      |0h 00m |0h 00m        |
 |24 |Room Info WIndow                                           |0h 00m |0h 00m        |
 |23 |Frontend Search                                            |0h 00m |0h 00m        |
 |22 |Elasticsearch Setup                                        |0h 00m |0h 00m        |
