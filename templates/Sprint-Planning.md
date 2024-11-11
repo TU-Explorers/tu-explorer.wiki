@@ -3,8 +3,7 @@ title: Sprint Planning
 ---
 # Sprint Planning, Week ...
 
-Date
-Time
+Month xth, 2024, begintime - endtime
 
 Attendance: 
 | Matrikelnummer | Last Name | First Name | Email | 
@@ -17,6 +16,19 @@ Attendance:
 |11911128 	| Rabmer 	    | Josef 	| josef.rabmer@tuwien.ac.at           |
 
 
-### We did:
 
+### Discussion of Last Sprint:
+- ...
+
+### Planning for Next Sprint:
+- ...
+
+### General Discussion:
+- ...
+
+
+### Misc. Decisions:
+- ...
+
+### Organizational
 - ...
