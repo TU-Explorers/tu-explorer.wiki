@@ -24,6 +24,7 @@
 
 |iid|title                                                      |spent  |total estimate|
 |---|---                                                        |---    |---           |
+|30 |Multi-Staegd Dockerfile - frontend                         |0h 00m |0h 00m        |
 |29 |Wiki Logs for Meetings                                     |0h 15m |0h 00m        |
 |28 |wiki: add ant design to tech stack docs                    |0h 00m |0h 00m        |
 |27 |Importer: Datasources TISS + GeoServer for room data       |0h 00m |0h 00m        |
