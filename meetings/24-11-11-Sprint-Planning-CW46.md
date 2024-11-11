@@ -4,6 +4,7 @@ title: 11/11 Sprint Planning CW46
 
 
 
+
 # Sprint Planning, Week 46
 
 November 11th 2024, 18:00 - 19:00
@@ -25,3 +26,4 @@ Attendance:
 - will the FE/Importer use libraries generated from the spec?
 - how does the "click on building" interaction work in the frontend?
 - what happens if the importer tries to add the same event twice?
+- Finish merging all of the setups
