@@ -29,7 +29,7 @@
 |28 |wiki: add ant design to tech stack docs                    |0h 00m |0h 00m        |
 |27 |Importer: Datasources TISS + GeoServer for room data       |0h 00m |0h 00m        |
 |26 |Frontend Better Map Integration                            |0h 00m |0h 00m        |
-|25 |Multi-Stage Docker Files for frontend-app and backend      |0h 00m |0h 00m        |
+|25 |Multi-Stage Docker File - backend                          |0h 00m |0h 00m        |
 |24 |Room Info WIndow                                           |0h 00m |0h 00m        |
 |23 |Frontend Search                                            |0h 00m |0h 00m        |
 |22 |Elasticsearch Setup                                        |0h 00m |0h 00m        |
