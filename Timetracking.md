@@ -6,17 +6,17 @@
 |2024-43|8h 30m                   |10h 30m                           |9h 00m                  |9h 00m                     |11h 30m                   |8h 00m                  |
 |2024-44|2h 00m                   |2h 00m                            |2h 00m                  |5h 00m                     |2h 00m                    |2h 00m                  |
 |2024-45|3h 50m                   |3h 40m                            |0h 50m                  |3h 40m                     |2h 00m                    |5h 30m                  |
-|2024-46|4h 00m                   |0h 00m                            |0h 00m                  |1h 00m                     |4h 20m                    |0h 00m                  |
+|2024-46|4h 00m                   |0h 00m                            |0h 00m                  |1h 15m                     |4h 20m                    |0h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 137h 35m
+* **total spent**: 137h 50m
 
 * **Josef Rabmer @11911128**: 26h 05m
 * **Alexander Stromberger @11915290**: 21h 55m
 * **Alex Ploner @12024704**: 23h 50m
-* **Leonhard Ender @12027408**: 24h 55m
+* **Leonhard Ender @12027408**: 25h 10m
 * **Marko Vranjes @12402384**: 20h 35m
 * **Ilija Kulic @12433704**: 20h 15m
 
@@ -24,6 +24,7 @@
 
 |iid|title                                                      |spent  |total estimate|
 |---|---                                                        |---    |---           |
+|29 |Wiki Logs for Meetings                                     |0h 15m |0h 00m        |
 |28 |wiki: add ant design to tech stack docs                    |0h 00m |0h 00m        |
 |27 |Importer: Datasources TISS + GeoServer for room data       |0h 00m |0h 00m        |
 |26 |Frontend Better Map Integration                            |0h 00m |0h 00m        |
@@ -67,6 +68,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Leonhard Ender @12027408       |2024-11-11 19:12:44.466|Issue        |29 |0h 15m |
 |Josef Rabmer @11911128         |2024-11-11 19:02:46.920|Issue        |4  |1h 00m |
 |Marko Vranjes @12402384        |2024-11-11 19:01:47.645|Issue        |4  |1h 00m |
 |Leonhard Ender @12027408       |2024-11-11 19:00:56.572|Issue        |4  |1h 00m |
