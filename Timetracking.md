@@ -6,15 +6,15 @@
 |2024-43|8h 30m                   |10h 30m                           |9h 00m                  |9h 00m                     |11h 30m                   |8h 00m                  |
 |2024-44|2h 00m                   |2h 00m                            |2h 00m                  |5h 00m                     |2h 00m                    |2h 00m                  |
 |2024-45|3h 50m                   |3h 40m                            |0h 50m                  |3h 40m                     |2h 00m                    |5h 30m                  |
-|2024-46|4h 00m                   |0h 00m                            |1h 00m                  |1h 15m                     |4h 20m                    |2h 00m                  |
+|2024-46|4h 00m                   |1h 00m                            |1h 00m                  |1h 15m                     |4h 20m                    |2h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 140h 50m
+* **total spent**: 141h 50m
 
 * **Josef Rabmer @11911128**: 26h 05m
-* **Alexander Stromberger @11915290**: 21h 55m
+* **Alexander Stromberger @11915290**: 22h 55m
 * **Alex Ploner @12024704**: 24h 50m
 * **Leonhard Ender @12027408**: 25h 10m
 * **Marko Vranjes @12402384**: 20h 35m
@@ -50,7 +50,7 @@
 |7  |Document Testing Strategy                                  |1h 30m |0h 00m        |
 |6  |Information Slider Prototype                               |0h 00m |0h 00m        |
 |5  |Floor Change UI Prototype                                  |0h 00m |0h 00m        |
-|4  |Internal Meetings                                          |17h 20m|0h 00m        |
+|4  |Internal Meetings                                          |18h 20m|0h 00m        |
 |3  |Management Reviews (MR)                                    |6h 00m |0h 00m        |
 |2  |Project Proposal                                           |56h 15m|0h 00m        |
 |1  |Weekly Standups (Jour Fixe)                                |7h 00m |0h 00m        |
@@ -71,6 +71,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Alexander Stromberger @11915290|2024-11-12 10:08:14.289|Issue        |4  |1h 00m |
 |Ilija Kulic @12433704          |2024-11-11 23:32:51.226|Issue        |30 |0h 30m |
 |Ilija Kulic @12433704          |2024-11-11 23:32:35.757|Issue        |25 |0h 30m |
 |Alex Ploner @12024704          |2024-11-11 20:38:44.241|Issue        |4  |1h 00m |
