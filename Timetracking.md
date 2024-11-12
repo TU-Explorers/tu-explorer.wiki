@@ -6,14 +6,14 @@
 |2024-43|8h 30m                   |10h 30m                           |9h 00m                  |9h 00m                     |11h 30m                   |8h 00m                  |
 |2024-44|2h 00m                   |2h 00m                            |2h 00m                  |5h 00m                     |2h 00m                    |2h 00m                  |
 |2024-45|3h 50m                   |3h 40m                            |0h 50m                  |3h 40m                     |2h 00m                    |5h 30m                  |
-|2024-46|4h 00m                   |2h 30m                            |1h 00m                  |1h 15m                     |4h 20m                    |2h 00m                  |
+|2024-46|4h 30m                   |2h 30m                            |1h 00m                  |1h 15m                     |4h 20m                    |2h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 143h 20m
+* **total spent**: 143h 50m
 
-* **Josef Rabmer @11911128**: 26h 05m
+* **Josef Rabmer @11911128**: 26h 35m
 * **Alexander Stromberger @11915290**: 24h 25m
 * **Alex Ploner @12024704**: 24h 50m
 * **Leonhard Ender @12027408**: 25h 10m
@@ -24,6 +24,7 @@
 
 |iid|title                                                      |spent  |total estimate|
 |---|---                                                        |---    |---           |
+|31 |Integration Test Setup for Importer                        |0h 00m |0h 00m        |
 |30 |Multi-Stage Dockerfile - frontend                          |0h 30m |0h 00m        |
 |29 |Wiki Logs for Meetings                                     |0h 15m |0h 00m        |
 |28 |wiki: add ant design to tech stack docs                    |0h 00m |0h 00m        |
@@ -59,10 +60,10 @@
 
 |iid|title                                                |spent |total estimate|
 |---|---                                                  |---   |---           |
-|7  |Frontend app dockerfile                              |0h 00m|0h 00m        |
-|6  |multistage build dockerfile - quarkus jvm mode       |0h 00m|0h 00m        |
+|7  |Frontend app dockerfile                              |0h 10m|0h 00m        |
+|6  |multistage build dockerfile - quarkus jvm mode       |0h 05m|0h 00m        |
 |5  |Importer service setup                               |0h 00m|0h 00m        |
-|4  |Frontend app repository skeleton with map library PoC|0h 00m|0h 00m        |
+|4  |Frontend app repository skeleton with map library PoC|0h 15m|0h 00m        |
 |3  |Added docker-compose file for local deployment       |0h 00m|0h 00m        |
 |2  |Added initial backend API spec                       |0h 20m|0h 00m        |
 |1  |Backend setup                                        |0h 10m|0h 00m        |
@@ -71,6 +72,9 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Josef Rabmer @11911128         |2024-11-12 23:37:10.282|Merge Request|4  |0h 15m |
+|Josef Rabmer @11911128         |2024-11-12 23:36:52.180|Merge Request|6  |0h 05m |
+|Josef Rabmer @11911128         |2024-11-12 23:36:41.434|Merge Request|7  |0h 10m |
 |Alexander Stromberger @11915290|2024-11-12 10:08:41.486|Issue        |15 |1h 30m |
 |Alexander Stromberger @11915290|2024-11-12 10:08:14.289|Issue        |4  |1h 00m |
 |Ilija Kulic @12433704          |2024-11-11 23:32:51.226|Issue        |30 |0h 30m |
