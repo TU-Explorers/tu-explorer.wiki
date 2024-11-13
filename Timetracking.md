@@ -6,15 +6,15 @@
 |2024-43|8h 30m                   |10h 30m                           |9h 00m                  |9h 00m                     |11h 30m                   |8h 00m                  |
 |2024-44|2h 00m                   |2h 00m                            |2h 00m                  |5h 00m                     |2h 00m                    |2h 00m                  |
 |2024-45|3h 50m                   |3h 40m                            |0h 50m                  |3h 40m                     |2h 00m                    |5h 30m                  |
-|2024-46|6h 00m                   |2h 30m                            |1h 00m                  |1h 15m                     |4h 20m                    |2h 00m                  |
+|2024-46|6h 00m                   |10h 30m                           |1h 00m                  |1h 15m                     |4h 20m                    |2h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 145h 20m
+* **total spent**: 153h 20m
 
 * **Josef Rabmer @11911128**: 28h 05m
-* **Alexander Stromberger @11915290**: 24h 25m
+* **Alexander Stromberger @11915290**: 32h 25m
 * **Alex Ploner @12024704**: 24h 50m
 * **Leonhard Ender @12027408**: 25h 10m
 * **Marko Vranjes @12402384**: 20h 35m
@@ -34,7 +34,7 @@
 |24 |Room Info WIndow                                           |0h 00m |0h 00m        |
 |23 |Frontend Search                                            |0h 00m |0h 00m        |
 |22 |Elasticsearch Setup                                        |0h 00m |0h 00m        |
-|21 |Backend: Implement API spec (scope GeoObjects and Importer)|0h 00m |0h 00m        |
+|21 |Backend: Implement API spec (scope GeoObjects and Importer)|8h 00m |0h 00m        |
 |20 |CI/CD Pipeline                                             |3h 00m |0h 00m        |
 |19 |Kubernetes Deployment                                      |1h 00m |0h 00m        |
 |18 |Docker Compose                                             |3h 00m |0h 00m        |
@@ -72,6 +72,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Alexander Stromberger @11915290|2024-11-13 14:49:26.635|Issue        |21 |8h 00m |
 |Josef Rabmer @11911128         |2024-11-13 14:24:05.367|Issue        |9  |1h 30m |
 |Josef Rabmer @11911128         |2024-11-12 23:37:10.282|Merge Request|4  |0h 15m |
 |Josef Rabmer @11911128         |2024-11-12 23:36:52.180|Merge Request|6  |0h 05m |
