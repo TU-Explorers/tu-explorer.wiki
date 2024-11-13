@@ -1,6 +1,7 @@
 ---
 title: General Guidelines
 ---
+
 # Time tracking
 
 We keep track of the time we spend on the project and its features or tasks. In order to transparently do so, create tickets in the provided Gitlab project corresponding to the tasks you perform.
