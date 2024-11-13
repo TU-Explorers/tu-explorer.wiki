@@ -60,6 +60,7 @@
 
 |iid|title                                                |spent |total estimate|
 |---|---                                                  |---   |---           |
+|8  |Implemented basic template integration test          |0h 00m|0h 00m        |
 |7  |Frontend app dockerfile                              |0h 10m|0h 00m        |
 |6  |multistage build dockerfile - quarkus jvm mode       |0h 05m|0h 00m        |
 |5  |Importer service setup                               |0h 00m|0h 00m        |
