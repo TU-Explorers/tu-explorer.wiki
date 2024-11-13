@@ -1,3 +1,4 @@
 ---
-title: docs/Milestones
+title: Milestones
 ---
+
