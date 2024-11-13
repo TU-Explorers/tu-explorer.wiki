@@ -16,6 +16,7 @@ After one week we meet again and have a smaller sprint meeting. Everyone provide
 # After the sprint
 Once the two weeks are over the sprint ends. The process begins again in Section [Sprint Planning](#sprint-planning)
 
-
+# Other SCRUM related Topics
+We will use an [online scrum poker tool](https://planningpokeronline.com/) to estimate the effort of all features in the iceberg list.
 
 See also [SCRUM slides from SEPM on TUWEL](https://tuwel.tuwien.ac.at/mod/resource/view.php?id=1776883) and [ASE Artifacts page on TUWEL](https://tuwel.tuwien.ac.at/mod/page/view.php?id=199566).
