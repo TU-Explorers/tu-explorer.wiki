@@ -1,7 +1,7 @@
 This Gitlab Wiki is used as part of our project to document all of our work, meetings and other artifacts. There are four sections being:
 1. [[Development]]
 2. [[Documentation|docs]]
-3. [[meetings]]
+3. [[Meetings|meetings]]
 4. [[Timetracking]]
 
 # Development
