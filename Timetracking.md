@@ -6,24 +6,28 @@
 |2024-43|8h 30m                   |10h 30m                           |9h 00m                  |9h 00m                     |11h 30m                   |8h 00m                  |
 |2024-44|2h 00m                   |2h 00m                            |2h 00m                  |5h 00m                     |2h 00m                    |2h 00m                  |
 |2024-45|3h 50m                   |3h 40m                            |0h 50m                  |3h 40m                     |2h 00m                    |5h 30m                  |
-|2024-46|6h 00m                   |10h 30m                           |1h 00m                  |1h 15m                     |4h 20m                    |2h 00m                  |
+|2024-46|6h 00m                   |10h 30m                           |1h 00m                  |1h 15m                     |4h 20m                    |2h 30m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 153h 20m
+* **total spent**: 153h 50m
 
 * **Josef Rabmer @11911128**: 28h 05m
 * **Alexander Stromberger @11915290**: 32h 25m
 * **Alex Ploner @12024704**: 24h 50m
 * **Leonhard Ender @12027408**: 25h 10m
 * **Marko Vranjes @12402384**: 20h 35m
-* **Ilija Kulic @12433704**: 22h 15m
+* **Ilija Kulic @12433704**: 22h 45m
 
 ### ISSUES
 
 |iid|title                                                      |spent  |total estimate|
 |---|---                                                        |---    |---           |
+|35 |Backend API for Search                                     |0h 00m |0h 00m        |
+|34 |Expose Elastic Search API to Backend                       |0h 00m |0h 00m        |
+|33 |Index and Map Data                                         |0h 00m |0h 00m        |
+|32 |Fetch data from backend                                    |0h 00m |0h 00m        |
 |31 |Integration Test Setup for Importer                        |0h 00m |0h 00m        |
 |30 |Multi-Stage Dockerfile - frontend                          |0h 30m |0h 00m        |
 |29 |Wiki Logs for Meetings                                     |0h 15m |0h 00m        |
@@ -60,9 +64,10 @@
 
 |iid|title                                                |spent |total estimate|
 |---|---                                                  |---   |---           |
+|9  |Importer: Datasources TISS + GeoServer for room data |0h 20m|0h 00m        |
 |8  |Implemented basic template integration test          |0h 00m|0h 00m        |
-|7  |Frontend app dockerfile                              |0h 10m|0h 00m        |
-|6  |multistage build dockerfile - quarkus jvm mode       |0h 05m|0h 00m        |
+|7  |Frontend app dockerfile                              |0h 15m|0h 00m        |
+|6  |multistage build dockerfile - quarkus jvm mode       |0h 10m|0h 00m        |
 |5  |Importer service setup                               |0h 00m|0h 00m        |
 |4  |Frontend app repository skeleton with map library PoC|0h 15m|0h 00m        |
 |3  |Added docker-compose file for local deployment       |0h 00m|0h 00m        |
@@ -73,6 +78,9 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Ilija Kulic @12433704          |2024-11-13 18:03:55.067|Merge Request|9  |0h 20m |
+|Ilija Kulic @12433704          |2024-11-13 16:58:38.779|Merge Request|6  |0h 05m |
+|Ilija Kulic @12433704          |2024-11-13 16:58:14.645|Merge Request|7  |0h 05m |
 |Alexander Stromberger @11915290|2024-11-13 14:49:26.635|Issue        |21 |8h 00m |
 |Josef Rabmer @11911128         |2024-11-13 14:24:05.367|Issue        |9  |1h 30m |
 |Josef Rabmer @11911128         |2024-11-12 23:37:10.282|Merge Request|4  |0h 15m |
