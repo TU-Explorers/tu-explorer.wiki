@@ -1,6 +1,7 @@
 ---
-title: meetings/11/12 Jour Fixe CW46
+title: 11/12 Jour Fixe CW46
 ---
+
 # JF CW46
 
 November 12th, 2024, 10:00 - 11:00
