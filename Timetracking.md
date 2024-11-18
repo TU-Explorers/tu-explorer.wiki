@@ -65,7 +65,7 @@
 
 |iid|title                                                |spent |total estimate|
 |---|---                                                  |---   |---           |
-|10 |Ci Pipeline                                          |0h 00m|0h 00m        |
+|10 |Draft: Ci Pipeline                                   |0h 00m|0h 00m        |
 |9  |Importer: Datasources TISS + GeoServer for room data |4h 20m|0h 00m        |
 |8  |Implemented basic template integration test          |0h 00m|0h 00m        |
 |7  |Frontend app dockerfile                              |0h 15m|0h 00m        |
