@@ -7,15 +7,16 @@
 |2024-44|2h 00m                   |2h 00m                            |2h 00m                  |5h 00m                     |2h 00m                    |2h 00m                  |
 |2024-45|3h 50m                   |3h 40m                            |0h 50m                  |3h 40m                     |2h 00m                    |5h 30m                  |
 |2024-46|6h 30m                   |10h 30m                           |1h 00m                  |2h 15m                     |7h 20m                    |6h 30m                  |
+|2024-47|0h 00m                   |0h 00m                            |7h 00m                  |0h 00m                     |0h 00m                    |0h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 162h 20m
+* **total spent**: 169h 20m
 
 * **Josef Rabmer @11911128**: 28h 35m
 * **Alexander Stromberger @11915290**: 32h 25m
-* **Alex Ploner @12024704**: 24h 50m
+* **Alex Ploner @12024704**: 31h 50m
 * **Leonhard Ender @12027408**: 26h 10m
 * **Marko Vranjes @12402384**: 23h 35m
 * **Ilija Kulic @12433704**: 26h 45m
@@ -36,7 +37,7 @@
 |26 |Frontend Better Map Integration                            |1h 00m |0h 00m        |
 |25 |Multi-Stage Docker File - backend                          |0h 30m |0h 00m        |
 |24 |Room Info WIndow                                           |3h 00m |0h 00m        |
-|23 |Frontend Search                                            |0h 00m |0h 00m        |
+|23 |Frontend Search                                            |7h 00m |0h 00m        |
 |22 |Elasticsearch Setup                                        |0h 00m |0h 00m        |
 |21 |Backend: Implement API spec (scope GeoObjects and Importer)|8h 00m |0h 00m        |
 |20 |CI/CD Pipeline                                             |3h 00m |0h 00m        |
@@ -78,6 +79,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Alex Ploner @12024704          |2024-11-18 11:06:25.240|Issue        |23 |7h 00m |
 |Marko Vranjes @12402384        |2024-11-17 10:42:09.652|Issue        |24 |3h 00m |
 |Ilija Kulic @12433704          |2024-11-16 21:34:27.586|Merge Request|9  |4h 00m |
 |Leonhard Ender @12027408       |2024-11-15 23:15:11.754|Issue        |26 |1h 00m |
