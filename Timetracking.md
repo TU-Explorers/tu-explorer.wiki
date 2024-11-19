@@ -7,17 +7,17 @@
 |2024-44|2h 00m                   |2h 00m                            |2h 00m                  |5h 00m                     |2h 00m                    |2h 00m                  |
 |2024-45|3h 50m                   |3h 40m                            |0h 50m                  |3h 40m                     |2h 00m                    |5h 30m                  |
 |2024-46|6h 30m                   |10h 30m                           |1h 00m                  |2h 15m                     |7h 20m                    |6h 30m                  |
-|2024-47|6h 00m                   |4h 00m                            |7h 00m                  |3h 00m                     |0h 30m                    |3h 00m                  |
+|2024-47|6h 00m                   |4h 00m                            |7h 00m                  |3h 15m                     |0h 30m                    |3h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 185h 50m
+* **total spent**: 186h 05m
 
 * **Josef Rabmer @11911128**: 34h 35m
 * **Alexander Stromberger @11915290**: 36h 25m
 * **Alex Ploner @12024704**: 31h 50m
-* **Leonhard Ender @12027408**: 29h 10m
+* **Leonhard Ender @12027408**: 29h 25m
 * **Marko Vranjes @12402384**: 24h 05m
 * **Ilija Kulic @12433704**: 29h 45m
 
@@ -32,7 +32,7 @@
 |32 |Fetch data from backend                                    |0h 00m |0h 00m        |
 |31 |Integration Test Setup for Importer                        |0h 30m |0h 00m        |
 |30 |Multi-Stage Dockerfile - frontend                          |0h 30m |0h 00m        |
-|29 |Wiki Logs for Meetings                                     |0h 15m |0h 00m        |
+|29 |Wiki Logs for Meetings                                     |0h 30m |0h 00m        |
 |28 |wiki: add ant design to tech stack docs                    |0h 00m |0h 00m        |
 |27 |Importer: Datasources TISS + GeoServer for room data       |0h 00m |0h 00m        |
 |26 |Frontend Better Map Integration                            |4h 00m |0h 00m        |
@@ -64,23 +64,24 @@
 
 ### MERGE REQUESTS
 
-|iid|title                                                |spent |total estimate|
-|---|---                                                  |---   |---           |
-|10 |Draft: Ci Pipeline                                   |0h 00m|0h 00m        |
-|9  |Importer: Datasources TISS + GeoServer for room data |6h 50m|0h 00m        |
-|8  |Implemented basic template integration test          |0h 00m|0h 00m        |
-|7  |Frontend app dockerfile                              |0h 15m|0h 00m        |
-|6  |multistage build dockerfile - quarkus jvm mode       |0h 10m|0h 00m        |
-|5  |Importer service setup                               |0h 00m|0h 00m        |
-|4  |Frontend app repository skeleton with map library PoC|0h 15m|0h 00m        |
-|3  |Added docker-compose file for local deployment       |0h 00m|0h 00m        |
-|2  |Added initial backend API spec                       |0h 20m|0h 00m        |
-|1  |Backend setup                                        |0h 10m|0h 00m        |
+|iid|title                                                      |spent |total estimate|
+|---|---                                                        |---   |---           |
+|10 |Draft: Ci Pipeline                                         |0h 00m|0h 00m        |
+|9  |Draft: Importer: Datasources TISS + GeoServer for room data|6h 50m|0h 00m        |
+|8  |Implemented basic template integration test                |0h 00m|0h 00m        |
+|7  |Frontend app dockerfile                                    |0h 15m|0h 00m        |
+|6  |multistage build dockerfile - quarkus jvm mode             |0h 10m|0h 00m        |
+|5  |Importer service setup                                     |0h 00m|0h 00m        |
+|4  |Frontend app repository skeleton with map library PoC      |0h 15m|0h 00m        |
+|3  |Added docker-compose file for local deployment             |0h 00m|0h 00m        |
+|2  |Added initial backend API spec                             |0h 20m|0h 00m        |
+|1  |Backend setup                                              |0h 10m|0h 00m        |
 
 ### TIME RECORDS
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Leonhard Ender @12027408       |2024-11-19 10:41:38.961|Issue        |29 |0h 15m |
 |Marko Vranjes @12402384        |2024-11-19 10:36:52.389|Issue        |4  |0h 30m |
 |Ilija Kulic @12433704          |2024-11-19 10:34:45.357|Issue        |1  |0h 30m |
 |Josef Rabmer @11911128         |2024-11-19 10:34:06.487|Issue        |4  |0h 30m |
