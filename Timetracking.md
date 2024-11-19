@@ -42,7 +42,7 @@
 |22 |Elasticsearch Setup                                        |0h 00m |0h 00m        |
 |21 |Backend: Implement API spec (scope GeoObjects and Importer)|12h 00m|0h 00m        |
 |20 |CI/CD Pipeline                                             |5h 00m |0h 00m        |
-|19 |Kubernetes Deployment                                      |4h 00m |0h 00m        |
+|19 |Kubernetes Deployment                                      |7h 00m |0h 00m        |
 |18 |Docker Compose                                             |3h 00m |0h 00m        |
 |17 |Advanced Mockups                                           |2h 00m |0h 00m        |
 |16 |Importer Setup                                             |2h 00m |0h 00m        |
