@@ -7,17 +7,17 @@
 |2024-44|2h 00m                   |2h 00m                            |2h 00m                  |5h 00m                     |2h 00m                    |2h 00m                  |
 |2024-45|3h 50m                   |3h 40m                            |0h 50m                  |3h 40m                     |2h 00m                    |5h 30m                  |
 |2024-46|6h 30m                   |10h 30m                           |1h 00m                  |2h 15m                     |7h 20m                    |6h 30m                  |
-|2024-47|5h 00m                   |0h 00m                            |7h 00m                  |0h 00m                     |0h 00m                    |2h 30m                  |
+|2024-47|5h 00m                   |0h 00m                            |7h 00m                  |3h 00m                     |0h 00m                    |2h 30m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 176h 50m
+* **total spent**: 179h 50m
 
 * **Josef Rabmer @11911128**: 33h 35m
 * **Alexander Stromberger @11915290**: 32h 25m
 * **Alex Ploner @12024704**: 31h 50m
-* **Leonhard Ender @12027408**: 26h 10m
+* **Leonhard Ender @12027408**: 29h 10m
 * **Marko Vranjes @12402384**: 23h 35m
 * **Ilija Kulic @12433704**: 29h 15m
 
@@ -34,7 +34,7 @@
 |29 |Wiki Logs for Meetings                                     |0h 15m |0h 00m        |
 |28 |wiki: add ant design to tech stack docs                    |0h 00m |0h 00m        |
 |27 |Importer: Datasources TISS + GeoServer for room data       |0h 00m |0h 00m        |
-|26 |Frontend Better Map Integration                            |1h 00m |0h 00m        |
+|26 |Frontend Better Map Integration                            |4h 00m |0h 00m        |
 |25 |Multi-Stage Docker File - backend                          |0h 30m |0h 00m        |
 |24 |Room Info WIndow                                           |3h 00m |0h 00m        |
 |23 |Frontend Search                                            |7h 00m |0h 00m        |
@@ -80,6 +80,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Leonhard Ender @12027408       |2024-11-19 07:58:50.894|Issue        |26 |3h 00m |
 |Josef Rabmer @11911128         |2024-11-19 00:47:44.789|Issue        |19 |3h 00m |
 |Ilija Kulic @12433704          |2024-11-19 00:09:58.704|Merge Request|9  |2h 30m |
 |Josef Rabmer @11911128         |2024-11-18 20:53:17.224|Issue        |20 |2h 00m |
