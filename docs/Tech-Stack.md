@@ -1,9 +1,11 @@
 This document describes the used technologies for this project and is split into the relevant architectural segments.
 
-# Frontend - React
+# Frontend - React, Ant Design
 We need a somewhat capable, not too bulky framework that can handle decently complex dynamic rendering. It should also not be too complex in order for new people to be able to learn it in a reasonable amount of time if they have never worked with it before. Our project will have a focus on frontend so this decision is important!
 
-We ultimately decided to go with **React** for the Frontend. It is one of the most popular tools out there and has a vast amount of resources available. It is also relatively easy to learn for people that have never used it. The official documentation can be fund [here](https://react.dev/reference/react). 
+We ultimately decided to go with **React** for the Frontend. It is one of the most popular tools out there and has a vast amount of resources available. It is also relatively easy to learn for people that have never used it. The official documentation can be found [here](https://react.dev/reference/react). 
+
+On top of React, we decided to use [Ant Design](https://ant.design/), which provides ready-made components that speed up development. 
 
 # GeoServer 
 We are using an existing **GeoServer** run by the TU Wien. It contains all of the Geo Data about rooms, floor plans and buildings. The link to the project can be found [here](https://geoserver.org/). Just like the existing TUW Maps application, we will query information using the Web Map Service (WMS). The documentation for it can be found [here](https://docs.geoserver.org/latest/en/user/services/wms/index.html).
