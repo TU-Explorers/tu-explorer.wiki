@@ -67,6 +67,7 @@
 
 |iid|title                                                      |spent |total estimate|
 |---|---                                                        |---   |---           |
+|12 |Resolve "Frontend Better Map Integration"                  |0h 00m|0h 00m        |
 |11 |Frontend Search                                            |0h 00m|0h 00m        |
 |10 |Ci Pipeline                                                |0h 00m|0h 00m        |
 |9  |Draft: Importer: Datasources TISS + GeoServer for room data|6h 50m|0h 00m        |
