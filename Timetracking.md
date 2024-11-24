@@ -25,6 +25,7 @@
 
 |iid|title                                                      |spent  |total estimate|
 |---|---                                                        |---    |---           |
+|37 |Backend GeoObject Query Floor Parameter                    |0h 00m |0h 00m        |
 |36 |Naming Conventions                                         |0h 00m |0h 00m        |
 |35 |Backend API for Search                                     |0h 00m |0h 00m        |
 |34 |Expose Elastic Search API to Backend                       |0h 00m |0h 00m        |
@@ -66,6 +67,7 @@
 
 |iid|title                                                      |spent |total estimate|
 |---|---                                                        |---   |---           |
+|11 |Frontend Search                                            |0h 00m|0h 00m        |
 |10 |Ci Pipeline                                                |0h 00m|0h 00m        |
 |9  |Draft: Importer: Datasources TISS + GeoServer for room data|6h 50m|0h 00m        |
 |8  |Implemented basic template integration test                |0h 00m|0h 00m        |
