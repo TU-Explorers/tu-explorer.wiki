@@ -7,18 +7,18 @@
 |2024-44|2h 00m                   |2h 00m                            |2h 00m                  |5h 00m                     |2h 00m                    |2h 00m                  |
 |2024-45|3h 50m                   |3h 40m                            |0h 50m                  |3h 40m                     |2h 00m                    |5h 30m                  |
 |2024-46|6h 30m                   |10h 30m                           |1h 00m                  |2h 15m                     |7h 20m                    |6h 30m                  |
-|2024-47|9h 00m                   |4h 00m                            |10h 10m                 |6h 45m                     |0h 30m                    |3h 40m                  |
+|2024-47|9h 00m                   |4h 00m                            |10h 10m                 |6h 45m                     |8h 30m                    |3h 40m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 196h 25m
+* **total spent**: 204h 25m
 
 * **Josef Rabmer @11911128**: 37h 35m
 * **Alexander Stromberger @11915290**: 36h 25m
 * **Alex Ploner @12024704**: 35h 00m
 * **Leonhard Ender @12027408**: 32h 55m
-* **Marko Vranjes @12402384**: 24h 05m
+* **Marko Vranjes @12402384**: 32h 05m
 * **Ilija Kulic @12433704**: 30h 25m
 
 ### ISSUES
@@ -38,7 +38,7 @@
 |27 |Importer: Datasources TISS + GeoServer for room data       |0h 00m |0h 00m        |
 |26 |Frontend Better Map Integration                            |7h 00m |0h 00m        |
 |25 |Multi-Stage Docker File - backend                          |0h 30m |0h 00m        |
-|24 |Room Info WIndow                                           |3h 00m |0h 00m        |
+|24 |Room Info WIndow                                           |11h 00m|0h 00m        |
 |23 |Frontend Search                                            |9h 00m |0h 00m        |
 |22 |Elasticsearch Setup                                        |0h 00m |0h 00m        |
 |21 |Backend: Implement API spec (scope GeoObjects and Importer)|12h 00m|0h 00m        |
@@ -65,25 +65,27 @@
 
 ### MERGE REQUESTS
 
-|iid|title                                                      |spent |total estimate|
-|---|---                                                        |---   |---           |
-|12 |Resolve "Frontend Better Map Integration"                  |0h 00m|0h 00m        |
-|11 |Frontend Search                                            |0h 00m|0h 00m        |
-|10 |Ci Pipeline                                                |0h 00m|0h 00m        |
-|9  |Draft: Importer: Datasources TISS + GeoServer for room data|6h 50m|0h 00m        |
-|8  |Implemented basic template integration test                |0h 00m|0h 00m        |
-|7  |Frontend app dockerfile                                    |0h 15m|0h 00m        |
-|6  |multistage build dockerfile - quarkus jvm mode             |0h 10m|0h 00m        |
-|5  |Importer service setup                                     |0h 00m|0h 00m        |
-|4  |Frontend app repository skeleton with map library PoC      |0h 15m|0h 00m        |
-|3  |Added docker-compose file for local deployment             |0h 00m|0h 00m        |
-|2  |Added initial backend API spec                             |0h 20m|0h 00m        |
-|1  |Backend setup                                              |0h 10m|0h 00m        |
+|iid|title                                                           |spent |total estimate|
+|---|---                                                             |---   |---           |
+|13 |Implements fetching room info data and showing room info window.|0h 00m|0h 00m        |
+|12 |Resolve "Frontend Better Map Integration"                       |0h 00m|0h 00m        |
+|11 |Frontend Search                                                 |0h 00m|0h 00m        |
+|10 |Ci Pipeline                                                     |0h 00m|0h 00m        |
+|9  |Draft: Importer: Datasources TISS + GeoServer for room data     |6h 50m|0h 00m        |
+|8  |Implemented basic template integration test                     |0h 00m|0h 00m        |
+|7  |Frontend app dockerfile                                         |0h 15m|0h 00m        |
+|6  |multistage build dockerfile - quarkus jvm mode                  |0h 10m|0h 00m        |
+|5  |Importer service setup                                          |0h 00m|0h 00m        |
+|4  |Frontend app repository skeleton with map library PoC           |0h 15m|0h 00m        |
+|3  |Added docker-compose file for local deployment                  |0h 00m|0h 00m        |
+|2  |Added initial backend API spec                                  |0h 20m|0h 00m        |
+|1  |Backend setup                                                   |0h 10m|0h 00m        |
 
 ### TIME RECORDS
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Marko Vranjes @12402384        |2024-11-24 17:00:13.555|Issue        |24 |8h 00m |
 |Leonhard Ender @12027408       |2024-11-24 14:04:24.846|Issue        |26 |3h 00m |
 |Alex Ploner @12024704          |2024-11-23 20:16:42.764|Issue        |23 |2h 00m |
 |Josef Rabmer @11911128         |2024-11-19 20:57:45.843|Issue        |19 |3h 00m |
