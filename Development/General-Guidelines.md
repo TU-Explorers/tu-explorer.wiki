@@ -1,6 +1,7 @@
 ---
 title: General Guidelines
 ---
+
 # Time tracking
 
 We keep track of the time we spend on the project and its features or tasks. In order to transparently do so, create tickets in the provided Gitlab project corresponding to the tasks you perform.
@@ -35,4 +36,4 @@ As part of the project we have agreed that will use the most common language spe
 For feature branches opened as part of an issue, we will use the branch that is automatically generated from an issue and will be in the format `<gitlab issue no.>-<feature-branch-name>`.
 
 
-Organization/Meetings/Artifacts/... do not follow any conventions
+Organization/Meetings/Artifacts/... do not follow any conventions.
