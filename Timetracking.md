@@ -26,6 +26,7 @@
 
 |iid|title                                                      |spent  |total estimate|
 |---|---                                                        |---    |---           |
+|41 |frontend test issues                                       |0h 00m |0h 00m        |
 |40 |UI Redesign                                                |0h 00m |0h 00m        |
 |39 |pipeline fix backend dependencies                          |0h 00m |0h 00m        |
 |38 |Add fifth pod to k8s deployment                            |0h 00m |0h 00m        |
