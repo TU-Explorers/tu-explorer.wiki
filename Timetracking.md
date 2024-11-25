@@ -26,6 +26,7 @@
 
 |iid|title                                                      |spent  |total estimate|
 |---|---                                                        |---    |---           |
+|45 |HTU Event Import                                           |0h 00m |0h 00m        |
 |44 |Frontend: Explore Page                                     |0h 00m |0h 00m        |
 |43 |Extended Search Functionality                              |0h 00m |0h 00m        |
 |42 |Importer service person data                               |0h 00m |0h 00m        |
