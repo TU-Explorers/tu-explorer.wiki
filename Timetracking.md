@@ -8,14 +8,14 @@
 |2024-45|3h 50m                   |3h 40m                            |0h 50m                  |3h 40m                     |2h 00m                    |5h 30m                  |
 |2024-46|6h 30m                   |10h 30m                           |1h 00m                  |2h 15m                     |7h 20m                    |6h 30m                  |
 |2024-47|9h 00m                   |4h 00m                            |10h 10m                 |6h 45m                     |8h 30m                    |3h 40m                  |
-|2024-48|4h 45m                   |7h 00m                            |1h 00m                  |1h 10m                     |1h 00m                    |1h 00m                  |
+|2024-48|4h 55m                   |7h 00m                            |1h 00m                  |1h 10m                     |1h 00m                    |1h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 220h 20m
+* **total spent**: 220h 30m
 
-* **Josef Rabmer @11911128**: 42h 20m
+* **Josef Rabmer @11911128**: 42h 30m
 * **Alexander Stromberger @11915290**: 43h 25m
 * **Alex Ploner @12024704**: 36h 00m
 * **Leonhard Ender @12027408**: 34h 05m
@@ -36,7 +36,7 @@
 |39 |pipeline fix backend dependencies                          |0h 00m |0h 00m        |
 |38 |Add fifth pod to k8s deployment                            |0h 15m |0h 00m        |
 |37 |Backend GeoObject Query Floor Parameter                    |0h 00m |0h 00m        |
-|36 |Naming Conventions                                         |0h 00m |0h 00m        |
+|36 |Naming Conventions                                         |0h 10m |0h 00m        |
 |31 |Integration Test Setup for Importer                        |0h 30m |0h 00m        |
 |30 |Multi-Stage Dockerfile - frontend                          |0h 30m |0h 00m        |
 |29 |Wiki Logs for Meetings                                     |0h 40m |0h 00m        |
@@ -93,6 +93,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Josef Rabmer @11911128         |2024-11-25 19:59:13.202|Issue        |36 |0h 10m |
 |Marko Vranjes @12402384        |2024-11-25 19:43:10.171|Issue        |4  |1h 00m |
 |Ilija Kulic @12433704          |2024-11-25 19:16:33.053|Issue        |4  |1h 00m |
 |Josef Rabmer @11911128         |2024-11-25 18:10:58.859|Issue        |38 |0h 15m |
