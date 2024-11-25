@@ -26,6 +26,7 @@
 
 |iid|title                                                      |spent  |total estimate|
 |---|---                                                        |---    |---           |
+|40 |UI Redesign                                                |0h 00m |0h 00m        |
 |39 |pipeline fix backend dependencies                          |0h 00m |0h 00m        |
 |38 |Add fifth pod to k8s deployment                            |0h 00m |0h 00m        |
 |37 |Backend GeoObject Query Floor Parameter                    |0h 00m |0h 00m        |
