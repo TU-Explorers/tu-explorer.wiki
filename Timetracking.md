@@ -73,6 +73,7 @@
 
 |iid|title                                                           |spent |total estimate|
 |---|---                                                             |---   |---           |
+|15 |Finished setup of basic elastic search functionality            |0h 00m|0h 00m        |
 |14 |Implemented API Spec + Elastic Integration                      |0h 30m|0h 00m        |
 |13 |Implements fetching room info data and showing room info window.|0h 00m|0h 00m        |
 |12 |Resolve "Frontend Better Map Integration"                       |0h 00m|0h 00m        |
