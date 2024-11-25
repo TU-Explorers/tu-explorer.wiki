@@ -8,14 +8,14 @@
 |2024-45|3h 50m                   |3h 40m                            |0h 50m                  |3h 40m                     |2h 00m                    |5h 30m                  |
 |2024-46|6h 30m                   |10h 30m                           |1h 00m                  |2h 15m                     |7h 20m                    |6h 30m                  |
 |2024-47|9h 00m                   |4h 00m                            |10h 10m                 |6h 45m                     |8h 30m                    |3h 40m                  |
-|2024-48|4h 30m                   |7h 00m                            |1h 00m                  |1h 10m                     |0h 00m                    |0h 00m                  |
+|2024-48|4h 45m                   |7h 00m                            |1h 00m                  |1h 10m                     |0h 00m                    |0h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 218h 05m
+* **total spent**: 218h 20m
 
-* **Josef Rabmer @11911128**: 42h 05m
+* **Josef Rabmer @11911128**: 42h 20m
 * **Alexander Stromberger @11915290**: 43h 25m
 * **Alex Ploner @12024704**: 36h 00m
 * **Leonhard Ender @12027408**: 34h 05m
@@ -34,7 +34,7 @@
 |41 |frontend test issues                                       |0h 00m |0h 00m        |
 |40 |UI Redesign                                                |0h 00m |0h 00m        |
 |39 |pipeline fix backend dependencies                          |0h 00m |0h 00m        |
-|38 |Add fifth pod to k8s deployment                            |0h 00m |0h 00m        |
+|38 |Add fifth pod to k8s deployment                            |0h 15m |0h 00m        |
 |37 |Backend GeoObject Query Floor Parameter                    |0h 00m |0h 00m        |
 |36 |Naming Conventions                                         |0h 00m |0h 00m        |
 |31 |Integration Test Setup for Importer                        |0h 30m |0h 00m        |
@@ -93,6 +93,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Josef Rabmer @11911128         |2024-11-25 18:10:58.859|Issue        |38 |0h 15m |
 |Josef Rabmer @11911128         |2024-11-25 17:58:17.615|Issue        |4  |1h 00m |
 |Josef Rabmer @11911128         |2024-11-25 17:57:55.237|Issue        |22 |2h 00m |
 |Alex Ploner @12024704          |2024-11-25 16:55:56.687|Issue        |4  |1h 00m |
