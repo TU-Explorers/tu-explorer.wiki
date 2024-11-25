@@ -26,6 +26,7 @@
 
 |iid|title                                                      |spent  |total estimate|
 |---|---                                                        |---    |---           |
+|38 |Add fifth pod to k8s deployment                            |0h 00m |0h 00m        |
 |37 |Backend GeoObject Query Floor Parameter                    |0h 00m |0h 00m        |
 |36 |Naming Conventions                                         |0h 00m |0h 00m        |
 |35 |Backend API for Search                                     |0h 00m |0h 00m        |
