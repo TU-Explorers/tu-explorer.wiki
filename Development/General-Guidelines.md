@@ -1,7 +1,6 @@
 ---
 title: General Guidelines
 ---
-
 # Time tracking
 
 We keep track of the time we spend on the project and its features or tasks. In order to transparently do so, create tickets in the provided Gitlab project corresponding to the tasks you perform.
@@ -28,3 +27,12 @@ Gitlab also offers a UI for this. When viewing an issue, the right sidebar has a
 6. The developer notifies the reviewer(s) that the merge request is ready for review. 
 7. The developer waits for the reviewer(s) to approve the merge request.
 8. The developer merges the branch into the develop branch, deletes the branch and closes the issue.
+
+# Naming Convention
+
+As part of the project we have agreed that will use the most common language specific naming conventions for the used programming languages. The following describes conventions for [Python](https://peps.python.org/pep-0008/), [Java](https://www.oracle.com/technetwork/java/codeconventions-150003.pdf) and [JavaScript](https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Writing_style_guide/Code_style_guide/JavaScript). 
+
+For feature branches opened as part of an issue, we will use the branch that is automatically generated from an issue and will be in the format `<gitlab issue no.>-<feature-branch-name>`.
+
+
+Organization/Meetings/Artifacts/... do not follow any conventions
