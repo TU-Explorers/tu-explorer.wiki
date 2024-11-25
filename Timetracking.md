@@ -8,14 +8,14 @@
 |2024-45|3h 50m                   |3h 40m                            |0h 50m                  |3h 40m                     |2h 00m                    |5h 30m                  |
 |2024-46|6h 30m                   |10h 30m                           |1h 00m                  |2h 15m                     |7h 20m                    |6h 30m                  |
 |2024-47|9h 00m                   |4h 00m                            |10h 10m                 |6h 45m                     |8h 30m                    |3h 40m                  |
-|2024-48|0h 00m                   |0h 00m                            |0h 00m                  |0h 00m                     |0h 00m                    |0h 00m                  |
+|2024-48|0h 30m                   |0h 00m                            |0h 00m                  |0h 00m                     |0h 00m                    |0h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 204h 25m
+* **total spent**: 204h 55m
 
-* **Josef Rabmer @11911128**: 37h 35m
+* **Josef Rabmer @11911128**: 38h 05m
 * **Alexander Stromberger @11915290**: 36h 25m
 * **Alex Ploner @12024704**: 35h 00m
 * **Leonhard Ender @12027408**: 32h 55m
@@ -29,10 +29,6 @@
 |38 |Add fifth pod to k8s deployment                            |0h 00m |0h 00m        |
 |37 |Backend GeoObject Query Floor Parameter                    |0h 00m |0h 00m        |
 |36 |Naming Conventions                                         |0h 00m |0h 00m        |
-|35 |Backend API for Search                                     |0h 00m |0h 00m        |
-|34 |Expose Elastic Search API to Backend                       |0h 00m |0h 00m        |
-|33 |Index and Map Data                                         |0h 00m |0h 00m        |
-|32 |Fetch data from backend                                    |0h 00m |0h 00m        |
 |31 |Integration Test Setup for Importer                        |0h 30m |0h 00m        |
 |30 |Multi-Stage Dockerfile - frontend                          |0h 30m |0h 00m        |
 |29 |Wiki Logs for Meetings                                     |0h 30m |0h 00m        |
@@ -69,7 +65,7 @@
 
 |iid|title                                                           |spent |total estimate|
 |---|---                                                             |---   |---           |
-|14 |Implemented API Spec + Elastic Integration                      |0h 00m|0h 00m        |
+|14 |Implemented API Spec + Elastic Integration                      |0h 30m|0h 00m        |
 |13 |Implements fetching room info data and showing room info window.|0h 00m|0h 00m        |
 |12 |Resolve "Frontend Better Map Integration"                       |0h 00m|0h 00m        |
 |11 |Frontend Search                                                 |0h 00m|0h 00m        |
@@ -88,6 +84,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Josef Rabmer @11911128         |2024-11-25 10:16:54.979|Merge Request|14 |0h 30m |
 |Marko Vranjes @12402384        |2024-11-24 17:00:13.555|Issue        |24 |8h 00m |
 |Leonhard Ender @12027408       |2024-11-24 14:04:24.846|Issue        |26 |3h 00m |
 |Alex Ploner @12024704          |2024-11-23 20:16:42.764|Issue        |23 |2h 00m |
