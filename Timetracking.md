@@ -8,16 +8,16 @@
 |2024-45|3h 50m                   |3h 40m                            |0h 50m                  |3h 40m                     |2h 00m                    |5h 30m                  |
 |2024-46|6h 30m                   |10h 30m                           |1h 00m                  |2h 15m                     |7h 20m                    |6h 30m                  |
 |2024-47|9h 00m                   |4h 00m                            |10h 10m                 |6h 45m                     |8h 30m                    |3h 40m                  |
-|2024-48|5h 20m                   |7h 00m                            |1h 25m                  |1h 10m                     |1h 25m                    |7h 25m                  |
+|2024-48|5h 20m                   |7h 00m                            |4h 55m                  |1h 10m                     |1h 25m                    |7h 25m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 228h 10m
+* **total spent**: 231h 40m
 
 * **Josef Rabmer @11911128**: 42h 55m
 * **Alexander Stromberger @11915290**: 43h 25m
-* **Alex Ploner @12024704**: 36h 25m
+* **Alex Ploner @12024704**: 39h 55m
 * **Leonhard Ender @12027408**: 34h 05m
 * **Marko Vranjes @12402384**: 33h 30m
 * **Ilija Kulic @12433704**: 37h 50m
@@ -31,7 +31,7 @@
 |44 |Frontend: Explore Page                                     |0h 00m |0h 00m        |
 |43 |Extended Search Functionality                              |0h 00m |0h 00m        |
 |42 |Importer service person data                               |0h 00m |0h 00m        |
-|41 |frontend test issues                                       |0h 00m |0h 00m        |
+|41 |frontend test issues                                       |3h 30m |0h 00m        |
 |40 |UI Redesign                                                |0h 00m |0h 00m        |
 |39 |pipeline fix backend dependencies                          |0h 00m |0h 00m        |
 |38 |Add fifth pod to k8s deployment                            |0h 15m |0h 00m        |
@@ -73,6 +73,7 @@
 
 |iid|title                                                           |spent  |total estimate|
 |---|---                                                             |---    |---           |
+|16 |Draft: Resolve "frontend test issues"                           |0h 00m |0h 00m        |
 |15 |Finished setup of basic elastic search functionality            |0h 00m |0h 00m        |
 |14 |Implemented API Spec + Elastic Integration                      |0h 30m |0h 00m        |
 |13 |Implements fetching room info data and showing room info window.|0h 00m |0h 00m        |
@@ -93,6 +94,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Alex Ploner @12024704          |2024-11-26 22:29:23.270|Issue        |41 |3h 30m |
 |Ilija Kulic @12433704          |2024-11-26 13:10:53.423|Issue        |1  |0h 25m |
 |Alex Ploner @12024704          |2024-11-26 11:00:29.930|Issue        |1  |0h 25m |
 |Marko Vranjes @12402384        |2024-11-26 10:24:07.761|Issue        |1  |0h 25m |
