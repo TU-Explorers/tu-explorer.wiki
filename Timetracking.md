@@ -8,19 +8,19 @@
 |2024-45|3h 50m                   |3h 40m                            |0h 50m                  |3h 40m                     |2h 00m                    |5h 30m                  |
 |2024-46|6h 30m                   |10h 30m                           |1h 00m                  |2h 15m                     |7h 20m                    |6h 30m                  |
 |2024-47|9h 00m                   |4h 00m                            |10h 10m                 |6h 45m                     |8h 30m                    |3h 40m                  |
-|2024-48|4h 55m                   |7h 00m                            |1h 00m                  |1h 10m                     |1h 00m                    |1h 00m                  |
+|2024-48|4h 55m                   |7h 00m                            |1h 00m                  |1h 10m                     |1h 00m                    |7h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 220h 30m
+* **total spent**: 226h 30m
 
 * **Josef Rabmer @11911128**: 42h 30m
 * **Alexander Stromberger @11915290**: 43h 25m
 * **Alex Ploner @12024704**: 36h 00m
 * **Leonhard Ender @12027408**: 34h 05m
 * **Marko Vranjes @12402384**: 33h 05m
-* **Ilija Kulic @12433704**: 31h 25m
+* **Ilija Kulic @12433704**: 37h 25m
 
 ### ISSUES
 
@@ -71,28 +71,29 @@
 
 ### MERGE REQUESTS
 
-|iid|title                                                           |spent |total estimate|
-|---|---                                                             |---   |---           |
-|15 |Finished setup of basic elastic search functionality            |0h 00m|0h 00m        |
-|14 |Implemented API Spec + Elastic Integration                      |0h 30m|0h 00m        |
-|13 |Implements fetching room info data and showing room info window.|0h 00m|0h 00m        |
-|12 |Resolve "Frontend Better Map Integration"                       |0h 00m|0h 00m        |
-|11 |Frontend Search                                                 |0h 00m|0h 00m        |
-|10 |Ci Pipeline                                                     |0h 00m|0h 00m        |
-|9  |Draft: Importer: Datasources TISS + GeoServer for room data     |6h 50m|0h 00m        |
-|8  |Implemented basic template integration test                     |0h 00m|0h 00m        |
-|7  |Frontend app dockerfile                                         |0h 15m|0h 00m        |
-|6  |multistage build dockerfile - quarkus jvm mode                  |0h 10m|0h 00m        |
-|5  |Importer service setup                                          |0h 00m|0h 00m        |
-|4  |Frontend app repository skeleton with map library PoC           |0h 15m|0h 00m        |
-|3  |Added docker-compose file for local deployment                  |0h 00m|0h 00m        |
-|2  |Added initial backend API spec                                  |0h 20m|0h 00m        |
-|1  |Backend setup                                                   |0h 10m|0h 00m        |
+|iid|title                                                           |spent  |total estimate|
+|---|---                                                             |---    |---           |
+|15 |Finished setup of basic elastic search functionality            |0h 00m |0h 00m        |
+|14 |Implemented API Spec + Elastic Integration                      |0h 30m |0h 00m        |
+|13 |Implements fetching room info data and showing room info window.|0h 00m |0h 00m        |
+|12 |Resolve "Frontend Better Map Integration"                       |0h 00m |0h 00m        |
+|11 |Frontend Search                                                 |0h 00m |0h 00m        |
+|10 |Ci Pipeline                                                     |0h 00m |0h 00m        |
+|9  |Draft: Importer: Datasources TISS + GeoServer for room data     |12h 50m|0h 00m        |
+|8  |Implemented basic template integration test                     |0h 00m |0h 00m        |
+|7  |Frontend app dockerfile                                         |0h 15m |0h 00m        |
+|6  |multistage build dockerfile - quarkus jvm mode                  |0h 10m |0h 00m        |
+|5  |Importer service setup                                          |0h 00m |0h 00m        |
+|4  |Frontend app repository skeleton with map library PoC           |0h 15m |0h 00m        |
+|3  |Added docker-compose file for local deployment                  |0h 00m |0h 00m        |
+|2  |Added initial backend API spec                                  |0h 20m |0h 00m        |
+|1  |Backend setup                                                   |0h 10m |0h 00m        |
 
 ### TIME RECORDS
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Ilija Kulic @12433704          |2024-11-26 01:20:15.152|Merge Request|9  |6h 00m |
 |Josef Rabmer @11911128         |2024-11-25 19:59:13.202|Issue        |36 |0h 10m |
 |Marko Vranjes @12402384        |2024-11-25 19:43:10.171|Issue        |4  |1h 00m |
 |Ilija Kulic @12433704          |2024-11-25 19:16:33.053|Issue        |4  |1h 00m |
