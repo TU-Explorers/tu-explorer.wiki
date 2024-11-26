@@ -1,6 +1,7 @@
 ---
 title: 11/26 Jour Fixe CW48
 ---
+
 # JF CW48
 
 Month Day Year, begintime - endtime
@@ -17,4 +18,16 @@ Attendance:
 |  | Wang | Hong-Li | hong-li.wang@tuwien.ac.at |
 
 Protocol:
-- ...
+- Each team member presented the feature they have been working on
+- Questions about:
+  - Merging data from different data sources
+  - Currently implemented search algorithm
+- Discussion on milestones due to MR2 coming up
+
+Feedback:
+- very satisfied with the current progress
+- wrap up the Milestone 2 by the end of the CW 48
+- focus on showing working application in production for MR2
+- deprioritize new features for now
+- discuss the presentation for MR2, a week before the MR2
+
