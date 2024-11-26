@@ -2,6 +2,7 @@
 title: 11/26 Jour Fixe CW48
 ---
 
+
 # JF CW48
 
 Month Day Year, begintime - endtime
@@ -27,7 +28,7 @@ Protocol:
 Feedback:
 - very satisfied with the current progress
 - wrap up the Milestone 2 by the end of the CW 48
-- focus on showing working application in production for MR2
 - deprioritize new features for now
+- focus on showing working application in production for MR2
 - discuss the presentation for MR2, a week before the MR2
 
