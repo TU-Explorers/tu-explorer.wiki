@@ -1,5 +1,10 @@
 This page is used to document the deployment process.
 
+# Interactive Terminal
+As part of the k8s deployment, we got access to a properly secured (OAuth integration with GitLab) instance of VS Code / Gitpod hosted in the k8s cluster. We can use the built-in terminal to launch arbitrary `kubectl` commands. We can also edit ephemeral files in the editor but these will disappear if the pod crashes. For more info see Section Interactivity [here](https://reset.inso.tuwien.ac.at/repo/pub/instructions/-/wikis/k8s-ADVANCED).
+
+The VS Code instance can be reached at the following URL [here](https://coder-24ws-ase-pr-qse-08.apps.student.inso-w.at/). In order to access it however you must be inside the TU Network. Use the VPN when necessary. 
+
 # Secrets
 Currently a variety of components consume secrets through environment variables. Currently these are stored as a secret file locally and if there are any changes, they are manually applied using the k8s interactive terminal. 
 
