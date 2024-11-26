@@ -8,19 +8,19 @@
 |2024-45|3h 50m                   |3h 40m                            |0h 50m                  |3h 40m                     |2h 00m                    |5h 30m                  |
 |2024-46|6h 30m                   |10h 30m                           |1h 00m                  |2h 15m                     |7h 20m                    |6h 30m                  |
 |2024-47|9h 00m                   |4h 00m                            |10h 10m                 |6h 45m                     |8h 30m                    |3h 40m                  |
-|2024-48|5h 20m                   |7h 00m                            |1h 25m                  |1h 10m                     |1h 25m                    |7h 00m                  |
+|2024-48|5h 20m                   |7h 00m                            |1h 25m                  |1h 10m                     |1h 25m                    |7h 25m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 227h 45m
+* **total spent**: 228h 10m
 
 * **Josef Rabmer @11911128**: 42h 55m
 * **Alexander Stromberger @11915290**: 43h 25m
 * **Alex Ploner @12024704**: 36h 25m
 * **Leonhard Ender @12027408**: 34h 05m
 * **Marko Vranjes @12402384**: 33h 30m
-* **Ilija Kulic @12433704**: 37h 25m
+* **Ilija Kulic @12433704**: 37h 50m
 
 ### ISSUES
 
@@ -67,7 +67,7 @@
 |4  |Internal Meetings                                          |26h 40m|0h 00m        |
 |3  |Management Reviews (MR)                                    |6h 00m |0h 00m        |
 |2  |Project Proposal                                           |56h 15m|0h 00m        |
-|1  |Weekly Standups (Jour Fixe)                                |10h 15m|0h 00m        |
+|1  |Weekly Standups (Jour Fixe)                                |10h 40m|0h 00m        |
 
 ### MERGE REQUESTS
 
@@ -93,6 +93,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Ilija Kulic @12433704          |2024-11-26 13:10:53.423|Issue        |1  |0h 25m |
 |Alex Ploner @12024704          |2024-11-26 11:00:29.930|Issue        |1  |0h 25m |
 |Marko Vranjes @12402384        |2024-11-26 10:24:07.761|Issue        |1  |0h 25m |
 |Josef Rabmer @11911128         |2024-11-26 10:23:17.477|Issue        |1  |0h 25m |
