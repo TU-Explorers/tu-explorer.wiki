@@ -8,18 +8,18 @@
 |2024-45|3h 50m                   |3h 40m                            |0h 50m                  |3h 40m                     |2h 00m                    |5h 30m                  |
 |2024-46|6h 30m                   |10h 30m                           |1h 00m                  |2h 15m                     |7h 20m                    |6h 30m                  |
 |2024-47|9h 00m                   |4h 00m                            |10h 10m                 |6h 45m                     |8h 30m                    |3h 40m                  |
-|2024-48|5h 20m                   |7h 00m                            |4h 55m                  |1h 10m                     |1h 25m                    |7h 25m                  |
+|2024-48|5h 20m                   |7h 00m                            |4h 55m                  |1h 10m                     |4h 25m                    |7h 25m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 231h 40m
+* **total spent**: 234h 40m
 
 * **Josef Rabmer @11911128**: 42h 55m
 * **Alexander Stromberger @11915290**: 43h 25m
 * **Alex Ploner @12024704**: 39h 55m
 * **Leonhard Ender @12027408**: 34h 05m
-* **Marko Vranjes @12402384**: 33h 30m
+* **Marko Vranjes @12402384**: 36h 30m
 * **Ilija Kulic @12433704**: 37h 50m
 
 ### ISSUES
@@ -44,7 +44,7 @@
 |27 |Importer: Datasources TISS + GeoServer for room data       |0h 00m |0h 00m        |
 |26 |Frontend Better Map Integration                            |7h 00m |0h 00m        |
 |25 |Multi-Stage Docker File - backend                          |0h 30m |0h 00m        |
-|24 |Room Info WIndow                                           |11h 00m|0h 00m        |
+|24 |Room Info WIndow                                           |14h 00m|0h 00m        |
 |23 |Frontend Search                                            |9h 00m |0h 00m        |
 |22 |Elasticsearch Setup                                        |3h 00m |0h 00m        |
 |21 |Backend: Implement API spec (scope GeoObjects and Importer)|18h 00m|0h 00m        |
@@ -94,6 +94,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Marko Vranjes @12402384        |2024-11-28 01:41:36.552|Issue        |24 |3h 00m |
 |Alex Ploner @12024704          |2024-11-26 22:29:23.270|Issue        |41 |3h 30m |
 |Ilija Kulic @12433704          |2024-11-26 13:10:53.423|Issue        |1  |0h 25m |
 |Alex Ploner @12024704          |2024-11-26 11:00:29.930|Issue        |1  |0h 25m |
