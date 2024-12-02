@@ -9,25 +9,26 @@
 |2024-46|6h 30m                   |10h 30m                           |1h 00m                  |2h 15m                     |7h 20m                    |6h 30m                  |
 |2024-47|9h 00m                   |4h 00m                            |10h 10m                 |6h 45m                     |8h 30m                    |3h 40m                  |
 |2024-48|5h 20m                   |7h 00m                            |4h 55m                  |1h 10m                     |8h 25m                    |7h 25m                  |
+|2024-49|0h 00m                   |0h 00m                            |1h 00m                  |0h 00m                     |0h 00m                    |4h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 238h 40m
+* **total spent**: 243h 40m
 
 * **Josef Rabmer @11911128**: 42h 55m
 * **Alexander Stromberger @11915290**: 43h 25m
-* **Alex Ploner @12024704**: 39h 55m
+* **Alex Ploner @12024704**: 40h 55m
 * **Leonhard Ender @12027408**: 34h 05m
 * **Marko Vranjes @12402384**: 40h 30m
-* **Ilija Kulic @12433704**: 37h 50m
+* **Ilija Kulic @12433704**: 41h 50m
 
 ### ISSUES
 
 |iid|title                                                      |spent  |total estimate|
 |---|---                                                        |---    |---           |
 |46 |Integration Hell                                           |0h 00m |0h 00m        |
-|45 |HTU Event Import                                           |0h 00m |0h 00m        |
+|45 |HTU Event Import                                           |1h 00m |0h 00m        |
 |44 |Frontend: Explore Page                                     |0h 00m |0h 00m        |
 |43 |Extended Search Functionality                              |0h 00m |0h 00m        |
 |42 |Importer service person data                               |0h 00m |0h 00m        |
@@ -80,7 +81,7 @@
 |12 |Resolve "Frontend Better Map Integration"                       |0h 00m |0h 00m        |
 |11 |Frontend Search                                                 |0h 00m |0h 00m        |
 |10 |Ci Pipeline                                                     |0h 00m |0h 00m        |
-|9  |Draft: Importer: Datasources TISS + GeoServer for room data     |12h 50m|0h 00m        |
+|9  |Draft: Importer: Datasources TISS + GeoServer for room data     |16h 50m|0h 00m        |
 |8  |Implemented basic template integration test                     |0h 00m |0h 00m        |
 |7  |Frontend app dockerfile                                         |0h 15m |0h 00m        |
 |6  |multistage build dockerfile - quarkus jvm mode                  |0h 10m |0h 00m        |
@@ -94,6 +95,8 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Alex Ploner @12024704          |2024-12-02 17:36:30.919|Issue        |45 |1h 00m |
+|Ilija Kulic @12433704          |2024-12-02 00:42:52.186|Merge Request|9  |4h 00m |
 |Marko Vranjes @12402384        |2024-11-28 01:42:03.139|Issue        |40 |4h 00m |
 |Marko Vranjes @12402384        |2024-11-28 01:41:36.552|Issue        |24 |3h 00m |
 |Alex Ploner @12024704          |2024-11-26 22:29:23.270|Issue        |41 |3h 30m |
