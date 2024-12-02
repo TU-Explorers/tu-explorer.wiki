@@ -9,17 +9,17 @@
 |2024-46|6h 30m                   |10h 30m                           |1h 00m                  |2h 15m                     |7h 20m                    |6h 30m                  |
 |2024-47|9h 00m                   |4h 00m                            |10h 10m                 |6h 45m                     |8h 30m                    |3h 40m                  |
 |2024-48|5h 20m                   |7h 00m                            |4h 55m                  |1h 10m                     |8h 25m                    |7h 25m                  |
-|2024-49|0h 00m                   |0h 00m                            |1h 00m                  |0h 00m                     |0h 00m                    |4h 00m                  |
+|2024-49|0h 00m                   |0h 00m                            |1h 00m                  |2h 00m                     |0h 00m                    |4h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 243h 40m
+* **total spent**: 245h 40m
 
 * **Josef Rabmer @11911128**: 42h 55m
 * **Alexander Stromberger @11915290**: 43h 25m
 * **Alex Ploner @12024704**: 40h 55m
-* **Leonhard Ender @12027408**: 34h 05m
+* **Leonhard Ender @12027408**: 36h 05m
 * **Marko Vranjes @12402384**: 40h 30m
 * **Ilija Kulic @12433704**: 41h 50m
 
@@ -27,7 +27,7 @@
 
 |iid|title                                                      |spent  |total estimate|
 |---|---                                                        |---    |---           |
-|46 |Integration Hell                                           |0h 00m |0h 00m        |
+|46 |Integration Hell                                           |2h 00m |0h 00m        |
 |45 |HTU Event Import                                           |1h 00m |0h 00m        |
 |44 |Frontend: Explore Page                                     |0h 00m |0h 00m        |
 |43 |Extended Search Functionality                              |0h 00m |0h 00m        |
@@ -95,6 +95,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Leonhard Ender @12027408       |2024-12-02 22:33:28.035|Issue        |46 |2h 00m |
 |Alex Ploner @12024704          |2024-12-02 17:36:30.919|Issue        |45 |1h 00m |
 |Ilija Kulic @12433704          |2024-12-02 00:42:52.186|Merge Request|9  |4h 00m |
 |Marko Vranjes @12402384        |2024-11-28 01:42:03.139|Issue        |40 |4h 00m |
