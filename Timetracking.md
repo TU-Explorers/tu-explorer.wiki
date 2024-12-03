@@ -9,17 +9,17 @@
 |2024-46|6h 30m                   |10h 30m                           |1h 00m                  |2h 15m                     |7h 20m                    |6h 30m                  |
 |2024-47|9h 00m                   |4h 00m                            |10h 10m                 |6h 45m                     |8h 30m                    |3h 40m                  |
 |2024-48|5h 20m                   |7h 00m                            |4h 55m                  |1h 10m                     |8h 25m                    |7h 25m                  |
-|2024-49|0h 00m                   |0h 45m                            |1h 00m                  |2h 00m                     |0h 00m                    |8h 45m                  |
+|2024-49|0h 00m                   |0h 45m                            |1h 00m                  |2h 45m                     |0h 00m                    |8h 45m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 251h 10m
+* **total spent**: 251h 55m
 
 * **Josef Rabmer @11911128**: 42h 55m
 * **Alexander Stromberger @11915290**: 44h 10m
 * **Alex Ploner @12024704**: 40h 55m
-* **Leonhard Ender @12027408**: 36h 05m
+* **Leonhard Ender @12027408**: 36h 50m
 * **Marko Vranjes @12402384**: 40h 30m
 * **Ilija Kulic @12433704**: 46h 35m
 
@@ -70,7 +70,7 @@
 |4  |Internal Meetings                                          |26h 40m|0h 00m        |
 |3  |Management Reviews (MR)                                    |6h 00m |0h 00m        |
 |2  |Project Proposal                                           |56h 15m|0h 00m        |
-|1  |Weekly Standups (Jour Fixe)                                |12h 10m|0h 00m        |
+|1  |Weekly Standups (Jour Fixe)                                |12h 55m|0h 00m        |
 
 ### MERGE REQUESTS
 
@@ -97,6 +97,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Leonhard Ender @12027408       |2024-12-03 14:25:14.887|Issue        |1  |0h 45m |
 |Ilija Kulic @12433704          |2024-12-03 11:19:29.663|Issue        |1  |0h 45m |
 |Alexander Stromberger @11915290|2024-12-03 10:39:39.018|Issue        |1  |0h 45m |
 |Ilija Kulic @12433704          |2024-12-02 23:28:25.109|Merge Request|9  |4h 00m |
