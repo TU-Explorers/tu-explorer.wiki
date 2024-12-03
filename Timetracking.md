@@ -27,6 +27,8 @@
 
 |iid|title                                                      |spent  |total estimate|
 |---|---                                                        |---    |---           |
+|48 |MR2 Presentation                                           |0h 00m |0h 00m        |
+|47 |Burn-Down Chart                                            |0h 00m |0h 00m        |
 |46 |Integration Hell                                           |2h 00m |0h 00m        |
 |45 |HTU Event Import                                           |1h 00m |0h 00m        |
 |44 |Frontend: Explore Page                                     |0h 00m |0h 00m        |
