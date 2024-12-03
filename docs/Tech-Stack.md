@@ -1,9 +1,9 @@
 This document describes the used technologies for this project and is split into the relevant architectural segments.
 
-# Frontend - React, Ant Design
+# Frontend - React + Vite, Ant Design
 We need a somewhat capable, not too bulky framework that can handle decently complex dynamic rendering. It should also not be too complex in order for new people to be able to learn it in a reasonable amount of time if they have never worked with it before. Our project will have a focus on frontend so this decision is important!
 
-We ultimately decided to go with **React** for the Frontend. It is one of the most popular tools out there and has a vast amount of resources available. It is also relatively easy to learn for people that have never used it. The official documentation can be found [here](https://react.dev/reference/react). 
+We ultimately decided to go with **React + Vite** for the Frontend. It is one of the most popular tools out there and has a vast amount of resources available. It is also relatively easy to learn for people that have never used it. The official documentation can be found [here](https://react.dev/reference/react). 
 
 On top of React, we decided to use [Ant Design](https://ant.design/), which provides ready-made components that speed up development. 
 
