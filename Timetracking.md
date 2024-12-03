@@ -9,16 +9,16 @@
 |2024-46|6h 30m                   |10h 30m                           |1h 00m                  |2h 15m                     |7h 20m                    |6h 30m                  |
 |2024-47|9h 00m                   |4h 00m                            |10h 10m                 |6h 45m                     |8h 30m                    |3h 40m                  |
 |2024-48|5h 20m                   |7h 00m                            |4h 55m                  |1h 10m                     |8h 25m                    |7h 25m                  |
-|2024-49|0h 00m                   |0h 45m                            |2h 30m                  |2h 45m                     |0h 00m                    |8h 45m                  |
+|2024-49|0h 00m                   |0h 45m                            |3h 15m                  |2h 45m                     |0h 00m                    |8h 45m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 253h 25m
+* **total spent**: 254h 10m
 
 * **Josef Rabmer @11911128**: 42h 55m
 * **Alexander Stromberger @11915290**: 44h 10m
-* **Alex Ploner @12024704**: 42h 25m
+* **Alex Ploner @12024704**: 43h 10m
 * **Leonhard Ender @12027408**: 36h 50m
 * **Marko Vranjes @12402384**: 40h 30m
 * **Ilija Kulic @12433704**: 46h 35m
@@ -70,7 +70,7 @@
 |4  |Internal Meetings                                          |26h 40m|0h 00m        |
 |3  |Management Reviews (MR)                                    |6h 00m |0h 00m        |
 |2  |Project Proposal                                           |56h 15m|0h 00m        |
-|1  |Weekly Standups (Jour Fixe)                                |12h 55m|0h 00m        |
+|1  |Weekly Standups (Jour Fixe)                                |13h 40m|0h 00m        |
 
 ### MERGE REQUESTS
 
@@ -97,6 +97,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Alex Ploner @12024704          |2024-12-03 15:34:28.604|Issue        |1  |0h 45m |
 |Alex Ploner @12024704          |2024-12-03 15:33:53.642|Issue        |45 |1h 30m |
 |Leonhard Ender @12027408       |2024-12-03 14:25:14.887|Issue        |1  |0h 45m |
 |Ilija Kulic @12433704          |2024-12-03 11:19:29.663|Issue        |1  |0h 45m |
