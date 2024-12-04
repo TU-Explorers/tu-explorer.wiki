@@ -9,14 +9,14 @@
 |2024-46|6h 30m                   |10h 30m                           |1h 00m                  |2h 15m                     |7h 20m                    |6h 30m                  |
 |2024-47|9h 00m                   |4h 00m                            |10h 10m                 |6h 45m                     |8h 30m                    |3h 40m                  |
 |2024-48|5h 20m                   |7h 00m                            |4h 55m                  |1h 10m                     |8h 25m                    |7h 25m                  |
-|2024-49|0h 00m                   |0h 45m                            |3h 15m                  |2h 45m                     |0h 45m                    |8h 45m                  |
+|2024-49|4h 00m                   |0h 45m                            |3h 15m                  |2h 45m                     |0h 45m                    |8h 45m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 254h 55m
+* **total spent**: 258h 55m
 
-* **Josef Rabmer @11911128**: 42h 55m
+* **Josef Rabmer @11911128**: 46h 55m
 * **Alexander Stromberger @11915290**: 44h 10m
 * **Alex Ploner @12024704**: 43h 10m
 * **Leonhard Ender @12027408**: 36h 50m
@@ -32,7 +32,7 @@
 |46 |Integration Hell                                           |2h 00m |0h 00m        |
 |45 |HTU Event Import                                           |2h 30m |0h 00m        |
 |44 |Frontend: Explore Page                                     |0h 00m |0h 00m        |
-|43 |Extended Search Functionality                              |0h 00m |0h 00m        |
+|43 |Extended Search Functionality                              |4h 00m |0h 00m        |
 |42 |Importer service person data                               |0h 00m |0h 00m        |
 |41 |frontend test issues                                       |3h 30m |0h 00m        |
 |40 |UI Redesign                                                |4h 00m |0h 00m        |
@@ -97,6 +97,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Josef Rabmer @11911128         |2024-12-04 18:08:19.823|Issue        |43 |4h 00m |
 |Marko Vranjes @12402384        |2024-12-03 17:05:26.357|Issue        |1  |0h 45m |
 |Alex Ploner @12024704          |2024-12-03 15:34:28.604|Issue        |1  |0h 45m |
 |Alex Ploner @12024704          |2024-12-03 15:33:53.642|Issue        |45 |1h 30m |
