@@ -27,6 +27,7 @@
 
 |iid|title                                                      |spent  |total estimate|
 |---|---                                                        |---    |---           |
+|49 |API Spec: Fix GeoObject Type                               |0h 00m |0h 00m        |
 |48 |MR2 Presentation                                           |0h 00m |0h 00m        |
 |47 |Burn-Down Chart                                            |0h 00m |0h 00m        |
 |46 |Integration Hell                                           |8h 00m |0h 00m        |
