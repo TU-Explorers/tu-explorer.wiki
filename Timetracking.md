@@ -27,6 +27,7 @@
 
 |iid|title                                                      |spent  |total estimate|
 |---|---                                                        |---    |---           |
+|52 |Fix Search Issues                                          |0h 00m |0h 00m        |
 |51 |Action when search result clicked                          |2h 00m |0h 00m        |
 |50 |Make ES index creation idempotent                          |0h 00m |0h 00m        |
 |49 |API Spec: Fix GeoObject Type                               |0h 00m |0h 00m        |
