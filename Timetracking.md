@@ -9,17 +9,17 @@
 |2024-46|6h 30m                   |10h 30m                           |1h 00m                  |2h 15m                     |7h 20m                    |6h 30m                  |
 |2024-47|9h 00m                   |4h 00m                            |10h 10m                 |6h 45m                     |8h 30m                    |3h 40m                  |
 |2024-48|5h 20m                   |7h 00m                            |4h 55m                  |1h 10m                     |8h 25m                    |7h 25m                  |
-|2024-49|7h 35m                   |0h 45m                            |5h 15m                  |8h 45m                     |0h 45m                    |14h 15m                 |
+|2024-49|7h 35m                   |0h 45m                            |5h 15m                  |11h 45m                    |0h 45m                    |14h 15m                 |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 276h 00m
+* **total spent**: 279h 00m
 
 * **Josef Rabmer @11911128**: 50h 30m
 * **Alexander Stromberger @11915290**: 44h 10m
 * **Alex Ploner @12024704**: 45h 10m
-* **Leonhard Ender @12027408**: 42h 50m
+* **Leonhard Ender @12027408**: 45h 50m
 * **Marko Vranjes @12402384**: 41h 15m
 * **Ilija Kulic @12433704**: 52h 05m
 
@@ -33,7 +33,7 @@
 |49 |API Spec: Fix GeoObject Type                               |0h 00m |0h 00m        |
 |48 |MR2 Presentation                                           |0h 45m |0h 00m        |
 |47 |Burn-Down Chart                                            |0h 00m |0h 00m        |
-|46 |Integration Hell                                           |8h 00m |0h 00m        |
+|46 |Integration Hell                                           |11h 00m|0h 00m        |
 |45 |HTU Event Import                                           |2h 30m |0h 00m        |
 |44 |Frontend: Explore Page                                     |0h 00m |0h 00m        |
 |43 |Extended Search Functionality                              |4h 00m |0h 00m        |
@@ -107,6 +107,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Leonhard Ender @12027408       |2024-12-07 21:49:27.208|Issue        |46 |3h 00m |
 |Josef Rabmer @11911128         |2024-12-07 21:10:48.709|Issue        |39 |2h 00m |
 |Josef Rabmer @11911128         |2024-12-07 18:54:01.380|Issue        |50 |0h 50m |
 |Josef Rabmer @11911128         |2024-12-07 18:53:40.911|Merge Request|20 |0h -50m|
