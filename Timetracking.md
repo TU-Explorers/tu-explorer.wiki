@@ -9,14 +9,14 @@
 |2024-46|6h 30m                   |10h 30m                           |1h 00m                  |2h 15m                     |7h 20m                    |6h 30m                  |
 |2024-47|9h 00m                   |4h 00m                            |10h 10m                 |6h 45m                     |8h 30m                    |3h 40m                  |
 |2024-48|5h 20m                   |7h 00m                            |4h 55m                  |1h 10m                     |8h 25m                    |7h 25m                  |
-|2024-49|4h 00m                   |0h 45m                            |5h 15m                  |8h 45m                     |0h 45m                    |14h 15m                 |
+|2024-49|4h 45m                   |0h 45m                            |5h 15m                  |8h 45m                     |0h 45m                    |14h 15m                 |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 272h 25m
+* **total spent**: 273h 10m
 
-* **Josef Rabmer @11911128**: 46h 55m
+* **Josef Rabmer @11911128**: 47h 40m
 * **Alexander Stromberger @11915290**: 44h 10m
 * **Alex Ploner @12024704**: 45h 10m
 * **Leonhard Ender @12027408**: 42h 50m
@@ -31,7 +31,7 @@
 |51 |Action when search result clicked                          |2h 00m |0h 00m        |
 |50 |Make ES index creation idempotent                          |0h 00m |0h 00m        |
 |49 |API Spec: Fix GeoObject Type                               |0h 00m |0h 00m        |
-|48 |MR2 Presentation                                           |0h 00m |0h 00m        |
+|48 |MR2 Presentation                                           |0h 45m |0h 00m        |
 |47 |Burn-Down Chart                                            |0h 00m |0h 00m        |
 |46 |Integration Hell                                           |8h 00m |0h 00m        |
 |45 |HTU Event Import                                           |2h 30m |0h 00m        |
@@ -104,6 +104,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Josef Rabmer @11911128         |2024-12-07 18:02:51.480|Issue        |48 |0h 45m |
 |Ilija Kulic @12433704          |2024-12-07 15:04:38.390|Merge Request|9  |4h 00m |
 |Alex Ploner @12024704          |2024-12-06 13:23:41.972|Issue        |51 |2h 00m |
 |Ilija Kulic @12433704          |2024-12-06 02:41:10.706|Merge Request|9  |1h 30m |
