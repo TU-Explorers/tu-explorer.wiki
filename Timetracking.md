@@ -9,19 +9,19 @@
 |2024-46|6h 30m                   |10h 30m                           |1h 00m                  |2h 15m                     |7h 20m                    |6h 30m                  |
 |2024-47|9h 00m                   |4h 00m                            |10h 10m                 |6h 45m                     |8h 30m                    |3h 40m                  |
 |2024-48|5h 20m                   |7h 00m                            |4h 55m                  |1h 10m                     |8h 25m                    |7h 25m                  |
-|2024-49|4h 00m                   |0h 45m                            |5h 15m                  |8h 45m                     |0h 45m                    |10h 15m                 |
+|2024-49|4h 00m                   |0h 45m                            |5h 15m                  |8h 45m                     |0h 45m                    |14h 15m                 |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 268h 25m
+* **total spent**: 272h 25m
 
 * **Josef Rabmer @11911128**: 46h 55m
 * **Alexander Stromberger @11915290**: 44h 10m
 * **Alex Ploner @12024704**: 45h 10m
 * **Leonhard Ender @12027408**: 42h 50m
 * **Marko Vranjes @12402384**: 41h 15m
-* **Ilija Kulic @12433704**: 48h 05m
+* **Ilija Kulic @12433704**: 52h 05m
 
 ### ISSUES
 
@@ -79,7 +79,9 @@
 
 |iid|title                                                           |spent  |total estimate|
 |---|---                                                             |---    |---           |
-|17 |Draft: Action when search result clicked                        |0h 00m |0h 00m        |
+|19 |merge #43                                                       |0h 00m |0h 00m        |
+|18 |Draft: Resolve "Extended Search Functionality"                  |0h 00m |0h 00m        |
+|17 |Action when search result clicked                               |0h 00m |0h 00m        |
 |16 |Resolve "frontend test issues"                                  |0h 00m |0h 00m        |
 |15 |Finished setup of basic elastic search functionality            |0h 00m |0h 00m        |
 |14 |Implemented API Spec + Elastic Integration                      |0h 30m |0h 00m        |
@@ -87,7 +89,7 @@
 |12 |Resolve "Frontend Better Map Integration"                       |0h 00m |0h 00m        |
 |11 |Frontend Search                                                 |0h 00m |0h 00m        |
 |10 |Ci Pipeline                                                     |0h 00m |0h 00m        |
-|9  |Importer: Datasources TISS + GeoServer for room data            |22h 20m|0h 00m        |
+|9  |Importer: Datasources TISS + GeoServer for room data            |26h 20m|0h 00m        |
 |8  |Implemented basic template integration test                     |0h 00m |0h 00m        |
 |7  |Frontend app dockerfile                                         |0h 15m |0h 00m        |
 |6  |multistage build dockerfile - quarkus jvm mode                  |0h 10m |0h 00m        |
@@ -101,6 +103,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Ilija Kulic @12433704          |2024-12-07 15:04:38.390|Merge Request|9  |4h 00m |
 |Alex Ploner @12024704          |2024-12-06 13:23:41.972|Issue        |51 |2h 00m |
 |Ilija Kulic @12433704          |2024-12-06 02:41:10.706|Merge Request|9  |1h 30m |
 |Leonhard Ender @12027408       |2024-12-05 19:39:38.737|Issue        |46 |2h 00m |
