@@ -40,7 +40,7 @@
 |42 |Importer service person data                               |0h 00m |0h 00m        |
 |41 |frontend test issues                                       |3h 30m |0h 00m        |
 |40 |UI Redesign                                                |4h 00m |0h 00m        |
-|39 |pipeline fix backend dependencies                          |0h 00m |0h 00m        |
+|39 |pipeline fix backend dependencies                          |2h 00m |0h 00m        |
 |38 |Add fifth pod to k8s deployment                            |0h 15m |0h 00m        |
 |37 |Backend GeoObject Query Floor Parameter                    |0h 00m |0h 00m        |
 |36 |Naming Conventions                                         |0h 10m |0h 00m        |
