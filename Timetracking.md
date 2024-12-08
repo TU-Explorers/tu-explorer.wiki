@@ -27,6 +27,7 @@
 
 |iid|title                                                      |spent  |total estimate|
 |---|---                                                        |---    |---           |
+|54 |Verify backend against spec                                |0h 00m |0h 00m        |
 |53 |Backend: Explore Page                                      |0h 00m |0h 00m        |
 |52 |Fix Search Issues                                          |0h 00m |0h 00m        |
 |51 |Action when search result clicked                          |4h 00m |0h 00m        |
