@@ -28,6 +28,29 @@ Basically all information we need for our page we can get from their api.
 **Other:** Also possible to get `.ics` file of events.
 
 
+## TUW Veranstaltungskalender
+**No API**: needs to be scraped
+
+**Scraping**:
+
+```python
+import requests
+import re
+base_url = "https://www.tuwien.at/tu-wien/aktuelles/veranstaltungskalender/cal"
+
+def get_event_names(year, month, day):
+    r = requests.get(f"{base_url}/{year}/{month}/{day}")
+    p = re.compile('<a class=\"wpListItemEventLink\" href=\".*?\">[ \n]*(.*?)[ \n]*</a>', re.DOTALL)
+    event_names = p.findall(r.text)
+    return event_names
+
+print(get_event_names(2024,12,10))
+```
+
+Other info that can be gather is: 
+ - start/end times and (for some events) 
+ - a tag like `workshop`
+
 ## Mensa Menu
 **No API**: needs to be scraped
 
