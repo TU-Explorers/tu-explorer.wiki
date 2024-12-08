@@ -51,7 +51,7 @@
 |27 |Importer: Datasources TISS + GeoServer for room data       |1h 00m |0h 00m        |
 |26 |Frontend Better Map Integration                            |7h 00m |0h 00m        |
 |25 |Multi-Stage Docker File - backend                          |0h 30m |0h 00m        |
-|24 |Room Info WIndow                                           |14h 00m|0h 00m        |
+|24 |Room Info Window                                           |14h 00m|0h 00m        |
 |23 |Frontend Search                                            |9h 00m |0h 00m        |
 |22 |Elasticsearch Setup                                        |3h 00m |0h 00m        |
 |21 |Backend: Implement API spec (scope GeoObjects and Importer)|18h 00m|0h 00m        |
