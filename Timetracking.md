@@ -9,17 +9,17 @@
 |2024-46|6h 30m                   |10h 30m                           |1h 00m                  |2h 15m                     |7h 20m                    |6h 30m                  |
 |2024-47|9h 00m                   |4h 00m                            |10h 10m                 |6h 45m                     |8h 30m                    |3h 40m                  |
 |2024-48|5h 20m                   |7h 00m                            |4h 55m                  |1h 10m                     |8h 25m                    |7h 25m                  |
-|2024-49|7h 35m                   |0h 45m                            |5h 15m                  |14h 45m                    |0h 45m                    |14h 15m                 |
+|2024-49|7h 35m                   |0h 45m                            |5h 15m                  |15h 15m                    |0h 45m                    |14h 15m                 |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 282h 00m
+* **total spent**: 282h 30m
 
 * **Josef Rabmer @11911128**: 50h 30m
 * **Alexander Stromberger @11915290**: 44h 10m
 * **Alex Ploner @12024704**: 45h 10m
-* **Leonhard Ender @12027408**: 48h 50m
+* **Leonhard Ender @12027408**: 49h 20m
 * **Marko Vranjes @12402384**: 41h 15m
 * **Ilija Kulic @12433704**: 52h 05m
 
@@ -63,7 +63,7 @@
 |15 |Backend: API Specification                                 |4h 30m |0h 00m        |
 |14 |Backend Setup                                              |2h 30m |0h 00m        |
 |13 |Frontend Setup                                             |4h 00m |0h 00m        |
-|12 |TU Wien Veranstaltungskalender Analysis                    |0h 00m |0h 00m        |
+|12 |TU Wien Veranstaltungskalender Analysis                    |0h 30m |0h 00m        |
 |11 |Project Contract                                           |26h 00m|0h 00m        |
 |10 |Web App Mockups                                            |1h 30m |0h 00m        |
 |9  |Project Management (SCRUM) Guidelines                      |1h 30m |0h 00m        |
@@ -107,6 +107,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Leonhard Ender @12027408       |2024-12-08 03:24:09.455|Issue        |12 |0h 30m |
 |Leonhard Ender @12027408       |2024-12-08 02:24:08.007|Issue        |46 |1h 00m |
 |Leonhard Ender @12027408       |2024-12-08 00:39:14.353|Issue        |51 |2h 00m |
 |Leonhard Ender @12027408       |2024-12-07 21:49:27.208|Issue        |46 |3h 00m |
