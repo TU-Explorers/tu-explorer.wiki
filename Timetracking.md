@@ -9,19 +9,19 @@
 |2024-46|6h 30m                   |10h 30m                           |1h 00m                  |2h 15m                     |7h 20m                    |6h 30m                  |
 |2024-47|9h 00m                   |4h 00m                            |10h 10m                 |6h 45m                     |8h 30m                    |3h 40m                  |
 |2024-48|5h 20m                   |7h 00m                            |4h 55m                  |1h 10m                     |8h 25m                    |7h 25m                  |
-|2024-49|7h 35m                   |0h 45m                            |5h 15m                  |15h 15m                    |0h 45m                    |14h 15m                 |
+|2024-49|7h 35m                   |0h 45m                            |5h 15m                  |15h 15m                    |2h 45m                    |14h 45m                 |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 282h 30m
+* **total spent**: 285h 00m
 
 * **Josef Rabmer @11911128**: 50h 30m
 * **Alexander Stromberger @11915290**: 44h 10m
 * **Alex Ploner @12024704**: 45h 10m
 * **Leonhard Ender @12027408**: 49h 20m
-* **Marko Vranjes @12402384**: 41h 15m
-* **Ilija Kulic @12433704**: 52h 05m
+* **Marko Vranjes @12402384**: 43h 15m
+* **Ilija Kulic @12433704**: 52h 35m
 
 ### ISSUES
 
@@ -48,7 +48,7 @@
 |30 |Multi-Stage Dockerfile - frontend                          |0h 30m |0h 00m        |
 |29 |Wiki Logs for Meetings                                     |0h 40m |0h 00m        |
 |28 |wiki: add ant design to tech stack docs                    |0h 00m |0h 00m        |
-|27 |Importer: Datasources TISS + GeoServer for room data       |0h 00m |0h 00m        |
+|27 |Importer: Datasources TISS + GeoServer for room data       |1h 00m |0h 00m        |
 |26 |Frontend Better Map Integration                            |7h 00m |0h 00m        |
 |25 |Multi-Stage Docker File - backend                          |0h 30m |0h 00m        |
 |24 |Room Info WIndow                                           |14h 00m|0h 00m        |
@@ -93,7 +93,7 @@
 |12 |Resolve "Frontend Better Map Integration"                       |0h 00m |0h 00m        |
 |11 |Frontend Search                                                 |0h 00m |0h 00m        |
 |10 |Ci Pipeline                                                     |0h 00m |0h 00m        |
-|9  |Importer: Datasources TISS + GeoServer for room data            |26h 20m|0h 00m        |
+|9  |Importer: Datasources TISS + GeoServer for room data            |27h 50m|0h 00m        |
 |8  |Implemented basic template integration test                     |0h 00m |0h 00m        |
 |7  |Frontend app dockerfile                                         |0h 15m |0h 00m        |
 |6  |multistage build dockerfile - quarkus jvm mode                  |0h 10m |0h 00m        |
@@ -107,6 +107,9 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Marko Vranjes @12402384        |2024-12-08 14:12:52.134|Issue        |27 |1h 00m |
+|Ilija Kulic @12433704          |2024-12-08 14:11:06.695|Merge Request|9  |0h 30m |
+|Marko Vranjes @12402384        |2024-12-08 14:09:44.326|Merge Request|9  |1h 00m |
 |Leonhard Ender @12027408       |2024-12-08 03:24:09.455|Issue        |12 |0h 30m |
 |Leonhard Ender @12027408       |2024-12-08 02:24:08.007|Issue        |46 |1h 00m |
 |Leonhard Ender @12027408       |2024-12-08 00:39:14.353|Issue        |51 |2h 00m |
