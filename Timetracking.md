@@ -9,14 +9,14 @@
 |2024-46|6h 30m                   |10h 30m                           |1h 00m                  |2h 15m                     |7h 20m                    |6h 30m                  |
 |2024-47|9h 00m                   |4h 00m                            |10h 10m                 |6h 45m                     |8h 30m                    |3h 40m                  |
 |2024-48|5h 20m                   |7h 00m                            |4h 55m                  |1h 10m                     |8h 25m                    |7h 25m                  |
-|2024-49|9h 05m                   |12h 45m                           |5h 15m                  |15h 15m                    |2h 45m                    |14h 45m                 |
+|2024-49|11h 05m                  |12h 45m                           |5h 15m                  |15h 15m                    |2h 45m                    |14h 45m                 |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 298h 30m
+* **total spent**: 300h 30m
 
-* **Josef Rabmer @11911128**: 52h 00m
+* **Josef Rabmer @11911128**: 54h 00m
 * **Alexander Stromberger @11915290**: 56h 10m
 * **Alex Ploner @12024704**: 45h 10m
 * **Leonhard Ender @12027408**: 49h 20m
@@ -33,7 +33,7 @@
 |51 |Action when search result clicked                          |4h 00m |0h 00m        |
 |50 |Make ES index creation idempotent                          |0h 50m |0h 00m        |
 |49 |API Spec: Fix GeoObject Type                               |4h 00m |0h 00m        |
-|48 |MR2 Presentation                                           |0h 45m |0h 00m        |
+|48 |MR2 Presentation                                           |2h 45m |0h 00m        |
 |47 |Burn-Down Chart                                            |1h 30m |0h 00m        |
 |46 |Integrate all components                                   |12h 00m|0h 00m        |
 |45 |HTU Event Import                                           |2h 30m |0h 00m        |
@@ -109,6 +109,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Josef Rabmer @11911128         |2024-12-08 22:27:42.049|Issue        |48 |2h 00m |
 |Alexander Stromberger @11915290|2024-12-08 21:07:59.124|Issue        |43 |8h 00m |
 |Alexander Stromberger @11915290|2024-12-08 21:06:16.807|Issue        |49 |4h 00m |
 |Josef Rabmer @11911128         |2024-12-08 17:58:04.445|Issue        |47 |1h 30m |
