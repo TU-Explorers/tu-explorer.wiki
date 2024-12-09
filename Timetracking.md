@@ -26,63 +26,65 @@
 
 ### ISSUES
 
-|iid|title                                                      |spent  |total estimate|
-|---|---                                                        |---    |---           |
-|54 |Verify backend against spec                                |0h 00m |0h 00m        |
-|53 |Backend: Explore Page                                      |0h 00m |0h 00m        |
-|52 |Fix Search Issues                                          |0h 00m |0h 00m        |
-|51 |Action when search result clicked                          |4h 00m |0h 00m        |
-|50 |Make ES index creation idempotent                          |0h 50m |0h 00m        |
-|49 |API Spec: Fix GeoObject Type                               |4h 00m |0h 00m        |
-|48 |MR2 Presentation                                           |2h 45m |0h 00m        |
-|47 |Burn-Down Chart                                            |1h 30m |0h 00m        |
-|46 |Integrate all components                                   |12h 00m|0h 00m        |
-|45 |HTU Event Import                                           |3h 30m |0h 00m        |
-|44 |Frontend: Explore Page                                     |0h 00m |0h 00m        |
-|43 |Extended Search Functionality                              |12h 00m|0h 00m        |
-|42 |Importer service person data                               |0h 00m |0h 00m        |
-|41 |frontend test issues                                       |3h 30m |0h 00m        |
-|40 |UI Redesign                                                |4h 00m |0h 00m        |
-|39 |pipeline fix backend dependencies                          |2h 00m |0h 00m        |
-|38 |Add fifth pod to k8s deployment                            |0h 15m |0h 00m        |
-|37 |Backend GeoObject Query Floor Parameter                    |0h 00m |0h 00m        |
-|36 |Naming Conventions                                         |0h 10m |0h 00m        |
-|31 |Integration Test Setup for Importer                        |0h 30m |0h 00m        |
-|30 |Multi-Stage Dockerfile - frontend                          |0h 30m |0h 00m        |
-|29 |Wiki Logs for Meetings                                     |0h 40m |0h 00m        |
-|28 |wiki: add ant design to tech stack docs                    |0h 00m |0h 00m        |
-|27 |Importer: Datasources TISS + GeoServer for room data       |1h 00m |0h 00m        |
-|26 |Frontend Better Map Integration                            |7h 00m |0h 00m        |
-|25 |Multi-Stage Docker File - backend                          |0h 30m |0h 00m        |
-|24 |Room Info Window                                           |14h 00m|0h 00m        |
-|23 |Frontend Search                                            |9h 00m |0h 00m        |
-|22 |Elasticsearch Setup                                        |3h 00m |0h 00m        |
-|21 |Backend: Implement API spec (scope GeoObjects and Importer)|18h 00m|0h 00m        |
-|20 |CI/CD Pipeline                                             |5h 00m |0h 00m        |
-|19 |Kubernetes Deployment                                      |7h 00m |0h 00m        |
-|18 |Docker Compose                                             |3h 00m |0h 00m        |
-|17 |Advanced Mockups                                           |2h 00m |0h 00m        |
-|16 |Importer Setup                                             |2h 00m |0h 00m        |
-|15 |Backend: API Specification                                 |4h 30m |0h 00m        |
-|14 |Backend Setup                                              |2h 30m |0h 00m        |
-|13 |Frontend Setup                                             |4h 00m |0h 00m        |
-|12 |TU Wien Veranstaltungskalender Analysis                    |0h 30m |0h 00m        |
-|11 |Project Contract                                           |26h 00m|0h 00m        |
-|10 |Web App Mockups                                            |1h 30m |0h 00m        |
-|9  |Project Management (SCRUM) Guidelines                      |1h 30m |0h 00m        |
-|8  |Wiki/Documentation Setup                                   |3h 00m |0h 00m        |
-|7  |Document Testing Strategy                                  |1h 30m |0h 00m        |
-|6  |Information Slider Prototype                               |0h 00m |0h 00m        |
-|5  |Floor Change UI Prototype                                  |0h 00m |0h 00m        |
-|4  |Internal Meetings                                          |26h 40m|0h 00m        |
-|3  |Management Reviews (MR)                                    |6h 00m |0h 00m        |
-|2  |Project Proposal                                           |56h 15m|0h 00m        |
-|1  |Weekly Standups (Jour Fixe)                                |14h 25m|0h 00m        |
+|iid|title                                                        |spent  |total estimate|
+|---|---                                                          |---    |---           |
+|55 |Indexing error in searchService.upsertGeoObjects(geoObjects);|0h 00m |0h 00m        |
+|54 |Verify backend against spec                                  |0h 00m |0h 00m        |
+|53 |Backend: Explore Page                                        |0h 00m |0h 00m        |
+|52 |Fix Search Issues                                            |0h 00m |0h 00m        |
+|51 |Action when search result clicked                            |4h 00m |0h 00m        |
+|50 |Make ES index creation idempotent                            |0h 50m |0h 00m        |
+|49 |API Spec: Fix GeoObject Type                                 |4h 00m |0h 00m        |
+|48 |MR2 Presentation                                             |2h 45m |0h 00m        |
+|47 |Burn-Down Chart                                              |1h 30m |0h 00m        |
+|46 |Integrate all components                                     |12h 00m|0h 00m        |
+|45 |HTU Event Import                                             |3h 30m |0h 00m        |
+|44 |Frontend: Explore Page                                       |0h 00m |0h 00m        |
+|43 |Extended Search Functionality                                |12h 00m|0h 00m        |
+|42 |Importer service person data                                 |0h 00m |0h 00m        |
+|41 |frontend test issues                                         |3h 30m |0h 00m        |
+|40 |UI Redesign                                                  |4h 00m |0h 00m        |
+|39 |pipeline fix backend dependencies                            |2h 00m |0h 00m        |
+|38 |Add fifth pod to k8s deployment                              |0h 15m |0h 00m        |
+|37 |Backend GeoObject Query Floor Parameter                      |0h 00m |0h 00m        |
+|36 |Naming Conventions                                           |0h 10m |0h 00m        |
+|31 |Integration Test Setup for Importer                          |0h 30m |0h 00m        |
+|30 |Multi-Stage Dockerfile - frontend                            |0h 30m |0h 00m        |
+|29 |Wiki Logs for Meetings                                       |0h 40m |0h 00m        |
+|28 |wiki: add ant design to tech stack docs                      |0h 00m |0h 00m        |
+|27 |Importer: Datasources TISS + GeoServer for room data         |1h 00m |0h 00m        |
+|26 |Frontend Better Map Integration                              |7h 00m |0h 00m        |
+|25 |Multi-Stage Docker File - backend                            |0h 30m |0h 00m        |
+|24 |Room Info Window                                             |14h 00m|0h 00m        |
+|23 |Frontend Search                                              |9h 00m |0h 00m        |
+|22 |Elasticsearch Setup                                          |3h 00m |0h 00m        |
+|21 |Backend: Implement API spec (scope GeoObjects and Importer)  |18h 00m|0h 00m        |
+|20 |CI/CD Pipeline                                               |5h 00m |0h 00m        |
+|19 |Kubernetes Deployment                                        |7h 00m |0h 00m        |
+|18 |Docker Compose                                               |3h 00m |0h 00m        |
+|17 |Advanced Mockups                                             |2h 00m |0h 00m        |
+|16 |Importer Setup                                               |2h 00m |0h 00m        |
+|15 |Backend: API Specification                                   |4h 30m |0h 00m        |
+|14 |Backend Setup                                                |2h 30m |0h 00m        |
+|13 |Frontend Setup                                               |4h 00m |0h 00m        |
+|12 |TU Wien Veranstaltungskalender Analysis                      |0h 30m |0h 00m        |
+|11 |Project Contract                                             |26h 00m|0h 00m        |
+|10 |Web App Mockups                                              |1h 30m |0h 00m        |
+|9  |Project Management (SCRUM) Guidelines                        |1h 30m |0h 00m        |
+|8  |Wiki/Documentation Setup                                     |3h 00m |0h 00m        |
+|7  |Document Testing Strategy                                    |1h 30m |0h 00m        |
+|6  |Information Slider Prototype                                 |0h 00m |0h 00m        |
+|5  |Floor Change UI Prototype                                    |0h 00m |0h 00m        |
+|4  |Internal Meetings                                            |26h 40m|0h 00m        |
+|3  |Management Reviews (MR)                                      |6h 00m |0h 00m        |
+|2  |Project Proposal                                             |56h 15m|0h 00m        |
+|1  |Weekly Standups (Jour Fixe)                                  |14h 25m|0h 00m        |
 
 ### MERGE REQUESTS
 
 |iid|title                                                           |spent  |total estimate|
 |---|---                                                             |---    |---           |
+|24 |Disable room info window buttons                                |0h 00m |0h 00m        |
 |23 |Added additional query params for explore page                  |0h 00m |0h 00m        |
 |22 |Draft: Resolve "Fix Search Issues"                              |0h 00m |0h 00m        |
 |21 |Resolve "pipeline fix backend dependencies"                     |0h 00m |0h 00m        |
