@@ -10,14 +10,14 @@
 |2024-47|9h 00m                   |4h 00m                            |10h 10m                 |6h 45m                     |8h 30m                    |3h 40m                  |
 |2024-48|5h 20m                   |7h 00m                            |4h 55m                  |1h 10m                     |8h 25m                    |7h 25m                  |
 |2024-49|11h 05m                  |12h 45m                           |5h 15m                  |15h 15m                    |2h 45m                    |14h 45m                 |
-|2024-50|0h 00m                   |0h 00m                            |1h 00m                  |0h 00m                     |0h 00m                    |0h 00m                  |
+|2024-50|1h 00m                   |0h 00m                            |1h 00m                  |0h 00m                     |0h 00m                    |0h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 301h 30m
+* **total spent**: 302h 30m
 
-* **Josef Rabmer @11911128**: 54h 00m
+* **Josef Rabmer @11911128**: 55h 00m
 * **Alexander Stromberger @11915290**: 56h 10m
 * **Alex Ploner @12024704**: 46h 10m
 * **Leonhard Ender @12027408**: 49h 20m
@@ -76,43 +76,45 @@
 |6  |Information Slider Prototype                                 |0h 00m |0h 00m        |
 |5  |Floor Change UI Prototype                                    |0h 00m |0h 00m        |
 |4  |Internal Meetings                                            |26h 40m|0h 00m        |
-|3  |Management Reviews (MR)                                      |6h 00m |0h 00m        |
+|3  |Management Reviews (MR)                                      |7h 00m |0h 00m        |
 |2  |Project Proposal                                             |56h 15m|0h 00m        |
 |1  |Weekly Standups (Jour Fixe)                                  |14h 25m|0h 00m        |
 
 ### MERGE REQUESTS
 
-|iid|title                                                           |spent  |total estimate|
-|---|---                                                             |---    |---           |
-|24 |Disable room info window buttons                                |0h 00m |0h 00m        |
-|23 |Added additional query params for explore page                  |0h 00m |0h 00m        |
-|22 |Draft: Resolve "Fix Search Issues"                              |0h 00m |0h 00m        |
-|21 |Resolve "pipeline fix backend dependencies"                     |0h 00m |0h 00m        |
-|20 |Resolve "Make ES index creation idempotent"                     |0h 00m |0h 00m        |
-|19 |merge #43                                                       |0h 00m |0h 00m        |
-|18 |Draft: Resolve "Extended Search Functionality"                  |0h 00m |0h 00m        |
-|17 |Action when search result clicked                               |0h 00m |0h 00m        |
-|16 |Resolve "frontend test issues"                                  |0h 00m |0h 00m        |
-|15 |Finished setup of basic elastic search functionality            |0h 00m |0h 00m        |
-|14 |Implemented API Spec + Elastic Integration                      |0h 30m |0h 00m        |
-|13 |Implements fetching room info data and showing room info window.|0h 00m |0h 00m        |
-|12 |Resolve "Frontend Better Map Integration"                       |0h 00m |0h 00m        |
-|11 |Frontend Search                                                 |0h 00m |0h 00m        |
-|10 |Ci Pipeline                                                     |0h 00m |0h 00m        |
-|9  |Importer: Datasources TISS + GeoServer for room data            |27h 50m|0h 00m        |
-|8  |Implemented basic template integration test                     |0h 00m |0h 00m        |
-|7  |Frontend app dockerfile                                         |0h 15m |0h 00m        |
-|6  |multistage build dockerfile - quarkus jvm mode                  |0h 10m |0h 00m        |
-|5  |Importer service setup                                          |0h 00m |0h 00m        |
-|4  |Frontend app repository skeleton with map library PoC           |0h 15m |0h 00m        |
-|3  |Added docker-compose file for local deployment                  |0h 00m |0h 00m        |
-|2  |Added initial backend API spec                                  |0h 20m |0h 00m        |
-|1  |Backend setup                                                   |0h 10m |0h 00m        |
+|iid|title                                                                 |spent  |total estimate|
+|---|---                                                                   |---    |---           |
+|25 |Importer: Datasources TISS + GeoServer for room data                  |0h 00m |0h 00m        |
+|24 |Disable room info window buttons                                      |0h 00m |0h 00m        |
+|23 |Added additional query params for explore page & fixed indexing issues|0h 00m |0h 00m        |
+|22 |Draft: Resolve "Fix Search Issues"                                    |0h 00m |0h 00m        |
+|21 |Resolve "pipeline fix backend dependencies"                           |0h 00m |0h 00m        |
+|20 |Resolve "Make ES index creation idempotent"                           |0h 00m |0h 00m        |
+|19 |merge #43                                                             |0h 00m |0h 00m        |
+|18 |Draft: Resolve "Extended Search Functionality"                        |0h 00m |0h 00m        |
+|17 |Action when search result clicked                                     |0h 00m |0h 00m        |
+|16 |Resolve "frontend test issues"                                        |0h 00m |0h 00m        |
+|15 |Finished setup of basic elastic search functionality                  |0h 00m |0h 00m        |
+|14 |Implemented API Spec + Elastic Integration                            |0h 30m |0h 00m        |
+|13 |Implements fetching room info data and showing room info window.      |0h 00m |0h 00m        |
+|12 |Resolve "Frontend Better Map Integration"                             |0h 00m |0h 00m        |
+|11 |Frontend Search                                                       |0h 00m |0h 00m        |
+|10 |Ci Pipeline                                                           |0h 00m |0h 00m        |
+|9  |Importer: Datasources TISS + GeoServer for room data                  |27h 50m|0h 00m        |
+|8  |Implemented basic template integration test                           |0h 00m |0h 00m        |
+|7  |Frontend app dockerfile                                               |0h 15m |0h 00m        |
+|6  |multistage build dockerfile - quarkus jvm mode                        |0h 10m |0h 00m        |
+|5  |Importer service setup                                                |0h 00m |0h 00m        |
+|4  |Frontend app repository skeleton with map library PoC                 |0h 15m |0h 00m        |
+|3  |Added docker-compose file for local deployment                        |0h 00m |0h 00m        |
+|2  |Added initial backend API spec                                        |0h 20m |0h 00m        |
+|1  |Backend setup                                                         |0h 10m |0h 00m        |
 
 ### TIME RECORDS
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Josef Rabmer @11911128         |2024-12-09 18:30:03.192|Issue        |3  |1h 00m |
 |Alex Ploner @12024704          |2024-12-09 10:51:12.212|Issue        |45 |1h 00m |
 |Josef Rabmer @11911128         |2024-12-08 22:27:42.049|Issue        |48 |2h 00m |
 |Alexander Stromberger @11915290|2024-12-08 21:07:59.124|Issue        |43 |8h 00m |
