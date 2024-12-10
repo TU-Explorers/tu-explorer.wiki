@@ -10,16 +10,16 @@
 |2024-47|9h 00m                   |4h 00m                            |10h 10m                 |6h 45m                     |8h 30m                    |3h 40m                  |
 |2024-48|5h 20m                   |7h 00m                            |4h 55m                  |1h 10m                     |8h 25m                    |7h 25m                  |
 |2024-49|11h 05m                  |12h 45m                           |5h 15m                  |15h 15m                    |2h 45m                    |14h 45m                 |
-|2024-50|1h 00m                   |0h 00m                            |2h 00m                  |1h 00m                     |0h 00m                    |4h 00m                  |
+|2024-50|1h 00m                   |0h 00m                            |2h 30m                  |1h 00m                     |0h 00m                    |4h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 308h 30m
+* **total spent**: 309h 00m
 
 * **Josef Rabmer @11911128**: 55h 00m
 * **Alexander Stromberger @11915290**: 56h 10m
-* **Alex Ploner @12024704**: 47h 10m
+* **Alex Ploner @12024704**: 47h 40m
 * **Leonhard Ender @12027408**: 50h 20m
 * **Marko Vranjes @12402384**: 43h 15m
 * **Ilija Kulic @12433704**: 56h 35m
@@ -38,7 +38,7 @@
 |48 |MR2 Presentation                                             |2h 45m |0h 00m        |
 |47 |Burn-Down Chart                                              |1h 30m |0h 00m        |
 |46 |Integrate all components                                     |12h 00m|0h 00m        |
-|45 |HTU Event Import                                             |3h 30m |0h 00m        |
+|45 |HTU Event Import                                             |4h 00m |0h 00m        |
 |44 |Frontend: Explore Page                                       |0h 00m |0h 00m        |
 |43 |Extended Search Functionality                                |12h 00m|0h 00m        |
 |42 |Importer service person data                                 |0h 00m |0h 00m        |
@@ -114,6 +114,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Alex Ploner @12024704          |2024-12-10 21:03:55.177|Issue        |45 |0h 30m |
 |Alex Ploner @12024704          |2024-12-10 21:03:33.112|Issue        |3  |1h 00m |
 |Ilija Kulic @12433704          |2024-12-09 21:05:50.258|Merge Request|25 |3h 00m |
 |Ilija Kulic @12433704          |2024-12-09 21:05:36.501|Issue        |3  |1h 00m |
