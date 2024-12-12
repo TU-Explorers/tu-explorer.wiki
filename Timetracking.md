@@ -32,7 +32,7 @@
 |55 |Indexing error in searchService.upsertGeoObjects(geoObjects);|0h 00m |0h 00m        |
 |54 |Verify backend against spec                                  |0h 00m |0h 00m        |
 |53 |Backend: Explore Page                                        |0h 00m |0h 00m        |
-|52 |Fix Search Issues                                            |0h 00m |0h 00m        |
+|52 |Fix Search Issues and tune search                            |0h 00m |0h 00m        |
 |51 |Action when search result clicked                            |4h 00m |0h 00m        |
 |50 |Make ES index creation idempotent                            |0h 50m |0h 00m        |
 |49 |API Spec: Fix GeoObject Type                                 |4h 00m |0h 00m        |
