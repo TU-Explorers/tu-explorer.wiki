@@ -28,6 +28,7 @@
 
 |iid|title                                                        |spent  |total estimate|
 |---|---                                                          |---    |---           |
+|56 |Fix eventual k8s deployment issues                           |0h 00m |0h 00m        |
 |55 |Indexing error in searchService.upsertGeoObjects(geoObjects);|0h 00m |0h 00m        |
 |54 |Verify backend against spec                                  |0h 00m |0h 00m        |
 |53 |Backend: Explore Page                                        |0h 00m |0h 00m        |
