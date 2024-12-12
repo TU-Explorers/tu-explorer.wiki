@@ -10,14 +10,14 @@
 |2024-47|9h 00m                   |4h 00m                            |10h 10m                 |6h 45m                     |8h 30m                    |3h 40m                  |
 |2024-48|5h 20m                   |7h 00m                            |4h 55m                  |1h 10m                     |8h 25m                    |7h 25m                  |
 |2024-49|11h 05m                  |12h 45m                           |5h 15m                  |15h 15m                    |2h 45m                    |14h 45m                 |
-|2024-50|1h 00m                   |2h 00m                            |2h 30m                  |2h 00m                     |1h 00m                    |4h 00m                  |
+|2024-50|3h 30m                   |2h 00m                            |2h 30m                  |2h 00m                     |1h 00m                    |4h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 313h 00m
+* **total spent**: 315h 30m
 
-* **Josef Rabmer @11911128**: 55h 00m
+* **Josef Rabmer @11911128**: 57h 30m
 * **Alexander Stromberger @11915290**: 58h 10m
 * **Alex Ploner @12024704**: 47h 40m
 * **Leonhard Ender @12027408**: 51h 20m
@@ -78,7 +78,7 @@
 |7  |Document Testing Strategy                                    |1h 30m |0h 00m        |
 |6  |Information Slider Prototype                                 |0h 00m |0h 00m        |
 |5  |Floor Change UI Prototype                                    |0h 00m |0h 00m        |
-|4  |Internal Meetings                                            |28h 40m|0h 00m        |
+|4  |Internal Meetings                                            |29h 40m|0h 00m        |
 |3  |Management Reviews (MR)                                      |12h 00m|0h 00m        |
 |2  |Project Proposal                                             |56h 15m|0h 00m        |
 |1  |Weekly Standups (Jour Fixe)                                  |14h 25m|0h 00m        |
@@ -88,7 +88,7 @@
 |iid|title                                                                 |spent  |total estimate|
 |---|---                                                                   |---    |---           |
 |26 |HTU Event Import                                                      |0h 00m |0h 00m        |
-|25 |Importer: Datasources TISS + GeoServer for room data                  |3h 00m |0h 00m        |
+|25 |Importer: Datasources TISS + GeoServer for room data                  |4h 30m |0h 00m        |
 |24 |Disable room info window buttons                                      |0h 00m |0h 00m        |
 |23 |Added additional query params for explore page & fixed indexing issues|0h 00m |0h 00m        |
 |22 |Draft: Resolve "Fix Search Issues" and tune search                    |0h 00m |0h 00m        |
@@ -118,6 +118,8 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Josef Rabmer @11911128         |2024-12-12 22:59:21.285|Merge Request|25 |1h 30m |
+|Josef Rabmer @11911128         |2024-12-12 22:58:57.361|Issue        |4  |1h 00m |
 |Leonhard Ender @12027408       |2024-12-12 20:36:28.859|Issue        |4  |1h 00m |
 |Alexander Stromberger @11915290|2024-12-12 20:00:04.056|Issue        |4  |1h 00m |
 |Alexander Stromberger @11915290|2024-12-12 19:59:56.941|Issue        |3  |1h 00m |
