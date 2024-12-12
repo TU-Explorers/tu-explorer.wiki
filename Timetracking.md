@@ -89,7 +89,7 @@
 |25 |Importer: Datasources TISS + GeoServer for room data                  |3h 00m |0h 00m        |
 |24 |Disable room info window buttons                                      |0h 00m |0h 00m        |
 |23 |Added additional query params for explore page & fixed indexing issues|0h 00m |0h 00m        |
-|22 |Draft: Resolve "Fix Search Issues"                                    |0h 00m |0h 00m        |
+|22 |Draft: Resolve "Fix Search Issues" and tune search                    |0h 00m |0h 00m        |
 |21 |Resolve "pipeline fix backend dependencies"                           |0h 00m |0h 00m        |
 |20 |Resolve "Make ES index creation idempotent"                           |0h 00m |0h 00m        |
 |19 |merge #43                                                             |0h 00m |0h 00m        |
