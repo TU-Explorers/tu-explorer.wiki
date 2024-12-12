@@ -10,15 +10,15 @@
 |2024-47|9h 00m                   |4h 00m                            |10h 10m                 |6h 45m                     |8h 30m                    |3h 40m                  |
 |2024-48|5h 20m                   |7h 00m                            |4h 55m                  |1h 10m                     |8h 25m                    |7h 25m                  |
 |2024-49|11h 05m                  |12h 45m                           |5h 15m                  |15h 15m                    |2h 45m                    |14h 45m                 |
-|2024-50|1h 00m                   |0h 00m                            |2h 30m                  |1h 00m                     |1h 00m                    |4h 00m                  |
+|2024-50|1h 00m                   |2h 00m                            |2h 30m                  |1h 00m                     |1h 00m                    |4h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 310h 00m
+* **total spent**: 312h 00m
 
 * **Josef Rabmer @11911128**: 55h 00m
-* **Alexander Stromberger @11915290**: 56h 10m
+* **Alexander Stromberger @11915290**: 58h 10m
 * **Alex Ploner @12024704**: 47h 40m
 * **Leonhard Ender @12027408**: 50h 20m
 * **Marko Vranjes @12402384**: 44h 15m
@@ -76,8 +76,8 @@
 |7  |Document Testing Strategy                                    |1h 30m |0h 00m        |
 |6  |Information Slider Prototype                                 |0h 00m |0h 00m        |
 |5  |Floor Change UI Prototype                                    |0h 00m |0h 00m        |
-|4  |Internal Meetings                                            |26h 40m|0h 00m        |
-|3  |Management Reviews (MR)                                      |11h 00m|0h 00m        |
+|4  |Internal Meetings                                            |27h 40m|0h 00m        |
+|3  |Management Reviews (MR)                                      |12h 00m|0h 00m        |
 |2  |Project Proposal                                             |56h 15m|0h 00m        |
 |1  |Weekly Standups (Jour Fixe)                                  |14h 25m|0h 00m        |
 
@@ -116,6 +116,8 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Alexander Stromberger @11915290|2024-12-12 20:00:04.056|Issue        |4  |1h 00m |
+|Alexander Stromberger @11915290|2024-12-12 19:59:56.941|Issue        |3  |1h 00m |
 |Marko Vranjes @12402384        |2024-12-11 18:48:17.883|Issue        |3  |1h 00m |
 |Alex Ploner @12024704          |2024-12-10 21:03:55.177|Issue        |45 |0h 30m |
 |Alex Ploner @12024704          |2024-12-10 21:03:33.112|Issue        |3  |1h 00m |
