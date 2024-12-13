@@ -10,14 +10,14 @@
 |2024-47|9h 00m                   |4h 00m                            |10h 10m                 |6h 45m                     |8h 30m                    |3h 40m                  |
 |2024-48|5h 20m                   |7h 00m                            |4h 55m                  |1h 10m                     |8h 25m                    |7h 25m                  |
 |2024-49|11h 05m                  |12h 45m                           |5h 15m                  |15h 15m                    |2h 45m                    |14h 45m                 |
-|2024-50|3h 30m                   |2h 00m                            |2h 30m                  |2h 00m                     |1h 00m                    |4h 00m                  |
+|2024-50|5h 00m                   |2h 00m                            |2h 30m                  |2h 00m                     |1h 00m                    |4h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 315h 30m
+* **total spent**: 317h 00m
 
-* **Josef Rabmer @11911128**: 57h 30m
+* **Josef Rabmer @11911128**: 59h 00m
 * **Alexander Stromberger @11915290**: 58h 10m
 * **Alex Ploner @12024704**: 47h 40m
 * **Leonhard Ender @12027408**: 51h 20m
@@ -34,7 +34,7 @@
 |55 |Indexing error in searchService.upsertGeoObjects(geoObjects);|0h 00m |0h 00m        |
 |54 |Verify backend against spec                                  |0h 00m |0h 00m        |
 |53 |Backend: Explore Page                                        |0h 00m |0h 00m        |
-|52 |Fix Search Issues and tune search                            |0h 00m |0h 00m        |
+|52 |Fix Search Issues and tune search                            |1h 30m |0h 00m        |
 |51 |Action when search result clicked                            |4h 00m |0h 00m        |
 |50 |Make ES index creation idempotent                            |0h 50m |0h 00m        |
 |49 |API Spec: Fix GeoObject Type                                 |4h 00m |0h 00m        |
@@ -118,6 +118,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Josef Rabmer @11911128         |2024-12-13 23:43:33.372|Issue        |52 |1h 30m |
 |Josef Rabmer @11911128         |2024-12-12 22:59:21.285|Merge Request|25 |1h 30m |
 |Josef Rabmer @11911128         |2024-12-12 22:58:57.361|Issue        |4  |1h 00m |
 |Leonhard Ender @12027408       |2024-12-12 20:36:28.859|Issue        |4  |1h 00m |
