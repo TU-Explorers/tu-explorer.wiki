@@ -88,6 +88,7 @@
 
 |iid|title                                                                 |spent  |total estimate|
 |---|---                                                                   |---    |---           |
+|27 |Draft: Resolve "Try to get ES Service running in pipeline"            |0h 00m |0h 00m        |
 |26 |HTU Event Import                                                      |0h 00m |0h 00m        |
 |25 |Importer: Datasources TISS + GeoServer for room data                  |4h 30m |0h 00m        |
 |24 |Disable room info window buttons                                      |0h 00m |0h 00m        |
