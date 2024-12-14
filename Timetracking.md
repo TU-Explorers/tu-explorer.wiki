@@ -10,14 +10,14 @@
 |2024-47|9h 00m                   |4h 00m                            |10h 10m                 |6h 45m                     |8h 30m                    |3h 40m                  |
 |2024-48|5h 20m                   |7h 00m                            |4h 55m                  |1h 10m                     |8h 25m                    |7h 25m                  |
 |2024-49|11h 05m                  |12h 45m                           |5h 15m                  |15h 15m                    |2h 45m                    |14h 45m                 |
-|2024-50|6h 20m                   |2h 00m                            |2h 30m                  |2h 00m                     |1h 00m                    |4h 00m                  |
+|2024-50|7h 05m                   |2h 00m                            |2h 30m                  |2h 00m                     |1h 00m                    |4h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 318h 20m
+* **total spent**: 319h 05m
 
-* **Josef Rabmer @11911128**: 60h 20m
+* **Josef Rabmer @11911128**: 61h 05m
 * **Alexander Stromberger @11915290**: 58h 10m
 * **Alex Ploner @12024704**: 47h 40m
 * **Leonhard Ender @12027408**: 51h 20m
@@ -28,7 +28,7 @@
 
 |iid|title                                                        |spent  |total estimate|
 |---|---                                                          |---    |---           |
-|59 |Try to get ES Service running in pipeline                    |0h 00m |0h 00m        |
+|59 |Try to get ES Service running in pipeline                    |0h 45m |0h 00m        |
 |58 |Room Info Window: Add room schedule                          |0h 00m |0h 00m        |
 |57 |Mensa Importer                                               |0h 00m |0h 00m        |
 |56 |Fix eventual k8s deployment issues                           |0h 00m |0h 00m        |
@@ -88,7 +88,7 @@
 
 |iid|title                                                                 |spent  |total estimate|
 |---|---                                                                   |---    |---           |
-|27 |Draft: Resolve "Try to get ES Service running in pipeline"            |0h 00m |0h 00m        |
+|27 |Resolve "Try to get ES Service running in pipeline"                   |0h 00m |0h 00m        |
 |26 |HTU Event Import                                                      |0h 00m |0h 00m        |
 |25 |Importer: Datasources TISS + GeoServer for room data                  |4h 30m |0h 00m        |
 |24 |Disable room info window buttons                                      |0h 00m |0h 00m        |
@@ -120,6 +120,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Josef Rabmer @11911128         |2024-12-14 14:47:32.176|Issue        |59 |0h 45m |
 |Josef Rabmer @11911128         |2024-12-14 11:54:21.901|Merge Request|22 |1h 20m |
 |Josef Rabmer @11911128         |2024-12-13 23:43:33.372|Issue        |52 |1h 30m |
 |Josef Rabmer @11911128         |2024-12-12 22:59:21.285|Merge Request|25 |1h 30m |
