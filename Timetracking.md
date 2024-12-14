@@ -28,6 +28,7 @@
 
 |iid|title                                                        |spent  |total estimate|
 |---|---                                                          |---    |---           |
+|59 |Try to get ES Service running in pipeline                    |0h 00m |0h 00m        |
 |58 |Room Info Window: Add room schedule                          |0h 00m |0h 00m        |
 |57 |Mensa Importer                                               |0h 00m |0h 00m        |
 |56 |Fix eventual k8s deployment issues                           |0h 00m |0h 00m        |
