@@ -10,14 +10,14 @@
 |2024-47|9h 00m                   |4h 00m                            |10h 10m                 |6h 45m                     |8h 30m                    |3h 40m                  |
 |2024-48|5h 20m                   |7h 00m                            |4h 55m                  |1h 10m                     |8h 25m                    |7h 25m                  |
 |2024-49|11h 05m                  |12h 45m                           |5h 15m                  |15h 15m                    |2h 45m                    |14h 45m                 |
-|2024-50|7h 05m                   |2h 00m                            |2h 30m                  |2h 00m                     |1h 30m                    |4h 00m                  |
+|2024-50|7h 20m                   |2h 00m                            |2h 30m                  |2h 00m                     |1h 30m                    |4h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 319h 35m
+* **total spent**: 319h 50m
 
-* **Josef Rabmer @11911128**: 61h 05m
+* **Josef Rabmer @11911128**: 61h 20m
 * **Alexander Stromberger @11915290**: 58h 10m
 * **Alex Ploner @12024704**: 47h 40m
 * **Leonhard Ender @12027408**: 51h 20m
@@ -93,7 +93,7 @@
 |25 |Importer: Datasources TISS + GeoServer for room data                  |4h 30m |0h 00m        |
 |24 |Disable room info window buttons                                      |0h 00m |0h 00m        |
 |23 |Added additional query params for explore page & fixed indexing issues|0h 00m |0h 00m        |
-|22 |Resolve "Fix Search Issues" and tune search                           |1h 50m |0h 00m        |
+|22 |Resolve "Fix Search Issues" and tune search                           |2h 05m |0h 00m        |
 |21 |Resolve "pipeline fix backend dependencies"                           |0h 00m |0h 00m        |
 |20 |Resolve "Make ES index creation idempotent"                           |0h 00m |0h 00m        |
 |19 |merge #43                                                             |0h 00m |0h 00m        |
@@ -120,6 +120,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Josef Rabmer @11911128         |2024-12-15 20:34:27.991|Merge Request|22 |0h 15m |
 |Marko Vranjes @12402384        |2024-12-15 18:06:18.695|Merge Request|22 |0h 30m |
 |Josef Rabmer @11911128         |2024-12-14 14:47:32.176|Issue        |59 |0h 45m |
 |Josef Rabmer @11911128         |2024-12-14 11:54:21.901|Merge Request|22 |1h 20m |
