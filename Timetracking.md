@@ -11,6 +11,7 @@
 |2024-48|5h 20m                   |7h 00m                            |4h 55m                  |1h 10m                     |8h 25m                    |7h 25m                  |
 |2024-49|11h 05m                  |12h 45m                           |5h 15m                  |15h 15m                    |2h 45m                    |14h 45m                 |
 |2024-50|7h 20m                   |2h 00m                            |2h 30m                  |2h 00m                     |1h 30m                    |4h 00m                  |
+|2024-51|0h 00m                   |0h 00m                            |0h 00m                  |0h 00m                     |0h 00m                    |0h 00m                  |
 
 ### TIME STATS
 
@@ -33,7 +34,7 @@
 |57 |Mensa Importer                                               |0h 00m |0h 00m        |
 |56 |Fix eventual k8s deployment issues                           |0h 00m |0h 00m        |
 |55 |Indexing error in searchService.upsertGeoObjects(geoObjects);|0h 00m |0h 00m        |
-|54 |Verify backend against spec                                  |0h 00m |0h 00m        |
+|54 |Verify backend against spec and propose spec additions       |0h 00m |0h 00m        |
 |53 |Backend: Explore Page                                        |0h 00m |0h 00m        |
 |52 |Fix Search Issues and tune search                            |1h 30m |0h 00m        |
 |51 |Action when search result clicked                            |4h 00m |0h 00m        |
