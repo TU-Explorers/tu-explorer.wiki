@@ -11,19 +11,19 @@
 |2024-48|5h 20m                   |7h 00m                            |4h 55m                  |1h 10m                     |8h 25m                    |7h 25m                  |
 |2024-49|11h 05m                  |12h 45m                           |5h 15m                  |15h 15m                    |2h 45m                    |14h 45m                 |
 |2024-50|7h 20m                   |2h 00m                            |2h 30m                  |2h 00m                     |1h 30m                    |4h 00m                  |
-|2024-51|0h 00m                   |0h 00m                            |0h 00m                  |0h 00m                     |0h 00m                    |0h 00m                  |
+|2024-51|0h 00m                   |0h 00m                            |0h 00m                  |0h 00m                     |0h 00m                    |2h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 319h 50m
+* **total spent**: 321h 50m
 
 * **Josef Rabmer @11911128**: 61h 20m
 * **Alexander Stromberger @11915290**: 58h 10m
 * **Alex Ploner @12024704**: 47h 40m
 * **Leonhard Ender @12027408**: 51h 20m
 * **Marko Vranjes @12402384**: 44h 45m
-* **Ilija Kulic @12433704**: 56h 35m
+* **Ilija Kulic @12433704**: 58h 35m
 
 ### ISSUES
 
@@ -80,7 +80,7 @@
 |7  |Document Testing Strategy                                    |1h 30m |0h 00m        |
 |6  |Information Slider Prototype                                 |0h 00m |0h 00m        |
 |5  |Floor Change UI Prototype                                    |0h 00m |0h 00m        |
-|4  |Internal Meetings                                            |29h 40m|0h 00m        |
+|4  |Internal Meetings                                            |30h 40m|0h 00m        |
 |3  |Management Reviews (MR)                                      |12h 00m|0h 00m        |
 |2  |Project Proposal                                             |56h 15m|0h 00m        |
 |1  |Weekly Standups (Jour Fixe)                                  |14h 25m|0h 00m        |
@@ -89,8 +89,9 @@
 
 |iid|title                                                                 |spent  |total estimate|
 |---|---                                                                   |---    |---           |
+|28 |Resolve "Verify backend against spec and propose spec additions"      |0h 00m |0h 00m        |
 |27 |Resolve "Try to get ES Service running in pipeline"                   |0h 00m |0h 00m        |
-|26 |HTU Event Import                                                      |0h 00m |0h 00m        |
+|26 |HTU Event Import                                                      |1h 00m |0h 00m        |
 |25 |Importer: Datasources TISS + GeoServer for room data                  |4h 30m |0h 00m        |
 |24 |Disable room info window buttons                                      |0h 00m |0h 00m        |
 |23 |Added additional query params for explore page & fixed indexing issues|0h 00m |0h 00m        |
@@ -121,6 +122,8 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Ilija Kulic @12433704          |2024-12-16 14:16:20.642|Issue        |4  |1h 00m |
+|Ilija Kulic @12433704          |2024-12-16 14:15:05.723|Merge Request|26 |1h 00m |
 |Josef Rabmer @11911128         |2024-12-15 20:34:27.991|Merge Request|22 |0h 15m |
 |Marko Vranjes @12402384        |2024-12-15 18:06:18.695|Merge Request|22 |0h 30m |
 |Josef Rabmer @11911128         |2024-12-14 14:47:32.176|Issue        |59 |0h 45m |
