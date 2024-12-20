@@ -29,6 +29,7 @@
 
 |iid|title                                                        |spent  |total estimate|
 |---|---                                                          |---    |---           |
+|61 |Define k8s Cron Job for Importer                             |0h 00m |0h 00m        |
 |60 |Fetch Wing and Building Geoobject for Room Info Window       |0h 00m |0h 00m        |
 |59 |Try to get ES Service running in pipeline                    |0h 45m |0h 00m        |
 |58 |Room Info Window: Add room schedule                          |0h 00m |0h 00m        |
