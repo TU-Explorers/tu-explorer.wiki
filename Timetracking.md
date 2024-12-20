@@ -11,24 +11,25 @@
 |2024-48|5h 20m                   |7h 00m                            |4h 55m                  |1h 10m                     |8h 25m                    |7h 25m                  |
 |2024-49|11h 05m                  |12h 45m                           |5h 15m                  |15h 15m                    |2h 45m                    |14h 45m                 |
 |2024-50|7h 20m                   |2h 00m                            |2h 30m                  |2h 00m                     |1h 30m                    |4h 00m                  |
-|2024-51|2h 00m                   |0h 00m                            |1h 00m                  |0h 00m                     |0h 00m                    |3h 30m                  |
+|2024-51|3h 00m                   |0h 00m                            |1h 00m                  |0h 00m                     |0h 00m                    |7h 30m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 326h 20m
+* **total spent**: 331h 20m
 
-* **Josef Rabmer @11911128**: 63h 20m
+* **Josef Rabmer @11911128**: 64h 20m
 * **Alexander Stromberger @11915290**: 58h 10m
 * **Alex Ploner @12024704**: 48h 40m
 * **Leonhard Ender @12027408**: 51h 20m
 * **Marko Vranjes @12402384**: 44h 45m
-* **Ilija Kulic @12433704**: 60h 05m
+* **Ilija Kulic @12433704**: 64h 05m
 
 ### ISSUES
 
 |iid|title                                                        |spent  |total estimate|
 |---|---                                                          |---    |---           |
+|60 |Fetch Wing and Building Geoobject for Room Info Window       |0h 00m |0h 00m        |
 |59 |Try to get ES Service running in pipeline                    |0h 45m |0h 00m        |
 |58 |Room Info Window: Add room schedule                          |0h 00m |0h 00m        |
 |57 |Mensa Importer                                               |0h 00m |0h 00m        |
@@ -89,10 +90,11 @@
 
 |iid|title                                                                 |spent  |total estimate|
 |---|---                                                                   |---    |---           |
+|29 |Draft: Resolve "Importer service person data"                         |0h 00m |0h 00m        |
 |28 |Resolve "Verify backend against spec and propose spec additions"      |0h 00m |0h 00m        |
 |27 |Resolve "Try to get ES Service running in pipeline"                   |0h 00m |0h 00m        |
 |26 |HTU Event Import                                                      |1h 00m |0h 00m        |
-|25 |Importer: Datasources TISS + GeoServer for room data                  |6h 00m |0h 00m        |
+|25 |Importer: Datasources TISS + GeoServer for room data                  |11h 00m|0h 00m        |
 |24 |Disable room info window buttons                                      |0h 00m |0h 00m        |
 |23 |Added additional query params for explore page & fixed indexing issues|0h 00m |0h 00m        |
 |22 |Resolve "Fix Search Issues" and tune search                           |2h 05m |0h 00m        |
@@ -122,6 +124,8 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Josef Rabmer @11911128         |2024-12-20 10:51:33.008|Merge Request|25 |1h 00m |
+|Ilija Kulic @12433704          |2024-12-19 14:55:30.566|Merge Request|25 |4h 00m |
 |Alex Ploner @12024704          |2024-12-17 20:02:54.537|Issue        |4  |1h 00m |
 |Ilija Kulic @12433704          |2024-12-17 01:23:08.658|Merge Request|25 |1h 30m |
 |Josef Rabmer @11911128         |2024-12-16 14:28:00.237|Issue        |54 |2h 00m |
