@@ -11,16 +11,16 @@
 |2024-48|5h 20m                   |7h 00m                            |4h 55m                  |1h 10m                     |8h 25m                    |7h 25m                  |
 |2024-49|11h 05m                  |12h 45m                           |5h 15m                  |15h 15m                    |2h 45m                    |14h 45m                 |
 |2024-50|7h 20m                   |2h 00m                            |2h 30m                  |2h 00m                     |1h 30m                    |4h 00m                  |
-|2024-51|3h 00m                   |0h 00m                            |2h 00m                  |0h 00m                     |0h 00m                    |8h 00m                  |
+|2024-51|3h 00m                   |0h 00m                            |4h 30m                  |0h 00m                     |0h 00m                    |8h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 332h 50m
+* **total spent**: 335h 20m
 
 * **Josef Rabmer @11911128**: 64h 20m
 * **Alexander Stromberger @11915290**: 58h 10m
-* **Alex Ploner @12024704**: 49h 40m
+* **Alex Ploner @12024704**: 52h 10m
 * **Leonhard Ender @12027408**: 51h 20m
 * **Marko Vranjes @12402384**: 44h 45m
 * **Ilija Kulic @12433704**: 64h 35m
@@ -33,7 +33,7 @@
 |60 |Fetch Wing and Building Geoobject for Room Info Window       |0h 00m |0h 00m        |
 |59 |Try to get ES Service running in pipeline                    |0h 45m |0h 00m        |
 |58 |Room Info Window: Add room schedule                          |0h 00m |0h 00m        |
-|57 |Mensa Importer                                               |0h 00m |0h 00m        |
+|57 |Mensa Importer                                               |2h 30m |0h 00m        |
 |56 |Fix eventual k8s deployment issues                           |0h 00m |0h 00m        |
 |55 |Indexing error in searchService.upsertGeoObjects(geoObjects);|0h 00m |0h 00m        |
 |54 |Verify backend against spec and propose spec additions       |2h 00m |0h 00m        |
@@ -125,6 +125,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Alex Ploner @12024704          |2024-12-22 18:01:15.429|Issue        |57 |2h 30m |
 |Alex Ploner @12024704          |2024-12-22 18:00:30.113|Issue        |45 |1h 00m |
 |Ilija Kulic @12433704          |2024-12-20 18:45:57.396|Merge Request|28 |0h 30m |
 |Josef Rabmer @11911128         |2024-12-20 10:51:33.008|Merge Request|25 |1h 00m |
