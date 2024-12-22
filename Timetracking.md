@@ -11,19 +11,19 @@
 |2024-48|5h 20m                   |7h 00m                            |4h 55m                  |1h 10m                     |8h 25m                    |7h 25m                  |
 |2024-49|11h 05m                  |12h 45m                           |5h 15m                  |15h 15m                    |2h 45m                    |14h 45m                 |
 |2024-50|7h 20m                   |2h 00m                            |2h 30m                  |2h 00m                     |1h 30m                    |4h 00m                  |
-|2024-51|3h 00m                   |0h 00m                            |1h 00m                  |0h 00m                     |0h 00m                    |7h 30m                  |
+|2024-51|3h 00m                   |0h 00m                            |2h 00m                  |0h 00m                     |0h 00m                    |8h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 331h 20m
+* **total spent**: 332h 50m
 
 * **Josef Rabmer @11911128**: 64h 20m
 * **Alexander Stromberger @11915290**: 58h 10m
-* **Alex Ploner @12024704**: 48h 40m
+* **Alex Ploner @12024704**: 49h 40m
 * **Leonhard Ender @12027408**: 51h 20m
 * **Marko Vranjes @12402384**: 44h 45m
-* **Ilija Kulic @12433704**: 64h 05m
+* **Ilija Kulic @12433704**: 64h 35m
 
 ### ISSUES
 
@@ -45,7 +45,7 @@
 |48 |MR2 Presentation                                             |2h 45m |0h 00m        |
 |47 |Burn-Down Chart                                              |1h 30m |0h 00m        |
 |46 |Integrate all components                                     |12h 00m|0h 00m        |
-|45 |HTU Event Import                                             |4h 00m |0h 00m        |
+|45 |HTU Event Import                                             |5h 00m |0h 00m        |
 |44 |Frontend: Explore Page                                       |0h 00m |0h 00m        |
 |43 |Extended Search Functionality                                |12h 00m|0h 00m        |
 |42 |Importer service person data                                 |0h 00m |0h 00m        |
@@ -91,8 +91,8 @@
 
 |iid|title                                                                 |spent  |total estimate|
 |---|---                                                                   |---    |---           |
-|29 |Draft: Resolve "Importer service person data"                         |0h 00m |0h 00m        |
-|28 |Resolve "Verify backend against spec and propose spec additions"      |0h 00m |0h 00m        |
+|29 |Resolve "Importer service person data"                                |0h 00m |0h 00m        |
+|28 |Resolve "Verify backend against spec and propose spec additions"      |0h 30m |0h 00m        |
 |27 |Resolve "Try to get ES Service running in pipeline"                   |0h 00m |0h 00m        |
 |26 |HTU Event Import                                                      |1h 00m |0h 00m        |
 |25 |Importer: Datasources TISS + GeoServer for room data                  |11h 00m|0h 00m        |
@@ -125,6 +125,8 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Alex Ploner @12024704          |2024-12-22 18:00:30.113|Issue        |45 |1h 00m |
+|Ilija Kulic @12433704          |2024-12-20 18:45:57.396|Merge Request|28 |0h 30m |
 |Josef Rabmer @11911128         |2024-12-20 10:51:33.008|Merge Request|25 |1h 00m |
 |Ilija Kulic @12433704          |2024-12-19 14:55:30.566|Merge Request|25 |4h 00m |
 |Alex Ploner @12024704          |2024-12-17 20:02:54.537|Issue        |4  |1h 00m |
