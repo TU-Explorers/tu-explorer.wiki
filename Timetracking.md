@@ -12,18 +12,18 @@
 |2024-49|11h 05m                  |12h 45m                           |5h 15m                  |15h 15m                    |2h 45m                    |14h 45m                 |
 |2024-50|7h 20m                   |2h 00m                            |2h 30m                  |2h 00m                     |1h 30m                    |4h 00m                  |
 |2024-51|3h 00m                   |0h 00m                            |4h 30m                  |0h 00m                     |0h 00m                    |8h 00m                  |
-|2024-52|0h 00m                   |0h 00m                            |1h 30m                  |0h 00m                     |0h 00m                    |0h 00m                  |
+|2024-52|0h 00m                   |0h 00m                            |1h 30m                  |0h 00m                     |4h 00m                    |0h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 336h 50m
+* **total spent**: 340h 50m
 
 * **Josef Rabmer @11911128**: 64h 20m
 * **Alexander Stromberger @11915290**: 58h 10m
 * **Alex Ploner @12024704**: 53h 40m
 * **Leonhard Ender @12027408**: 51h 20m
-* **Marko Vranjes @12402384**: 44h 45m
+* **Marko Vranjes @12402384**: 48h 45m
 * **Ilija Kulic @12433704**: 64h 35m
 
 ### ISSUES
@@ -47,7 +47,7 @@
 |47 |Burn-Down Chart                                              |1h 30m |0h 00m        |
 |46 |Integrate all components                                     |12h 00m|0h 00m        |
 |45 |HTU Event Import                                             |5h 00m |0h 00m        |
-|44 |Frontend: Explore Page                                       |0h 00m |0h 00m        |
+|44 |Frontend: Explore Page                                       |4h 00m |0h 00m        |
 |43 |Extended Search Functionality                                |12h 00m|0h 00m        |
 |42 |Importer service person data                                 |0h 00m |0h 00m        |
 |41 |frontend test issues                                         |3h 30m |0h 00m        |
@@ -127,6 +127,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Marko Vranjes @12402384        |2024-12-26 15:47:25.630|Issue        |44 |4h 00m |
 |Alex Ploner @12024704          |2024-12-24 11:08:07.747|Issue        |57 |1h 30m |
 |Alex Ploner @12024704          |2024-12-22 18:01:15.429|Issue        |57 |2h 30m |
 |Alex Ploner @12024704          |2024-12-22 18:00:30.113|Issue        |45 |1h 00m |
