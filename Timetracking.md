@@ -12,19 +12,19 @@
 |2024-49|11h 05m                  |12h 45m                           |5h 15m                  |15h 15m                    |2h 45m                    |14h 45m                 |
 |2024-50|7h 20m                   |2h 00m                            |2h 30m                  |2h 00m                     |1h 30m                    |4h 00m                  |
 |2024-51|3h 00m                   |0h 00m                            |4h 30m                  |0h 00m                     |0h 00m                    |8h 00m                  |
-|2024-52|0h 45m                   |0h 00m                            |1h 30m                  |0h 00m                     |4h 00m                    |3h 00m                  |
+|2024-52|0h 45m                   |0h 00m                            |3h 30m                  |0h 00m                     |4h 00m                    |6h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 344h 35m
+* **total spent**: 349h 35m
 
 * **Josef Rabmer @11911128**: 65h 05m
 * **Alexander Stromberger @11915290**: 58h 10m
-* **Alex Ploner @12024704**: 53h 40m
+* **Alex Ploner @12024704**: 55h 40m
 * **Leonhard Ender @12027408**: 51h 20m
 * **Marko Vranjes @12402384**: 48h 45m
-* **Ilija Kulic @12433704**: 67h 35m
+* **Ilija Kulic @12433704**: 70h 35m
 
 ### ISSUES
 
@@ -36,7 +36,7 @@
 |60 |Fetch Wing and Building Geoobject for Room Info Window + People|0h 00m |0h 00m        |
 |59 |Try to get ES Service running in pipeline                      |0h 45m |0h 00m        |
 |58 |Room Info Window: Add room schedule                            |0h 00m |0h 00m        |
-|57 |Mensa Importer                                                 |4h 00m |0h 00m        |
+|57 |Mensa Importer                                                 |6h 00m |0h 00m        |
 |56 |Fix eventual k8s deployment issues                             |0h 00m |0h 00m        |
 |55 |Indexing error in searchService.upsertGeoObjects(geoObjects);  |0h 00m |0h 00m        |
 |54 |Verify backend against spec and propose spec additions         |2h 00m |0h 00m        |
@@ -99,7 +99,7 @@
 |28 |Resolve "Verify backend against spec and propose spec additions"      |0h 30m |0h 00m        |
 |27 |Resolve "Try to get ES Service running in pipeline"                   |0h 00m |0h 00m        |
 |26 |HTU Event Import                                                      |1h 00m |0h 00m        |
-|25 |Importer: Datasources TISS + GeoServer for room data                  |14h 45m|0h 00m        |
+|25 |Importer: Datasources TISS + GeoServer for room data                  |17h 45m|0h 00m        |
 |24 |Disable room info window buttons                                      |0h 00m |0h 00m        |
 |23 |Added additional query params for explore page & fixed indexing issues|0h 00m |0h 00m        |
 |22 |Resolve "Fix Search Issues" and tune search                           |2h 05m |0h 00m        |
@@ -129,6 +129,8 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Alex Ploner @12024704          |2024-12-29 15:44:21.134|Issue        |57 |2h 00m |
+|Ilija Kulic @12433704          |2024-12-29 13:08:02.679|Merge Request|25 |3h 00m |
 |Josef Rabmer @11911128         |2024-12-27 21:31:22.594|Merge Request|25 |0h 45m |
 |Ilija Kulic @12433704          |2024-12-26 16:21:55.962|Merge Request|25 |3h 00m |
 |Marko Vranjes @12402384        |2024-12-26 15:47:25.630|Issue        |44 |4h 00m |
