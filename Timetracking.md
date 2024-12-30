@@ -13,18 +13,19 @@
 |2024-50|7h 20m                   |2h 00m                            |2h 30m                  |2h 00m                     |1h 30m                    |4h 00m                  |
 |2024-51|3h 00m                   |0h 00m                            |4h 30m                  |0h 00m                     |0h 00m                    |8h 00m                  |
 |2024-52|0h 45m                   |0h 00m                            |3h 30m                  |0h 00m                     |4h 00m                    |6h 00m                  |
+|2025-01|0h 00m                   |0h 00m                            |1h 30m                  |0h 00m                     |0h 00m                    |5h 30m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 349h 35m
+* **total spent**: 356h 35m
 
 * **Josef Rabmer @11911128**: 65h 05m
 * **Alexander Stromberger @11915290**: 58h 10m
-* **Alex Ploner @12024704**: 55h 40m
+* **Alex Ploner @12024704**: 57h 10m
 * **Leonhard Ender @12027408**: 51h 20m
 * **Marko Vranjes @12402384**: 48h 45m
-* **Ilija Kulic @12433704**: 70h 35m
+* **Ilija Kulic @12433704**: 76h 05m
 
 ### ISSUES
 
@@ -48,7 +49,7 @@
 |48 |MR2 Presentation                                               |2h 45m |0h 00m        |
 |47 |Burn-Down Chart                                                |1h 30m |0h 00m        |
 |46 |Integrate all components                                       |12h 00m|0h 00m        |
-|45 |HTU Event Import                                               |5h 00m |0h 00m        |
+|45 |HTU Event Import                                               |6h 30m |0h 00m        |
 |44 |Frontend: Explore Page                                         |4h 00m |0h 00m        |
 |43 |Extended Search Functionality                                  |12h 00m|0h 00m        |
 |42 |Importer service person data                                   |0h 00m |0h 00m        |
@@ -94,11 +95,11 @@
 
 |iid|title                                                                 |spent  |total estimate|
 |---|---                                                                   |---    |---           |
-|30 |Draft: Mensa Importer                                                 |0h 00m |0h 00m        |
-|29 |Resolve "Importer service person data"                                |0h 00m |0h 00m        |
+|30 |Mensa Importer                                                        |0h 00m |0h 00m        |
+|29 |Resolve "Importer service person data"                                |5h 00m |0h 00m        |
 |28 |Resolve "Verify backend against spec and propose spec additions"      |0h 30m |0h 00m        |
 |27 |Resolve "Try to get ES Service running in pipeline"                   |0h 00m |0h 00m        |
-|26 |HTU Event Import                                                      |1h 00m |0h 00m        |
+|26 |HTU Event Import                                                      |1h 30m |0h 00m        |
 |25 |Importer: Datasources TISS + GeoServer for room data                  |17h 45m|0h 00m        |
 |24 |Disable room info window buttons                                      |0h 00m |0h 00m        |
 |23 |Added additional query params for explore page & fixed indexing issues|0h 00m |0h 00m        |
@@ -129,6 +130,9 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Alex Ploner @12024704          |2024-12-30 16:45:45.009|Issue        |45 |1h 30m |
+|Ilija Kulic @12433704          |2024-12-30 15:34:49.945|Merge Request|26 |0h 30m |
+|Ilija Kulic @12433704          |2024-12-30 15:34:23.991|Merge Request|29 |5h 00m |
 |Alex Ploner @12024704          |2024-12-29 15:44:21.134|Issue        |57 |2h 00m |
 |Ilija Kulic @12433704          |2024-12-29 13:08:02.679|Merge Request|25 |3h 00m |
 |Josef Rabmer @11911128         |2024-12-27 21:31:22.594|Merge Request|25 |0h 45m |
