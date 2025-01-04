@@ -13,19 +13,19 @@
 |2024-50|7h 20m                   |2h 00m                            |2h 30m                  |2h 00m                     |1h 30m                    |4h 00m                  |
 |2024-51|3h 00m                   |0h 00m                            |4h 30m                  |0h 00m                     |0h 00m                    |8h 00m                  |
 |2024-52|0h 45m                   |0h 00m                            |3h 30m                  |0h 00m                     |4h 00m                    |6h 00m                  |
-|2025-01|0h 00m                   |0h 00m                            |3h 00m                  |0h 00m                     |0h 00m                    |5h 30m                  |
+|2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |6h 45m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 358h 05m
+* **total spent**: 368h 05m
 
-* **Josef Rabmer @11911128**: 65h 05m
+* **Josef Rabmer @11911128**: 65h 50m
 * **Alexander Stromberger @11915290**: 58h 10m
 * **Alex Ploner @12024704**: 58h 40m
 * **Leonhard Ender @12027408**: 51h 20m
-* **Marko Vranjes @12402384**: 48h 45m
-* **Ilija Kulic @12433704**: 76h 05m
+* **Marko Vranjes @12402384**: 56h 45m
+* **Ilija Kulic @12433704**: 77h 20m
 
 ### ISSUES
 
@@ -50,7 +50,7 @@
 |47 |Burn-Down Chart                                                |1h 30m |0h 00m        |
 |46 |Integrate all components                                       |12h 00m|0h 00m        |
 |45 |HTU Event Import                                               |6h 30m |0h 00m        |
-|44 |Frontend: Explore Page                                         |4h 00m |0h 00m        |
+|44 |Frontend: Explore Page                                         |12h 00m|0h 00m        |
 |43 |Extended Search Functionality                                  |12h 00m|0h 00m        |
 |42 |Importer service person data                                   |0h 00m |0h 00m        |
 |41 |frontend test issues                                           |3h 30m |0h 00m        |
@@ -96,10 +96,10 @@
 |iid|title                                                                 |spent  |total estimate|
 |---|---                                                                   |---    |---           |
 |30 |Mensa Importer                                                        |0h 00m |0h 00m        |
-|29 |Resolve "Importer service person data"                                |5h 00m |0h 00m        |
+|29 |Resolve "Importer service person data"                                |6h 45m |0h 00m        |
 |28 |Resolve "Verify backend against spec and propose spec additions"      |0h 30m |0h 00m        |
 |27 |Resolve "Try to get ES Service running in pipeline"                   |0h 00m |0h 00m        |
-|26 |HTU Event Import                                                      |1h 30m |0h 00m        |
+|26 |HTU Event Import                                                      |1h 45m |0h 00m        |
 |25 |Importer: Datasources TISS + GeoServer for room data                  |17h 45m|0h 00m        |
 |24 |Disable room info window buttons                                      |0h 00m |0h 00m        |
 |23 |Added additional query params for explore page & fixed indexing issues|0h 00m |0h 00m        |
@@ -130,6 +130,10 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Marko Vranjes @12402384        |2025-01-04 13:04:58.089|Issue        |44 |8h 00m |
+|Ilija Kulic @12433704          |2025-01-02 15:28:51.355|Merge Request|29 |1h 00m |
+|Ilija Kulic @12433704          |2025-01-02 14:34:23.626|Merge Request|26 |0h 15m |
+|Josef Rabmer @11911128         |2024-12-31 14:50:03.990|Merge Request|29 |0h 45m |
 |Alex Ploner @12024704          |2024-12-30 16:46:05    |Issue        |57 |1h 30m |
 |Alex Ploner @12024704          |2024-12-30 16:45:45.009|Issue        |45 |1h 30m |
 |Ilija Kulic @12433704          |2024-12-30 15:34:49.945|Merge Request|26 |0h 30m |
