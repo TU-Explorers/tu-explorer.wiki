@@ -93,38 +93,39 @@
 
 ### MERGE REQUESTS
 
-|iid|title                                                                 |spent  |total estimate|
-|---|---                                                                   |---    |---           |
-|30 |Mensa Importer                                                        |0h 00m |0h 00m        |
-|29 |Resolve "Importer service person data"                                |8h 45m |0h 00m        |
-|28 |Resolve "Verify backend against spec and propose spec additions"      |0h 30m |0h 00m        |
-|27 |Resolve "Try to get ES Service running in pipeline"                   |0h 00m |0h 00m        |
-|26 |HTU Event Import                                                      |1h 45m |0h 00m        |
-|25 |Importer: Datasources TISS + GeoServer for room data                  |17h 45m|0h 00m        |
-|24 |Disable room info window buttons                                      |0h 00m |0h 00m        |
-|23 |Added additional query params for explore page & fixed indexing issues|0h 00m |0h 00m        |
-|22 |Resolve "Fix Search Issues" and tune search                           |2h 05m |0h 00m        |
-|21 |Resolve "pipeline fix backend dependencies"                           |0h 00m |0h 00m        |
-|20 |Resolve "Make ES index creation idempotent"                           |0h 00m |0h 00m        |
-|19 |merge #43                                                             |0h 00m |0h 00m        |
-|18 |Draft: Resolve "Extended Search Functionality"                        |0h 00m |0h 00m        |
-|17 |Action when search result clicked                                     |0h 00m |0h 00m        |
-|16 |Resolve "frontend test issues"                                        |0h 00m |0h 00m        |
-|15 |Finished setup of basic elastic search functionality                  |0h 00m |0h 00m        |
-|14 |Implemented API Spec + Elastic Integration                            |0h 30m |0h 00m        |
-|13 |Implements fetching room info data and showing room info window.      |0h 00m |0h 00m        |
-|12 |Resolve "Frontend Better Map Integration"                             |0h 00m |0h 00m        |
-|11 |Frontend Search                                                       |0h 00m |0h 00m        |
-|10 |Ci Pipeline                                                           |0h 00m |0h 00m        |
-|9  |Importer: Datasources TISS + GeoServer for room data                  |27h 50m|0h 00m        |
-|8  |Implemented basic template integration test                           |0h 00m |0h 00m        |
-|7  |Frontend app dockerfile                                               |0h 15m |0h 00m        |
-|6  |multistage build dockerfile - quarkus jvm mode                        |0h 10m |0h 00m        |
-|5  |Importer service setup                                                |0h 00m |0h 00m        |
-|4  |Frontend app repository skeleton with map library PoC                 |0h 15m |0h 00m        |
-|3  |Added docker-compose file for local deployment                        |0h 00m |0h 00m        |
-|2  |Added initial backend API spec                                        |0h 20m |0h 00m        |
-|1  |Backend setup                                                         |0h 10m |0h 00m        |
+|iid|title                                                                           |spent  |total estimate|
+|---|---                                                                             |---    |---           |
+|31 |Draft: Resolve "Fetch Wing and Building Geoobject for Room Info Window + People"|0h 00m |0h 00m        |
+|30 |Mensa Importer                                                                  |0h 00m |0h 00m        |
+|29 |Resolve "Importer service person data"                                          |8h 45m |0h 00m        |
+|28 |Resolve "Verify backend against spec and propose spec additions"                |0h 30m |0h 00m        |
+|27 |Resolve "Try to get ES Service running in pipeline"                             |0h 00m |0h 00m        |
+|26 |HTU Event Import                                                                |1h 45m |0h 00m        |
+|25 |Importer: Datasources TISS + GeoServer for room data                            |17h 45m|0h 00m        |
+|24 |Disable room info window buttons                                                |0h 00m |0h 00m        |
+|23 |Added additional query params for explore page & fixed indexing issues          |0h 00m |0h 00m        |
+|22 |Resolve "Fix Search Issues" and tune search                                     |2h 05m |0h 00m        |
+|21 |Resolve "pipeline fix backend dependencies"                                     |0h 00m |0h 00m        |
+|20 |Resolve "Make ES index creation idempotent"                                     |0h 00m |0h 00m        |
+|19 |merge #43                                                                       |0h 00m |0h 00m        |
+|18 |Draft: Resolve "Extended Search Functionality"                                  |0h 00m |0h 00m        |
+|17 |Action when search result clicked                                               |0h 00m |0h 00m        |
+|16 |Resolve "frontend test issues"                                                  |0h 00m |0h 00m        |
+|15 |Finished setup of basic elastic search functionality                            |0h 00m |0h 00m        |
+|14 |Implemented API Spec + Elastic Integration                                      |0h 30m |0h 00m        |
+|13 |Implements fetching room info data and showing room info window.                |0h 00m |0h 00m        |
+|12 |Resolve "Frontend Better Map Integration"                                       |0h 00m |0h 00m        |
+|11 |Frontend Search                                                                 |0h 00m |0h 00m        |
+|10 |Ci Pipeline                                                                     |0h 00m |0h 00m        |
+|9  |Importer: Datasources TISS + GeoServer for room data                            |27h 50m|0h 00m        |
+|8  |Implemented basic template integration test                                     |0h 00m |0h 00m        |
+|7  |Frontend app dockerfile                                                         |0h 15m |0h 00m        |
+|6  |multistage build dockerfile - quarkus jvm mode                                  |0h 10m |0h 00m        |
+|5  |Importer service setup                                                          |0h 00m |0h 00m        |
+|4  |Frontend app repository skeleton with map library PoC                           |0h 15m |0h 00m        |
+|3  |Added docker-compose file for local deployment                                  |0h 00m |0h 00m        |
+|2  |Added initial backend API spec                                                  |0h 20m |0h 00m        |
+|1  |Backend setup                                                                   |0h 10m |0h 00m        |
 
 ### TIME RECORDS
 
