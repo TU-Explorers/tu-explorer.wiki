@@ -13,19 +13,19 @@
 |2024-50|7h 20m                   |2h 00m                            |2h 30m                  |2h 00m                     |1h 30m                    |4h 00m                  |
 |2024-51|3h 00m                   |0h 00m                            |4h 30m                  |0h 00m                     |0h 00m                    |8h 00m                  |
 |2024-52|0h 45m                   |0h 00m                            |3h 30m                  |0h 00m                     |4h 00m                    |6h 00m                  |
-|2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |6h 45m                  |
+|2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 368h 05m
+* **total spent**: 370h 05m
 
 * **Josef Rabmer @11911128**: 65h 50m
 * **Alexander Stromberger @11915290**: 58h 10m
 * **Alex Ploner @12024704**: 58h 40m
 * **Leonhard Ender @12027408**: 51h 20m
 * **Marko Vranjes @12402384**: 56h 45m
-* **Ilija Kulic @12433704**: 77h 20m
+* **Ilija Kulic @12433704**: 79h 20m
 
 ### ISSUES
 
@@ -96,7 +96,7 @@
 |iid|title                                                                 |spent  |total estimate|
 |---|---                                                                   |---    |---           |
 |30 |Mensa Importer                                                        |0h 00m |0h 00m        |
-|29 |Resolve "Importer service person data"                                |6h 45m |0h 00m        |
+|29 |Resolve "Importer service person data"                                |8h 45m |0h 00m        |
 |28 |Resolve "Verify backend against spec and propose spec additions"      |0h 30m |0h 00m        |
 |27 |Resolve "Try to get ES Service running in pipeline"                   |0h 00m |0h 00m        |
 |26 |HTU Event Import                                                      |1h 45m |0h 00m        |
@@ -130,6 +130,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Ilija Kulic @12433704          |2025-01-04 21:01:04.120|Merge Request|29 |2h 00m |
 |Marko Vranjes @12402384        |2025-01-04 13:04:58.089|Issue        |44 |8h 00m |
 |Ilija Kulic @12433704          |2025-01-02 15:28:51.355|Merge Request|29 |1h 00m |
 |Ilija Kulic @12433704          |2025-01-02 14:34:23.626|Merge Request|26 |0h 15m |
