@@ -100,7 +100,7 @@
 
 |iid|title                                                                           |spent  |total estimate|
 |---|---                                                                             |---    |---           |
-|33 |Implemened Personal Calendar API                                                |0h 00m |0h 00m        |
+|33 |Implemented Personal Calendar API                                               |0h 00m |0h 00m        |
 |32 |Resolve "Frontend: Explore Page"                                                |0h 00m |0h 00m        |
 |31 |Draft: Resolve "Fetch Wing and Building Geoobject for Room Info Window + People"|3h 00m |0h 00m        |
 |30 |Mensa Importer                                                                  |0h 00m |0h 00m        |
