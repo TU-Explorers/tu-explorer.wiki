@@ -14,18 +14,18 @@
 |2024-51|3h 00m                   |0h 00m                            |4h 30m                  |0h 00m                     |0h 00m                    |8h 00m                  |
 |2024-52|0h 45m                   |0h 00m                            |3h 30m                  |0h 00m                     |4h 00m                    |6h 00m                  |
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
-|2025-02|0h 20m                   |16h 00m                           |0h 00m                  |0h 00m                     |0h 00m                    |3h 00m                  |
+|2025-02|0h 20m                   |16h 00m                           |0h 00m                  |0h 00m                     |2h 00m                    |3h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 389h 25m
+* **total spent**: 391h 25m
 
 * **Josef Rabmer @11911128**: 66h 10m
 * **Alexander Stromberger @11915290**: 74h 10m
 * **Alex Ploner @12024704**: 58h 40m
 * **Leonhard Ender @12027408**: 51h 20m
-* **Marko Vranjes @12402384**: 56h 45m
+* **Marko Vranjes @12402384**: 58h 45m
 * **Ilija Kulic @12433704**: 82h 20m
 
 ### ISSUES
@@ -95,7 +95,7 @@
 |7  |Document Testing Strategy                                      |1h 30m |0h 00m        |
 |6  |Information Slider Prototype                                   |0h 00m |0h 00m        |
 |5  |Floor Change UI Prototype                                      |0h 00m |0h 00m        |
-|4  |Internal Meetings                                              |31h 40m|0h 00m        |
+|4  |Internal Meetings                                              |33h 40m|0h 00m        |
 |3  |Management Reviews (MR)                                        |12h 00m|0h 00m        |
 |2  |Project Proposal                                               |56h 15m|0h 00m        |
 |1  |Weekly Standups (Jour Fixe)                                    |14h 25m|0h 00m        |
@@ -142,6 +142,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Marko Vranjes @12402384        |2025-01-06 18:15:58.979|Issue        |4  |2h 00m |
 |Ilija Kulic @12433704          |2025-01-06 14:48:08.272|Merge Request|31 |1h 00m |
 |Alexander Stromberger @11915290|2025-01-06 13:13:20.993|Issue        |66 |6h 00m |
 |Alexander Stromberger @11915290|2025-01-06 13:11:45.637|Issue        |63 |10h 00m|
