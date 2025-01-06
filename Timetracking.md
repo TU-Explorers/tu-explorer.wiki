@@ -14,15 +14,15 @@
 |2024-51|3h 00m                   |0h 00m                            |4h 30m                  |0h 00m                     |0h 00m                    |8h 00m                  |
 |2024-52|0h 45m                   |0h 00m                            |3h 30m                  |0h 00m                     |4h 00m                    |6h 00m                  |
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
-|2025-02|0h 20m                   |10h 00m                           |0h 00m                  |0h 00m                     |0h 00m                    |2h 00m                  |
+|2025-02|0h 20m                   |16h 00m                           |0h 00m                  |0h 00m                     |0h 00m                    |2h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 382h 25m
+* **total spent**: 388h 25m
 
 * **Josef Rabmer @11911128**: 66h 10m
-* **Alexander Stromberger @11915290**: 68h 10m
+* **Alexander Stromberger @11915290**: 74h 10m
 * **Alex Ploner @12024704**: 58h 40m
 * **Leonhard Ender @12027408**: 51h 20m
 * **Marko Vranjes @12402384**: 56h 45m
@@ -32,7 +32,7 @@
 
 |iid|title                                                          |spent  |total estimate|
 |---|---                                                            |---    |---           |
-|66 |Indoor Routing Analysis                                        |0h 00m |0h 00m        |
+|66 |Indoor Routing Analysis                                        |6h 00m |0h 00m        |
 |65 |Personal Calender Integration                                  |0h 00m |0h 00m        |
 |64 |Empty Room Code for search results                             |0h 00m |0h 00m        |
 |63 |Personal TISS Calendar Backend                                 |10h 00m|0h 00m        |
@@ -137,6 +137,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Alexander Stromberger @11915290|2025-01-06 13:13:20.993|Issue        |66 |6h 00m |
 |Alexander Stromberger @11915290|2025-01-06 13:11:45.637|Issue        |63 |10h 00m|
 |Josef Rabmer @11911128         |2025-01-06 12:09:51.568|Merge Request|29 |0h 20m |
 |Ilija Kulic @12433704          |2025-01-06 02:02:58.156|Merge Request|31 |2h 00m |
