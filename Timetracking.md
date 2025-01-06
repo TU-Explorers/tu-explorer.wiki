@@ -32,6 +32,7 @@
 
 |iid|title                                                          |spent  |total estimate|
 |---|---                                                            |---    |---           |
+|68 |Room Info Window: Display room schedule                        |0h 00m |0h 00m        |
 |67 |Room Share Link                                                |0h 00m |0h 00m        |
 |66 |Indoor Routing Analysis                                        |6h 00m |0h 00m        |
 |65 |Personal Calender Integration                                  |0h 00m |0h 00m        |
