@@ -14,19 +14,19 @@
 |2024-51|3h 00m                   |0h 00m                            |4h 30m                  |0h 00m                     |0h 00m                    |8h 00m                  |
 |2024-52|0h 45m                   |0h 00m                            |3h 30m                  |0h 00m                     |4h 00m                    |6h 00m                  |
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
-|2025-02|0h 20m                   |16h 00m                           |0h 00m                  |0h 00m                     |0h 00m                    |2h 00m                  |
+|2025-02|0h 20m                   |16h 00m                           |0h 00m                  |0h 00m                     |0h 00m                    |3h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 388h 25m
+* **total spent**: 389h 25m
 
 * **Josef Rabmer @11911128**: 66h 10m
 * **Alexander Stromberger @11915290**: 74h 10m
 * **Alex Ploner @12024704**: 58h 40m
 * **Leonhard Ender @12027408**: 51h 20m
 * **Marko Vranjes @12402384**: 56h 45m
-* **Ilija Kulic @12433704**: 81h 20m
+* **Ilija Kulic @12433704**: 82h 20m
 
 ### ISSUES
 
@@ -101,7 +101,7 @@
 |---|---                                                                             |---    |---           |
 |33 |Implemened Personal Calendar API                                                |0h 00m |0h 00m        |
 |32 |Resolve "Frontend: Explore Page"                                                |0h 00m |0h 00m        |
-|31 |Draft: Resolve "Fetch Wing and Building Geoobject for Room Info Window + People"|2h 00m |0h 00m        |
+|31 |Draft: Resolve "Fetch Wing and Building Geoobject for Room Info Window + People"|3h 00m |0h 00m        |
 |30 |Mensa Importer                                                                  |0h 00m |0h 00m        |
 |29 |Resolve "Importer service person data"                                          |9h 05m |0h 00m        |
 |28 |Resolve "Verify backend against spec and propose spec additions"                |0h 30m |0h 00m        |
@@ -137,6 +137,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Ilija Kulic @12433704          |2025-01-06 14:48:08.272|Merge Request|31 |1h 00m |
 |Alexander Stromberger @11915290|2025-01-06 13:13:20.993|Issue        |66 |6h 00m |
 |Alexander Stromberger @11915290|2025-01-06 13:11:45.637|Issue        |63 |10h 00m|
 |Josef Rabmer @11911128         |2025-01-06 12:09:51.568|Merge Request|29 |0h 20m |
