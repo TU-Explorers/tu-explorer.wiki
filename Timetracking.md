@@ -32,6 +32,7 @@
 
 |iid|title                                                          |spent  |total estimate|
 |---|---                                                            |---    |---           |
+|65 |Personal Calender Frontend                                     |0h 00m |0h 00m        |
 |64 |Empty Room Code for search results                             |0h 00m |0h 00m        |
 |63 |Personal TISS Calendar Backend                                 |0h 00m |0h 00m        |
 |62 |Search Result Wrong Floor                                      |0h 00m |0h 00m        |
@@ -97,6 +98,7 @@
 
 |iid|title                                                                           |spent  |total estimate|
 |---|---                                                                             |---    |---           |
+|32 |Resolve "Frontend: Explore Page"                                                |0h 00m |0h 00m        |
 |31 |Draft: Resolve "Fetch Wing and Building Geoobject for Room Info Window + People"|2h 00m |0h 00m        |
 |30 |Mensa Importer                                                                  |0h 00m |0h 00m        |
 |29 |Resolve "Importer service person data"                                          |9h 05m |0h 00m        |
