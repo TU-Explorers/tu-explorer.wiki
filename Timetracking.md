@@ -14,15 +14,15 @@
 |2024-51|3h 00m                   |0h 00m                            |4h 30m                  |0h 00m                     |0h 00m                    |8h 00m                  |
 |2024-52|0h 45m                   |0h 00m                            |3h 30m                  |0h 00m                     |4h 00m                    |6h 00m                  |
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
-|2025-02|0h 20m                   |0h 00m                            |0h 00m                  |0h 00m                     |0h 00m                    |2h 00m                  |
+|2025-02|0h 20m                   |10h 00m                           |0h 00m                  |0h 00m                     |0h 00m                    |2h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 372h 25m
+* **total spent**: 382h 25m
 
 * **Josef Rabmer @11911128**: 66h 10m
-* **Alexander Stromberger @11915290**: 58h 10m
+* **Alexander Stromberger @11915290**: 68h 10m
 * **Alex Ploner @12024704**: 58h 40m
 * **Leonhard Ender @12027408**: 51h 20m
 * **Marko Vranjes @12402384**: 56h 45m
@@ -34,7 +34,7 @@
 |---|---                                                            |---    |---           |
 |65 |Personal Calender Integration                                  |0h 00m |0h 00m        |
 |64 |Empty Room Code for search results                             |0h 00m |0h 00m        |
-|63 |Personal TISS Calendar Backend                                 |0h 00m |0h 00m        |
+|63 |Personal TISS Calendar Backend                                 |10h 00m|0h 00m        |
 |62 |Search Result Wrong Floor                                      |0h 00m |0h 00m        |
 |61 |Define k8s Cron Job for Importer                               |0h 00m |0h 00m        |
 |60 |Fetch Wing and Building Geoobject for Room Info Window + People|0h 00m |0h 00m        |
@@ -98,6 +98,7 @@
 
 |iid|title                                                                           |spent  |total estimate|
 |---|---                                                                             |---    |---           |
+|33 |Implemened Personal Calendar API                                                |0h 00m |0h 00m        |
 |32 |Resolve "Frontend: Explore Page"                                                |0h 00m |0h 00m        |
 |31 |Draft: Resolve "Fetch Wing and Building Geoobject for Room Info Window + People"|2h 00m |0h 00m        |
 |30 |Mensa Importer                                                                  |0h 00m |0h 00m        |
@@ -135,6 +136,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Alexander Stromberger @11915290|2025-01-06 13:11:45.637|Issue        |63 |10h 00m|
 |Josef Rabmer @11911128         |2025-01-06 12:09:51.568|Merge Request|29 |0h 20m |
 |Ilija Kulic @12433704          |2025-01-06 02:02:58.156|Merge Request|31 |2h 00m |
 |Ilija Kulic @12433704          |2025-01-04 21:01:04.120|Merge Request|29 |2h 00m |
