@@ -34,7 +34,7 @@
 |---|---                                                            |---    |---           |
 |66 |Indoor Routing Analysis                                        |6h 00m |0h 00m        |
 |65 |Personal Calender Integration                                  |0h 00m |0h 00m        |
-|64 |Empty Room Code for search results                             |0h 00m |0h 00m        |
+|64 |Person Search Frontend                                         |0h 00m |0h 00m        |
 |63 |Personal TISS Calendar Backend                                 |10h 00m|0h 00m        |
 |62 |Search Result Wrong Floor                                      |0h 00m |0h 00m        |
 |61 |Define k8s Cron Job for Importer                               |0h 00m |0h 00m        |
