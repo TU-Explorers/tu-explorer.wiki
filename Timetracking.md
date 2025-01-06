@@ -32,6 +32,7 @@
 
 |iid|title                                                          |spent  |total estimate|
 |---|---                                                            |---    |---           |
+|70 |TUW Veranstaltungskalender Import                              |0h 00m |0h 00m        |
 |69 |Routing UI                                                     |0h 00m |0h 00m        |
 |68 |Room Info Window: Display room schedule                        |0h 00m |0h 00m        |
 |67 |Room Share Link                                                |0h 00m |0h 00m        |
