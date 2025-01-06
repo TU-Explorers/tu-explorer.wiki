@@ -1,3 +1,6 @@
+---
+title: 01/06 Sprint Planning CW 2
+---
 
 # Sprint Planning, Week 2
 
