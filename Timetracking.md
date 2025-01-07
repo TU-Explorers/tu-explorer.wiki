@@ -14,15 +14,15 @@
 |2024-51|3h 00m                   |0h 00m                            |4h 30m                  |0h 00m                     |0h 00m                    |8h 00m                  |
 |2024-52|0h 45m                   |0h 00m                            |3h 30m                  |0h 00m                     |4h 00m                    |6h 00m                  |
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
-|2025-02|2h 20m                   |33h 00m                           |2h 00m                  |2h 00m                     |2h 00m                    |5h 00m                  |
+|2025-02|2h 20m                   |35h 00m                           |2h 00m                  |2h 00m                     |2h 00m                    |5h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 416h 25m
+* **total spent**: 418h 25m
 
 * **Josef Rabmer @11911128**: 68h 10m
-* **Alexander Stromberger @11915290**: 91h 10m
+* **Alexander Stromberger @11915290**: 93h 10m
 * **Alex Ploner @12024704**: 60h 40m
 * **Leonhard Ender @12027408**: 53h 20m
 * **Marko Vranjes @12402384**: 58h 45m
@@ -66,7 +66,7 @@
 |40 |UI Redesign                                                    |4h 00m |0h 00m        |
 |39 |pipeline fix backend dependencies                              |2h 00m |0h 00m        |
 |38 |Add fifth pod to k8s deployment                                |0h 15m |0h 00m        |
-|37 |Backend GeoObject Query Floor Parameter                        |0h 00m |0h 00m        |
+|37 |Backend GeoObject Query Floor Parameter                        |2h 00m |0h 00m        |
 |36 |Naming Conventions                                             |0h 10m |0h 00m        |
 |31 |Integration Test Setup for Importer                            |0h 30m |0h 00m        |
 |30 |Multi-Stage Dockerfile - frontend                              |0h 30m |0h 00m        |
@@ -142,6 +142,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Alexander Stromberger @11915290|2025-01-07 10:48:12.483|Issue        |37 |2h 00m |
 |Alexander Stromberger @11915290|2025-01-07 10:45:38.930|Issue        |53 |10h 00m|
 |Alexander Stromberger @11915290|2025-01-07 10:43:07.476|Issue        |4  |1h 00m |
 |Alexander Stromberger @11915290|2025-01-07 10:41:05.908|Issue        |4  |2h 00m |
