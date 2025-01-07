@@ -14,15 +14,15 @@
 |2024-51|3h 00m                   |0h 00m                            |4h 30m                  |0h 00m                     |0h 00m                    |8h 00m                  |
 |2024-52|0h 45m                   |0h 00m                            |3h 30m                  |0h 00m                     |4h 00m                    |6h 00m                  |
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
-|2025-02|2h 20m                   |22h 00m                           |2h 00m                  |2h 00m                     |2h 00m                    |5h 00m                  |
+|2025-02|2h 20m                   |23h 00m                           |2h 00m                  |2h 00m                     |2h 00m                    |5h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 405h 25m
+* **total spent**: 406h 25m
 
 * **Josef Rabmer @11911128**: 68h 10m
-* **Alexander Stromberger @11915290**: 80h 10m
+* **Alexander Stromberger @11915290**: 81h 10m
 * **Alex Ploner @12024704**: 60h 40m
 * **Leonhard Ender @12027408**: 53h 20m
 * **Marko Vranjes @12402384**: 58h 45m
@@ -95,7 +95,7 @@
 |7  |Document Testing Strategy                                      |1h 30m |0h 00m        |
 |6  |Information Slider Prototype                                   |0h 00m |0h 00m        |
 |5  |Floor Change UI Prototype                                      |0h 00m |0h 00m        |
-|4  |Internal Meetings                                              |43h 40m|0h 00m        |
+|4  |Internal Meetings                                              |44h 40m|0h 00m        |
 |3  |Management Reviews (MR)                                        |12h 00m|0h 00m        |
 |2  |Project Proposal                                               |56h 15m|0h 00m        |
 |1  |Weekly Standups (Jour Fixe)                                    |14h 25m|0h 00m        |
@@ -142,6 +142,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Alexander Stromberger @11915290|2025-01-07 10:43:07.476|Issue        |4  |1h 00m |
 |Alexander Stromberger @11915290|2025-01-07 10:41:05.908|Issue        |4  |2h 00m |
 |Alexander Stromberger @11915290|2025-01-07 10:40:25.271|Issue        |66 |4h 00m |
 |Ilija Kulic @12433704          |2025-01-07 10:16:08.437|Issue        |4  |2h 00m |
