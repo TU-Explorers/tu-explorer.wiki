@@ -14,15 +14,15 @@
 |2024-51|3h 00m                   |0h 00m                            |4h 30m                  |0h 00m                     |0h 00m                    |8h 00m                  |
 |2024-52|0h 45m                   |0h 00m                            |3h 30m                  |0h 00m                     |4h 00m                    |6h 00m                  |
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
-|2025-02|2h 20m                   |23h 00m                           |2h 00m                  |2h 00m                     |2h 00m                    |5h 00m                  |
+|2025-02|2h 20m                   |33h 00m                           |2h 00m                  |2h 00m                     |2h 00m                    |5h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 406h 25m
+* **total spent**: 416h 25m
 
 * **Josef Rabmer @11911128**: 68h 10m
-* **Alexander Stromberger @11915290**: 81h 10m
+* **Alexander Stromberger @11915290**: 91h 10m
 * **Alex Ploner @12024704**: 60h 40m
 * **Leonhard Ender @12027408**: 53h 20m
 * **Marko Vranjes @12402384**: 58h 45m
@@ -50,7 +50,7 @@
 |56 |Fix eventual k8s deployment issues                             |0h 00m |0h 00m        |
 |55 |Indexing error in searchService.upsertGeoObjects(geoObjects);  |0h 00m |0h 00m        |
 |54 |Verify backend against spec and propose spec additions         |2h 00m |0h 00m        |
-|53 |Backend: Explore Page                                          |0h 00m |0h 00m        |
+|53 |Backend: Explore Page                                          |10h 00m|0h 00m        |
 |52 |Fix Search Issues and tune search                              |1h 30m |0h 00m        |
 |51 |Action when search result clicked                              |4h 00m |0h 00m        |
 |50 |Make ES index creation idempotent                              |0h 50m |0h 00m        |
@@ -142,6 +142,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Alexander Stromberger @11915290|2025-01-07 10:45:38.930|Issue        |53 |10h 00m|
 |Alexander Stromberger @11915290|2025-01-07 10:43:07.476|Issue        |4  |1h 00m |
 |Alexander Stromberger @11915290|2025-01-07 10:41:05.908|Issue        |4  |2h 00m |
 |Alexander Stromberger @11915290|2025-01-07 10:40:25.271|Issue        |66 |4h 00m |
