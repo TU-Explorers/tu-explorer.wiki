@@ -14,15 +14,15 @@
 |2024-51|3h 00m                   |0h 00m                            |4h 30m                  |0h 00m                     |0h 00m                    |8h 00m                  |
 |2024-52|0h 45m                   |0h 00m                            |3h 30m                  |0h 00m                     |4h 00m                    |6h 00m                  |
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
-|2025-02|2h 20m                   |16h 00m                           |2h 00m                  |2h 00m                     |2h 00m                    |5h 00m                  |
+|2025-02|2h 20m                   |20h 00m                           |2h 00m                  |2h 00m                     |2h 00m                    |5h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 399h 25m
+* **total spent**: 403h 25m
 
 * **Josef Rabmer @11911128**: 68h 10m
-* **Alexander Stromberger @11915290**: 74h 10m
+* **Alexander Stromberger @11915290**: 78h 10m
 * **Alex Ploner @12024704**: 60h 40m
 * **Leonhard Ender @12027408**: 53h 20m
 * **Marko Vranjes @12402384**: 58h 45m
@@ -37,7 +37,7 @@
 |69 |Routing UI                                                     |0h 00m |0h 00m        |
 |68 |Room Info Window: Display room schedule                        |0h 00m |0h 00m        |
 |67 |Room Share Link                                                |0h 00m |0h 00m        |
-|66 |Indoor Routing Analysis                                        |6h 00m |0h 00m        |
+|66 |Indoor Routing Analysis                                        |10h 00m|0h 00m        |
 |65 |Personal Calender Integration                                  |0h 00m |0h 00m        |
 |64 |Person Search Frontend                                         |0h 00m |0h 00m        |
 |63 |Personal TISS Calendar Backend                                 |10h 00m|0h 00m        |
@@ -107,7 +107,7 @@
 |33 |Implemented Personal Calendar API                                               |0h 00m |0h 00m        |
 |32 |Resolve "Frontend: Explore Page"                                                |0h 00m |0h 00m        |
 |31 |Draft: Resolve "Fetch Wing and Building Geoobject for Room Info Window + People"|3h 00m |0h 00m        |
-|30 |Mensa Importer                                                                  |0h 00m |0h 00m        |
+|30 |Draft: Mensa Importer                                                           |0h 00m |0h 00m        |
 |29 |Resolve "Importer service person data"                                          |9h 05m |0h 00m        |
 |28 |Resolve "Verify backend against spec and propose spec additions"                |0h 30m |0h 00m        |
 |27 |Resolve "Try to get ES Service running in pipeline"                             |0h 00m |0h 00m        |
@@ -142,6 +142,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Alexander Stromberger @11915290|2025-01-07 10:40:25.271|Issue        |66 |4h 00m |
 |Ilija Kulic @12433704          |2025-01-07 10:16:08.437|Issue        |4  |2h 00m |
 |Josef Rabmer @11911128         |2025-01-06 18:30:15.985|Issue        |4  |2h 00m |
 |Leonhard Ender @12027408       |2025-01-06 18:28:33.892|Issue        |4  |2h 00m |
