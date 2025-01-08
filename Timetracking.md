@@ -46,7 +46,7 @@
 |60 |Fetch Wing and Building Geoobject for Room Info Window + People|0h 00m |0h 00m        |
 |59 |Try to get ES Service running in pipeline                      |0h 45m |0h 00m        |
 |58 |Room Info Window: Add room schedule link                       |0h 00m |0h 00m        |
-|57 |Mensa Importer                                                 |13h 00m|0h 00m        |
+|57 |Mensa Importer                                                 |18h 00m|0h 00m        |
 |56 |Fix eventual k8s deployment issues                             |0h 00m |0h 00m        |
 |55 |Indexing error in searchService.upsertGeoObjects(geoObjects);  |0h 00m |0h 00m        |
 |54 |Verify backend against spec and propose spec additions         |2h 00m |0h 00m        |
