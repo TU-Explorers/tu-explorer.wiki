@@ -14,16 +14,16 @@
 |2024-51|3h 00m                   |0h 00m                            |4h 30m                  |0h 00m                     |0h 00m                    |8h 00m                  |
 |2024-52|0h 45m                   |0h 00m                            |3h 30m                  |0h 00m                     |4h 00m                    |6h 00m                  |
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
-|2025-02|6h 50m                   |36h 30m                           |14h 15m                 |8h 00m                     |3h 45m                    |8h 00m                  |
+|2025-02|6h 50m                   |36h 30m                           |16h 15m                 |8h 00m                     |3h 45m                    |8h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 447h 25m
+* **total spent**: 449h 25m
 
 * **Josef Rabmer @11911128**: 72h 40m
 * **Alexander Stromberger @11915290**: 94h 40m
-* **Alex Ploner @12024704**: 72h 55m
+* **Alex Ploner @12024704**: 74h 55m
 * **Leonhard Ender @12027408**: 59h 20m
 * **Marko Vranjes @12402384**: 60h 30m
 * **Ilija Kulic @12433704**: 87h 20m
@@ -48,7 +48,7 @@
 |60 |Fetch Wing and Building Geoobject for Room Info Window + People|0h 00m |0h 00m        |
 |59 |Try to get ES Service running in pipeline                      |0h 45m |0h 00m        |
 |58 |Room Info Window: Add room schedule link                       |0h 00m |0h 00m        |
-|57 |Mensa Importer                                                 |18h 00m|0h 00m        |
+|57 |Mensa Importer                                                 |20h 00m|0h 00m        |
 |56 |Fix eventual k8s deployment issues                             |2h 00m |0h 00m        |
 |55 |Indexing error in searchService.upsertGeoObjects(geoObjects);  |0h 00m |0h 00m        |
 |54 |Verify backend against spec and propose spec additions         |2h 00m |0h 00m        |
@@ -106,6 +106,7 @@
 
 |iid|title                                                                           |spent  |total estimate|
 |---|---                                                                             |---    |---           |
+|34 |Fix python library version in importer service                                  |0h 00m |0h 00m        |
 |33 |Implemented Personal Calendar API                                               |0h 00m |0h 00m        |
 |32 |Resolve "Frontend: Explore Page"                                                |0h 00m |0h 00m        |
 |31 |Draft: Resolve "Fetch Wing and Building Geoobject for Room Info Window + People"|3h 00m |0h 00m        |
@@ -144,6 +145,9 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Alex Ploner @12024704          |2025-01-09 16:58:34.178|Issue        |57 |2h 00m |
+|Alex Ploner @12024704          |2025-01-09 16:57:24.923|Merge Request|30 |-2h 00m|
+|Alex Ploner @12024704          |2025-01-09 16:57:03.873|Merge Request|30 |2h 00m |
 |Ilija Kulic @12433704          |2025-01-09 13:50:06.148|Issue        |4  |0h 45m |
 |Ilija Kulic @12433704          |2025-01-09 13:49:09.878|Issue        |1  |1h 15m |
 |Ilija Kulic @12433704          |2025-01-09 13:48:38.586|Issue        |1  |1h 00m |
