@@ -14,16 +14,16 @@
 |2024-51|3h 00m                   |0h 00m                            |4h 30m                  |0h 00m                     |0h 00m                    |8h 00m                  |
 |2024-52|0h 45m                   |0h 00m                            |3h 30m                  |0h 00m                     |4h 00m                    |6h 00m                  |
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
-|2025-02|5h 05m                   |35h 00m                           |13h 30m                 |8h 00m                     |2h 00m                    |5h 00m                  |
+|2025-02|6h 50m                   |36h 30m                           |14h 15m                 |8h 00m                     |2h 00m                    |5h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 438h 40m
+* **total spent**: 442h 40m
 
-* **Josef Rabmer @11911128**: 70h 55m
-* **Alexander Stromberger @11915290**: 93h 10m
-* **Alex Ploner @12024704**: 72h 10m
+* **Josef Rabmer @11911128**: 72h 40m
+* **Alexander Stromberger @11915290**: 94h 40m
+* **Alex Ploner @12024704**: 72h 55m
 * **Leonhard Ender @12027408**: 59h 20m
 * **Marko Vranjes @12402384**: 58h 45m
 * **Ilija Kulic @12433704**: 84h 20m
@@ -96,10 +96,10 @@
 |7  |Document Testing Strategy                                      |1h 30m |0h 00m        |
 |6  |Information Slider Prototype                                   |0h 00m |0h 00m        |
 |5  |Floor Change UI Prototype                                      |0h 00m |0h 00m        |
-|4  |Internal Meetings                                              |45h 25m|0h 00m        |
+|4  |Internal Meetings                                              |46h 40m|0h 00m        |
 |3  |Management Reviews (MR)                                        |12h 00m|0h 00m        |
 |2  |Project Proposal                                               |56h 15m|0h 00m        |
-|1  |Weekly Standups (Jour Fixe)                                    |17h 55m|0h 00m        |
+|1  |Weekly Standups (Jour Fixe)                                    |20h 55m|0h 00m        |
 
 ### MERGE REQUESTS
 
@@ -143,6 +143,11 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Josef Rabmer @11911128         |2025-01-09 13:06:19.450|Issue        |4  |0h 45m |
+|Josef Rabmer @11911128         |2025-01-09 13:05:50.110|Issue        |1  |1h 00m |
+|Alexander Stromberger @11915290|2025-01-09 13:05:32.322|Issue        |4  |0h 30m |
+|Alex Ploner @12024704          |2025-01-09 13:05:20.956|Issue        |4  |0h 45m |
+|Alexander Stromberger @11915290|2025-01-09 13:05:20.850|Issue        |1  |1h 00m |
 |Alex Ploner @12024704          |2025-01-09 13:04:46.012|Issue        |1  |1h 00m |
 |Leonhard Ender @12027408       |2025-01-09 13:04:08.409|Issue        |4  |0h 45m |
 |Leonhard Ender @12027408       |2025-01-09 13:03:53.119|Issue        |1  |1h 00m |
