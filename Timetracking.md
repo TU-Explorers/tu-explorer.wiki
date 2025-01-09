@@ -14,16 +14,16 @@
 |2024-51|3h 00m                   |0h 00m                            |4h 30m                  |0h 00m                     |0h 00m                    |8h 00m                  |
 |2024-52|0h 45m                   |0h 00m                            |3h 30m                  |0h 00m                     |4h 00m                    |6h 00m                  |
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
-|2025-02|5h 05m                   |35h 00m                           |12h 30m                 |8h 00m                     |2h 00m                    |5h 00m                  |
+|2025-02|5h 05m                   |35h 00m                           |13h 30m                 |8h 00m                     |2h 00m                    |5h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 437h 40m
+* **total spent**: 438h 40m
 
 * **Josef Rabmer @11911128**: 70h 55m
 * **Alexander Stromberger @11915290**: 93h 10m
-* **Alex Ploner @12024704**: 71h 10m
+* **Alex Ploner @12024704**: 72h 10m
 * **Leonhard Ender @12027408**: 59h 20m
 * **Marko Vranjes @12402384**: 58h 45m
 * **Ilija Kulic @12433704**: 84h 20m
@@ -143,6 +143,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Alex Ploner @12024704          |2025-01-09 13:04:46.012|Issue        |1  |1h 00m |
 |Leonhard Ender @12027408       |2025-01-09 13:04:08.409|Issue        |4  |0h 45m |
 |Leonhard Ender @12027408       |2025-01-09 13:03:53.119|Issue        |1  |1h 00m |
 |Leonhard Ender @12027408       |2025-01-09 11:52:03.552|Issue        |56 |2h 00m |
