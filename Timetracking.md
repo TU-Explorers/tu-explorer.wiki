@@ -32,6 +32,7 @@
 
 |iid|title                                                          |spent  |total estimate|
 |---|---                                                            |---    |---           |
+|73 |Fix python library version in importer service                 |0h 00m |0h 00m        |
 |72 |Room Info Window: Fix Display Building Name and Wing           |0h 00m |0h 00m        |
 |71 |Search for room by lecture                                     |0h 00m |0h 00m        |
 |70 |TUW Veranstaltungskalender Import                              |0h 00m |0h 00m        |
