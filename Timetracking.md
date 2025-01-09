@@ -14,17 +14,17 @@
 |2024-51|3h 00m                   |0h 00m                            |4h 30m                  |0h 00m                     |0h 00m                    |8h 00m                  |
 |2024-52|0h 45m                   |0h 00m                            |3h 30m                  |0h 00m                     |4h 00m                    |6h 00m                  |
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
-|2025-02|5h 05m                   |35h 00m                           |12h 30m                 |4h 15m                     |2h 00m                    |5h 00m                  |
+|2025-02|5h 05m                   |35h 00m                           |12h 30m                 |6h 15m                     |2h 00m                    |5h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 433h 55m
+* **total spent**: 435h 55m
 
 * **Josef Rabmer @11911128**: 70h 55m
 * **Alexander Stromberger @11915290**: 93h 10m
 * **Alex Ploner @12024704**: 71h 10m
-* **Leonhard Ender @12027408**: 55h 35m
+* **Leonhard Ender @12027408**: 57h 35m
 * **Marko Vranjes @12402384**: 58h 45m
 * **Ilija Kulic @12433704**: 84h 20m
 
@@ -47,7 +47,7 @@
 |59 |Try to get ES Service running in pipeline                      |0h 45m |0h 00m        |
 |58 |Room Info Window: Add room schedule link                       |0h 00m |0h 00m        |
 |57 |Mensa Importer                                                 |18h 00m|0h 00m        |
-|56 |Fix eventual k8s deployment issues                             |0h 00m |0h 00m        |
+|56 |Fix eventual k8s deployment issues                             |2h 00m |0h 00m        |
 |55 |Indexing error in searchService.upsertGeoObjects(geoObjects);  |0h 00m |0h 00m        |
 |54 |Verify backend against spec and propose spec additions         |2h 00m |0h 00m        |
 |53 |Backend: Explore Page                                          |10h 00m|0h 00m        |
@@ -142,6 +142,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Leonhard Ender @12027408       |2025-01-09 11:52:03.552|Issue        |56 |2h 00m |
 |Leonhard Ender @12027408       |2025-01-09 11:49:33.218|Issue        |12 |1h 00m |
 |Josef Rabmer @11911128         |2025-01-08 15:09:13.739|Issue        |64 |1h 30m |
 |Alex Ploner @12024704          |2025-01-08 14:22:21.608|Issue        |57 |5h 00m |
