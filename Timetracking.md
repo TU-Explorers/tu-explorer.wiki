@@ -32,6 +32,7 @@
 
 |iid|title                                                          |spent  |total estimate|
 |---|---                                                            |---    |---           |
+|72 |Room Info Window: Fix Display Building Name and Wing           |0h 00m |0h 00m        |
 |71 |Search for room by lecture                                     |0h 00m |0h 00m        |
 |70 |TUW Veranstaltungskalender Import                              |0h 00m |0h 00m        |
 |69 |Routing UI                                                     |0h 00m |0h 00m        |
