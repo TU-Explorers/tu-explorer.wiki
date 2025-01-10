@@ -14,14 +14,14 @@
 |2024-51|3h 00m                   |0h 00m                            |4h 30m                  |0h 00m                     |0h 00m                    |8h 00m                  |
 |2024-52|0h 45m                   |0h 00m                            |3h 30m                  |0h 00m                     |4h 00m                    |6h 00m                  |
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
-|2025-02|6h 50m                   |36h 30m                           |16h 15m                 |8h 00m                     |9h 45m                    |8h 00m                  |
+|2025-02|8h 35m                   |36h 30m                           |16h 15m                 |8h 00m                     |9h 45m                    |8h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 455h 25m
+* **total spent**: 457h 10m
 
-* **Josef Rabmer @11911128**: 72h 40m
+* **Josef Rabmer @11911128**: 74h 25m
 * **Alexander Stromberger @11915290**: 94h 40m
 * **Alex Ploner @12024704**: 74h 55m
 * **Leonhard Ender @12027408**: 59h 20m
@@ -32,6 +32,7 @@
 
 |iid|title                                                          |spent  |total estimate|
 |---|---                                                            |---    |---           |
+|74 |Importer fails to merge objects                                |0h 00m |0h 00m        |
 |73 |Fix python library version in importer service                 |0h 00m |0h 00m        |
 |72 |Room Info Window: Fix Display Building Name and Wing           |0h 00m |0h 00m        |
 |71 |Search for room by lecture                                     |0h 00m |0h 00m        |
@@ -107,7 +108,7 @@
 |iid|title                                                                           |spent  |total estimate|
 |---|---                                                                             |---    |---           |
 |34 |Fix python library version in importer service                                  |0h 00m |0h 00m        |
-|33 |Implemented Personal Calendar API                                               |0h 00m |0h 00m        |
+|33 |Implemented Personal Calendar API                                               |1h 45m |0h 00m        |
 |32 |Resolve "Frontend: Explore Page"                                                |0h 00m |0h 00m        |
 |31 |Draft: Resolve "Fetch Wing and Building Geoobject for Room Info Window + People"|3h 00m |0h 00m        |
 |30 |Draft: Mensa Importer                                                           |0h 00m |0h 00m        |
@@ -145,6 +146,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Josef Rabmer @11911128         |2025-01-10 14:14:54.407|Merge Request|33 |1h 45m |
 |Marko Vranjes @12402384        |2025-01-10 01:53:04.969|Issue        |44 |6h 00m |
 |Alex Ploner @12024704          |2025-01-09 16:58:34.178|Issue        |57 |2h 00m |
 |Alex Ploner @12024704          |2025-01-09 16:57:24.923|Merge Request|30 |-2h 00m|
