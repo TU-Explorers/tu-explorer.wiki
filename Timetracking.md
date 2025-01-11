@@ -14,16 +14,16 @@
 |2024-51|3h 00m                   |0h 00m                            |4h 30m                  |0h 00m                     |0h 00m                    |8h 00m                  |
 |2024-52|0h 45m                   |0h 00m                            |3h 30m                  |0h 00m                     |4h 00m                    |6h 00m                  |
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
-|2025-02|9h 50m                   |36h 30m                           |16h 15m                 |8h 00m                     |12h 45m                   |8h 00m                  |
+|2025-02|9h 50m                   |36h 30m                           |16h 45m                 |8h 00m                     |12h 45m                   |8h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 461h 25m
+* **total spent**: 461h 55m
 
 * **Josef Rabmer @11911128**: 75h 40m
 * **Alexander Stromberger @11915290**: 94h 40m
-* **Alex Ploner @12024704**: 74h 55m
+* **Alex Ploner @12024704**: 75h 25m
 * **Leonhard Ender @12027408**: 59h 20m
 * **Marko Vranjes @12402384**: 69h 30m
 * **Ilija Kulic @12433704**: 87h 20m
@@ -111,7 +111,7 @@
 |33 |Implemented Personal Calendar API                                               |1h 45m |0h 00m        |
 |32 |Resolve "Frontend: Explore Page"                                                |0h 00m |0h 00m        |
 |31 |Draft: Resolve "Fetch Wing and Building Geoobject for Room Info Window + People"|3h 00m |0h 00m        |
-|30 |Draft: Mensa Importer                                                           |0h 00m |0h 00m        |
+|30 |Draft: Mensa Importer                                                           |0h 30m |0h 00m        |
 |29 |Resolve "Importer service person data"                                          |9h 05m |0h 00m        |
 |28 |Resolve "Verify backend against spec and propose spec additions"                |0h 30m |0h 00m        |
 |27 |Resolve "Try to get ES Service running in pipeline"                             |0h 00m |0h 00m        |
@@ -146,6 +146,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Alex Ploner @12024704          |2025-01-11 16:03:08.129|Merge Request|30 |0h 30m |
 |Marko Vranjes @12402384        |2025-01-10 21:58:00.779|Issue        |44 |3h 00m |
 |Josef Rabmer @11911128         |2025-01-10 14:46:59.210|Issue        |74 |1h 15m |
 |Josef Rabmer @11911128         |2025-01-10 14:14:54.407|Merge Request|33 |1h 45m |
