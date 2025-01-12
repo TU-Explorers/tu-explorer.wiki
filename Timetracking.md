@@ -14,14 +14,14 @@
 |2024-51|3h 00m                   |0h 00m                            |4h 30m                  |0h 00m                     |0h 00m                    |8h 00m                  |
 |2024-52|0h 45m                   |0h 00m                            |3h 30m                  |0h 00m                     |4h 00m                    |6h 00m                  |
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
-|2025-02|9h 50m                   |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
+|2025-02|10h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 464h 55m
+* **total spent**: 465h 55m
 
-* **Josef Rabmer @11911128**: 75h 40m
+* **Josef Rabmer @11911128**: 76h 40m
 * **Alexander Stromberger @11915290**: 94h 40m
 * **Alex Ploner @12024704**: 75h 25m
 * **Leonhard Ender @12027408**: 59h 20m
@@ -32,7 +32,7 @@
 
 |iid|title                                                          |spent  |total estimate|
 |---|---                                                            |---    |---           |
-|75 |Frontend does not work with environment variables              |0h 00m |0h 00m        |
+|75 |Frontend does not work with environment variables              |1h 00m |0h 00m        |
 |74 |Importer fails to merge objects                                |1h 15m |0h 00m        |
 |73 |Fix python library version in importer service                 |0h 00m |0h 00m        |
 |72 |Room Info Window: Fix Display Building Name and Wing           |0h 00m |0h 00m        |
@@ -148,6 +148,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Josef Rabmer @11911128         |2025-01-12 18:23:17.884|Issue        |75 |1h 00m |
 |Marko Vranjes @12402384        |2025-01-12 15:18:08.585|Issue        |44 |3h 00m |
 |Alex Ploner @12024704          |2025-01-11 16:03:08.129|Merge Request|30 |0h 30m |
 |Marko Vranjes @12402384        |2025-01-10 21:58:00.779|Issue        |44 |3h 00m |
