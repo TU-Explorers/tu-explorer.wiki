@@ -15,6 +15,7 @@
 |2024-52|0h 45m                   |0h 00m                            |3h 30m                  |0h 00m                     |4h 00m                    |6h 00m                  |
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
 |2025-02|11h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
+|2025-03|0h 00m                   |0h 00m                            |0h 00m                  |0h 00m                     |0h 00m                    |0h 00m                  |
 
 ### TIME STATS
 
@@ -32,7 +33,7 @@
 
 |iid|title                                                          |spent  |total estimate|
 |---|---                                                            |---    |---           |
-|76 |Several Employees assigned to Wall Cavity                      |1h 00m |0h 00m        |
+|76 |Employees with no Office assigned to Wall Cavity               |1h 00m |0h 00m        |
 |75 |Frontend does not work with environment variables              |1h 00m |0h 00m        |
 |74 |Importer fails to merge objects                                |1h 15m |0h 00m        |
 |73 |Fix python library version in importer service                 |0h 00m |0h 00m        |
