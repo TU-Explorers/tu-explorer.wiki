@@ -15,14 +15,14 @@
 |2024-52|0h 45m                   |0h 00m                            |3h 30m                  |0h 00m                     |4h 00m                    |6h 00m                  |
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
 |2025-02|11h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
-|2025-03|0h 00m                   |0h 00m                            |0h 00m                  |0h 00m                     |0h 00m                    |0h 00m                  |
+|2025-03|4h 00m                   |0h 00m                            |0h 00m                  |0h 00m                     |0h 00m                    |0h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 466h 55m
+* **total spent**: 470h 55m
 
-* **Josef Rabmer @11911128**: 77h 40m
+* **Josef Rabmer @11911128**: 81h 40m
 * **Alexander Stromberger @11915290**: 94h 40m
 * **Alex Ploner @12024704**: 75h 25m
 * **Leonhard Ender @12027408**: 59h 20m
@@ -45,7 +45,7 @@
 |67 |Room Share Link                                                |0h 00m |0h 00m        |
 |66 |Indoor Routing Analysis                                        |10h 00m|0h 00m        |
 |65 |Personal Calender Integration                                  |0h 00m |0h 00m        |
-|64 |Person Search Frontend                                         |1h 30m |0h 00m        |
+|64 |Person Search Frontend                                         |5h 30m |0h 00m        |
 |63 |Personal TISS Calendar Backend                                 |10h 00m|0h 00m        |
 |62 |Search Result Wrong Floor                                      |0h 00m |0h 00m        |
 |61 |Define k8s Cron Job for Importer                               |0h 00m |0h 00m        |
@@ -150,6 +150,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Josef Rabmer @11911128         |2025-01-13 00:25:52.574|Issue        |64 |4h 00m |
 |Josef Rabmer @11911128         |2025-01-12 23:55:43.752|Issue        |76 |1h 00m |
 |Josef Rabmer @11911128         |2025-01-12 18:23:17.884|Issue        |75 |1h 00m |
 |Marko Vranjes @12402384        |2025-01-12 15:18:08.585|Issue        |44 |3h 00m |
