@@ -32,6 +32,7 @@
 
 |iid|title                                                          |spent  |total estimate|
 |---|---                                                            |---    |---           |
+|76 |Several Employees assigned to Wall Cavity                      |0h 00m |0h 00m        |
 |75 |Frontend does not work with environment variables              |1h 00m |0h 00m        |
 |74 |Importer fails to merge objects                                |1h 15m |0h 00m        |
 |73 |Fix python library version in importer service                 |0h 00m |0h 00m        |
