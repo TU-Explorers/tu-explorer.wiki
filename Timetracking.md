@@ -15,14 +15,14 @@
 |2024-52|0h 45m                   |0h 00m                            |3h 30m                  |0h 00m                     |4h 00m                    |6h 00m                  |
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
 |2025-02|11h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
-|2025-03|5h 10m                   |0h 00m                            |0h 00m                  |0h 00m                     |0h 00m                    |0h 00m                  |
+|2025-03|5h 20m                   |0h 00m                            |0h 00m                  |0h 00m                     |0h 00m                    |0h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 472h 05m
+* **total spent**: 472h 15m
 
-* **Josef Rabmer @11911128**: 82h 50m
+* **Josef Rabmer @11911128**: 83h 00m
 * **Alexander Stromberger @11915290**: 94h 40m
 * **Alex Ploner @12024704**: 75h 25m
 * **Leonhard Ender @12027408**: 59h 20m
@@ -33,6 +33,7 @@
 
 |iid|title                                                          |spent  |total estimate|
 |---|---                                                            |---    |---           |
+|77 |Fix search issues with Buildings and Wings                     |0h 00m |0h 00m        |
 |76 |Employees with no Office assigned to Wall Cavity               |1h 00m |0h 00m        |
 |75 |Frontend does not work with environment variables              |1h 00m |0h 00m        |
 |74 |Importer fails to merge objects                                |1h 15m |0h 00m        |
@@ -113,7 +114,7 @@
 |35 |Resolve "Person Search Frontend"                                                |0h 25m |0h 00m        |
 |34 |Fix python library version in importer service                                  |0h 00m |0h 00m        |
 |33 |Implemented Personal Calendar API                                               |1h 45m |0h 00m        |
-|32 |Resolve "Frontend: Explore Page"                                                |0h 00m |0h 00m        |
+|32 |Resolve "Frontend: Explore Page"                                                |0h 10m |0h 00m        |
 |31 |Draft: Resolve "Fetch Wing and Building Geoobject for Room Info Window + People"|3h 00m |0h 00m        |
 |30 |Mensa Importer                                                                  |0h 30m |0h 00m        |
 |29 |Resolve "Importer service person data"                                          |9h 05m |0h 00m        |
@@ -150,6 +151,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Josef Rabmer @11911128         |2025-01-13 14:07:42.727|Merge Request|32 |0h 10m |
 |Josef Rabmer @11911128         |2025-01-13 13:55:13.257|Merge Request|35 |0h 25m |
 |Josef Rabmer @11911128         |2025-01-13 01:06:06.266|Issue        |64 |0h 45m |
 |Josef Rabmer @11911128         |2025-01-13 00:25:52.574|Issue        |64 |4h 00m |
