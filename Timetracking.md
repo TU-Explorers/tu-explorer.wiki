@@ -111,6 +111,7 @@
 
 |iid|title                                                                           |spent  |total estimate|
 |---|---                                                                             |---    |---           |
+|36 |Draft: Resolve "Fix search issues with Buildings and Wings"                     |0h 00m |0h 00m        |
 |35 |Resolve "Person Search Frontend"                                                |0h 25m |0h 00m        |
 |34 |Fix python library version in importer service                                  |0h 00m |0h 00m        |
 |33 |Implemented Personal Calendar API                                               |1h 45m |0h 00m        |
