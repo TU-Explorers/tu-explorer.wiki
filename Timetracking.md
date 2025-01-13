@@ -15,14 +15,14 @@
 |2024-52|0h 45m                   |0h 00m                            |3h 30m                  |0h 00m                     |4h 00m                    |6h 00m                  |
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
 |2025-02|11h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
-|2025-03|4h 45m                   |0h 00m                            |0h 00m                  |0h 00m                     |0h 00m                    |0h 00m                  |
+|2025-03|5h 10m                   |0h 00m                            |0h 00m                  |0h 00m                     |0h 00m                    |0h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 471h 40m
+* **total spent**: 472h 05m
 
-* **Josef Rabmer @11911128**: 82h 25m
+* **Josef Rabmer @11911128**: 82h 50m
 * **Alexander Stromberger @11915290**: 94h 40m
 * **Alex Ploner @12024704**: 75h 25m
 * **Leonhard Ender @12027408**: 59h 20m
@@ -110,7 +110,7 @@
 
 |iid|title                                                                           |spent  |total estimate|
 |---|---                                                                             |---    |---           |
-|35 |Draft: Resolve "Person Search Frontend"                                         |0h 00m |0h 00m        |
+|35 |Resolve "Person Search Frontend"                                                |0h 25m |0h 00m        |
 |34 |Fix python library version in importer service                                  |0h 00m |0h 00m        |
 |33 |Implemented Personal Calendar API                                               |1h 45m |0h 00m        |
 |32 |Resolve "Frontend: Explore Page"                                                |0h 00m |0h 00m        |
@@ -150,6 +150,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Josef Rabmer @11911128         |2025-01-13 13:55:13.257|Merge Request|35 |0h 25m |
 |Josef Rabmer @11911128         |2025-01-13 01:06:06.266|Issue        |64 |0h 45m |
 |Josef Rabmer @11911128         |2025-01-13 00:25:52.574|Issue        |64 |4h 00m |
 |Josef Rabmer @11911128         |2025-01-12 23:55:43.752|Issue        |76 |1h 00m |
