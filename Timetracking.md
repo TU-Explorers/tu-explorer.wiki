@@ -15,24 +15,25 @@
 |2024-52|0h 45m                   |0h 00m                            |3h 30m                  |0h 00m                     |4h 00m                    |6h 00m                  |
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
 |2025-02|11h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
-|2025-03|10h 35m                  |0h 00m                            |0h 00m                  |3h 00m                     |1h 00m                    |1h 30m                  |
+|2025-03|10h 35m                  |0h 00m                            |0h 00m                  |3h 00m                     |1h 30m                    |1h 30m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 483h 00m
+* **total spent**: 483h 30m
 
 * **Josef Rabmer @11911128**: 88h 15m
 * **Alexander Stromberger @11915290**: 94h 40m
 * **Alex Ploner @12024704**: 75h 25m
 * **Leonhard Ender @12027408**: 62h 20m
-* **Marko Vranjes @12402384**: 73h 30m
+* **Marko Vranjes @12402384**: 74h 00m
 * **Ilija Kulic @12433704**: 88h 50m
 
 ### ISSUES
 
 |iid|title                                                          |spent  |total estimate|
 |---|---                                                            |---    |---           |
+|79 |Path Tracing Arsenal and Atomic Institute                      |0h 00m |0h 00m        |
 |78 |Some rooms do not have a boundary                              |1h 00m |0h 00m        |
 |77 |Fix search issues with Buildings and Wings                     |3h 00m |0h 00m        |
 |76 |Employees with no Office assigned to Wall Cavity               |1h 00m |0h 00m        |
@@ -153,6 +154,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Marko Vranjes @12402384        |2025-01-14 11:52:02.786|Issue        |4  |0h 30m |
 |Ilija Kulic @12433704          |2025-01-14 11:51:41.307|Issue        |4  |0h 30m |
 |Marko Vranjes @12402384        |2025-01-14 11:51:34.817|Issue        |1  |1h 00m |
 |Ilija Kulic @12433704          |2025-01-14 11:51:27.719|Issue        |1  |1h 00m |
