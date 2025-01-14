@@ -33,7 +33,7 @@
 
 |iid|title                                                          |spent  |total estimate|
 |---|---                                                            |---    |---           |
-|78 |Some rooms do not a boundary                                   |0h 00m |0h 00m        |
+|78 |Some rooms do not have a boundary                              |0h 00m |0h 00m        |
 |77 |Fix search issues with Buildings and Wings                     |3h 00m |0h 00m        |
 |76 |Employees with no Office assigned to Wall Cavity               |1h 00m |0h 00m        |
 |75 |Frontend does not work with environment variables              |2h 00m |0h 00m        |
