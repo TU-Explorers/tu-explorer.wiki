@@ -15,14 +15,14 @@
 |2024-52|0h 45m                   |0h 00m                            |3h 30m                  |0h 00m                     |4h 00m                    |6h 00m                  |
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
 |2025-02|11h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
-|2025-03|10h 35m                  |0h 00m                            |1h 30m                  |4h 30m                     |1h 30m                    |1h 30m                  |
+|2025-03|11h 35m                  |0h 00m                            |1h 30m                  |4h 30m                     |1h 30m                    |1h 30m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 486h 30m
+* **total spent**: 487h 30m
 
-* **Josef Rabmer @11911128**: 88h 15m
+* **Josef Rabmer @11911128**: 89h 15m
 * **Alexander Stromberger @11915290**: 94h 40m
 * **Alex Ploner @12024704**: 76h 55m
 * **Leonhard Ender @12027408**: 63h 50m
@@ -37,7 +37,7 @@
 |78 |Some rooms do not have a boundary                              |1h 00m |0h 00m        |
 |77 |Fix search issues with Buildings and Wings                     |3h 00m |0h 00m        |
 |76 |Employees with no Office assigned to Wall Cavity               |1h 00m |0h 00m        |
-|75 |Frontend does not work with environment variables              |2h 00m |0h 00m        |
+|75 |Frontend does not work with environment variables              |3h 00m |0h 00m        |
 |74 |Importer fails to merge objects                                |1h 15m |0h 00m        |
 |73 |Fix python library version in importer service                 |0h 00m |0h 00m        |
 |72 |Room Info Window: Fix Display Building Name and Wing           |0h 00m |0h 00m        |
@@ -155,6 +155,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Josef Rabmer @11911128         |2025-01-14 21:25:11.814|Issue        |75 |1h 00m |
 |Leonhard Ender @12027408       |2025-01-14 14:56:22.064|Issue        |4  |0h 30m |
 |Leonhard Ender @12027408       |2025-01-14 14:56:04.646|Issue        |1  |1h 00m |
 |Alex Ploner @12024704          |2025-01-14 12:43:38.182|Issue        |4  |0h 30m |
