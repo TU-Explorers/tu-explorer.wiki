@@ -15,17 +15,17 @@
 |2024-52|0h 45m                   |0h 00m                            |3h 30m                  |0h 00m                     |4h 00m                    |6h 00m                  |
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
 |2025-02|11h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
-|2025-03|9h 05m                   |0h 00m                            |0h 00m                  |0h 00m                     |0h 00m                    |0h 00m                  |
+|2025-03|9h 05m                   |0h 00m                            |0h 00m                  |1h 00m                     |0h 00m                    |0h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 476h 00m
+* **total spent**: 477h 00m
 
 * **Josef Rabmer @11911128**: 86h 45m
 * **Alexander Stromberger @11915290**: 94h 40m
 * **Alex Ploner @12024704**: 75h 25m
-* **Leonhard Ender @12027408**: 59h 20m
+* **Leonhard Ender @12027408**: 60h 20m
 * **Marko Vranjes @12402384**: 72h 30m
 * **Ilija Kulic @12433704**: 87h 20m
 
@@ -35,7 +35,7 @@
 |---|---                                                            |---    |---           |
 |77 |Fix search issues with Buildings and Wings                     |3h 00m |0h 00m        |
 |76 |Employees with no Office assigned to Wall Cavity               |1h 00m |0h 00m        |
-|75 |Frontend does not work with environment variables              |1h 00m |0h 00m        |
+|75 |Frontend does not work with environment variables              |2h 00m |0h 00m        |
 |74 |Importer fails to merge objects                                |1h 15m |0h 00m        |
 |73 |Fix python library version in importer service                 |0h 00m |0h 00m        |
 |72 |Room Info Window: Fix Display Building Name and Wing           |0h 00m |0h 00m        |
@@ -152,6 +152,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Leonhard Ender @12027408       |2025-01-14 01:21:13.336|Issue        |75 |1h 00m |
 |Josef Rabmer @11911128         |2025-01-13 20:25:18.791|Merge Request|36 |0h 45m |
 |Josef Rabmer @11911128         |2025-01-13 18:23:08.347|Issue        |77 |3h 00m |
 |Josef Rabmer @11911128         |2025-01-13 14:07:42.727|Merge Request|32 |0h 10m |
