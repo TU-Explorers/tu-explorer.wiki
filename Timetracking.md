@@ -15,14 +15,14 @@
 |2024-52|0h 45m                   |0h 00m                            |3h 30m                  |0h 00m                     |4h 00m                    |6h 00m                  |
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
 |2025-02|11h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
-|2025-03|9h 05m                   |0h 00m                            |0h 00m                  |3h 00m                     |0h 00m                    |0h 00m                  |
+|2025-03|10h 35m                  |0h 00m                            |0h 00m                  |3h 00m                     |0h 00m                    |0h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 479h 00m
+* **total spent**: 480h 30m
 
-* **Josef Rabmer @11911128**: 86h 45m
+* **Josef Rabmer @11911128**: 88h 15m
 * **Alexander Stromberger @11915290**: 94h 40m
 * **Alex Ploner @12024704**: 75h 25m
 * **Leonhard Ender @12027408**: 62h 20m
@@ -106,7 +106,7 @@
 |4  |Internal Meetings                                              |48h 55m|0h 00m        |
 |3  |Management Reviews (MR)                                        |12h 00m|0h 00m        |
 |2  |Project Proposal                                               |56h 15m|0h 00m        |
-|1  |Weekly Standups (Jour Fixe)                                    |24h 10m|0h 00m        |
+|1  |Weekly Standups (Jour Fixe)                                    |25h 10m|0h 00m        |
 
 ### MERGE REQUESTS
 
@@ -153,6 +153,8 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Josef Rabmer @11911128         |2025-01-14 11:51:16.232|Issue        |4  |0h 30m |
+|Josef Rabmer @11911128         |2025-01-14 11:50:55.643|Issue        |1  |1h 00m |
 |Leonhard Ender @12027408       |2025-01-14 04:03:15.465|Issue        |56 |0h 30m |
 |Leonhard Ender @12027408       |2025-01-14 03:49:47.823|Merge Request|35 |0h 30m |
 |Leonhard Ender @12027408       |2025-01-14 02:43:07.481|Issue        |78 |0h 30m |
