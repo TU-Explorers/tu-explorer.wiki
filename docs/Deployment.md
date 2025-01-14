@@ -1,4 +1,6 @@
-This page is used to document the deployment process.
+We deploy our application to the k8s cluster provided by the lecture team. The link to our deployment is:
+
+[https://24ws-ase-pr-qse-08.apps.student.inso-w.at/](https://24ws-ase-pr-qse-08.apps.student.inso-w.at/)
 
 # Interactive Terminal
 As part of the k8s deployment, we got access to a properly secured (OAuth integration with GitLab) instance of VS Code / Gitpod hosted in the k8s cluster. We can use the built-in terminal to launch arbitrary `kubectl` commands. We can also edit ephemeral files in the editor but these will disappear if the pod crashes. For more info see Section Interactivity [here](https://reset.inso.tuwien.ac.at/repo/pub/instructions/-/wikis/k8s-ADVANCED).
