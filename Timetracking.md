@@ -15,17 +15,17 @@
 |2024-52|0h 45m                   |0h 00m                            |3h 30m                  |0h 00m                     |4h 00m                    |6h 00m                  |
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
 |2025-02|11h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
-|2025-03|9h 05m                   |0h 00m                            |0h 00m                  |2h 00m                     |0h 00m                    |0h 00m                  |
+|2025-03|9h 05m                   |0h 00m                            |0h 00m                  |3h 00m                     |0h 00m                    |0h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 478h 00m
+* **total spent**: 479h 00m
 
 * **Josef Rabmer @11911128**: 86h 45m
 * **Alexander Stromberger @11915290**: 94h 40m
 * **Alex Ploner @12024704**: 75h 25m
-* **Leonhard Ender @12027408**: 61h 20m
+* **Leonhard Ender @12027408**: 62h 20m
 * **Marko Vranjes @12402384**: 72h 30m
 * **Ilija Kulic @12433704**: 87h 20m
 
@@ -55,7 +55,7 @@
 |59 |Try to get ES Service running in pipeline                      |0h 45m |0h 00m        |
 |58 |Room Info Window: Add room schedule link                       |0h 00m |0h 00m        |
 |57 |Mensa Importer                                                 |20h 00m|0h 00m        |
-|56 |Fix eventual k8s deployment issues                             |2h 00m |0h 00m        |
+|56 |Fix eventual k8s deployment issues                             |2h 30m |0h 00m        |
 |55 |Indexing error in searchService.upsertGeoObjects(geoObjects);  |0h 00m |0h 00m        |
 |54 |Verify backend against spec and propose spec additions         |2h 00m |0h 00m        |
 |53 |Backend: Explore Page                                          |10h 00m|0h 00m        |
@@ -113,7 +113,7 @@
 |iid|title                                                                           |spent  |total estimate|
 |---|---                                                                             |---    |---           |
 |36 |Resolve "Fix search issues with Buildings and Wings" and added Importer Tests   |0h 45m |0h 00m        |
-|35 |Resolve "Person Search Frontend"                                                |0h 25m |0h 00m        |
+|35 |Resolve "Person Search Frontend"                                                |0h 55m |0h 00m        |
 |34 |Fix python library version in importer service                                  |0h 00m |0h 00m        |
 |33 |Implemented Personal Calendar API                                               |1h 45m |0h 00m        |
 |32 |Resolve "Frontend: Explore Page"                                                |0h 10m |0h 00m        |
@@ -153,6 +153,8 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Leonhard Ender @12027408       |2025-01-14 04:03:15.465|Issue        |56 |0h 30m |
+|Leonhard Ender @12027408       |2025-01-14 03:49:47.823|Merge Request|35 |0h 30m |
 |Leonhard Ender @12027408       |2025-01-14 02:43:07.481|Issue        |78 |0h 30m |
 |Leonhard Ender @12027408       |2025-01-14 02:26:31.624|Issue        |78 |0h 30m |
 |Leonhard Ender @12027408       |2025-01-14 01:21:13.336|Issue        |75 |1h 00m |
