@@ -113,6 +113,7 @@
 
 |iid|title                                                                           |spent  |total estimate|
 |---|---                                                                             |---    |---           |
+|37 |Resolve "Frontend does not work with environment variables"                     |0h 00m |0h 00m        |
 |36 |Resolve "Fix search issues with Buildings and Wings" and added Importer Tests   |0h 45m |0h 00m        |
 |35 |Resolve "Person Search Frontend"                                                |0h 55m |0h 00m        |
 |34 |Fix python library version in importer service                                  |0h 00m |0h 00m        |
