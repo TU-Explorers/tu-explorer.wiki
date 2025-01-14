@@ -15,16 +15,16 @@
 |2024-52|0h 45m                   |0h 00m                            |3h 30m                  |0h 00m                     |4h 00m                    |6h 00m                  |
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
 |2025-02|11h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
-|2025-03|11h 35m                  |0h 00m                            |1h 30m                  |4h 30m                     |1h 30m                    |1h 30m                  |
+|2025-03|11h 35m                  |0h 00m                            |2h 30m                  |4h 30m                     |1h 30m                    |1h 30m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 487h 30m
+* **total spent**: 488h 30m
 
 * **Josef Rabmer @11911128**: 89h 15m
 * **Alexander Stromberger @11915290**: 94h 40m
-* **Alex Ploner @12024704**: 76h 55m
+* **Alex Ploner @12024704**: 77h 55m
 * **Leonhard Ender @12027408**: 63h 50m
 * **Marko Vranjes @12402384**: 74h 00m
 * **Ilija Kulic @12433704**: 88h 50m
@@ -42,7 +42,7 @@
 |73 |Fix python library version in importer service                 |0h 00m |0h 00m        |
 |72 |Room Info Window: Fix Display Building Name and Wing           |0h 00m |0h 00m        |
 |71 |Search for room by lecture                                     |0h 00m |0h 00m        |
-|70 |TUW Veranstaltungskalender Import                              |0h 00m |0h 00m        |
+|70 |TUW Veranstaltungskalender Import                              |1h 00m |0h 00m        |
 |69 |Routing UI                                                     |0h 00m |0h 00m        |
 |68 |Room Info Window: Display room schedule                        |0h 00m |0h 00m        |
 |67 |Room Share Link                                                |0h 00m |0h 00m        |
@@ -155,6 +155,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Alex Ploner @12024704          |2025-01-14 22:02:44.109|Issue        |70 |1h 00m |
 |Josef Rabmer @11911128         |2025-01-14 21:25:11.814|Issue        |75 |1h 00m |
 |Leonhard Ender @12027408       |2025-01-14 14:56:22.064|Issue        |4  |0h 30m |
 |Leonhard Ender @12027408       |2025-01-14 14:56:04.646|Issue        |1  |1h 00m |
