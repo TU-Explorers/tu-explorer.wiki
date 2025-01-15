@@ -15,19 +15,19 @@
 |2024-52|0h 45m                   |0h 00m                            |3h 30m                  |0h 00m                     |4h 00m                    |6h 00m                  |
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
 |2025-02|11h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
-|2025-03|13h 35m                  |0h 00m                            |6h 30m                  |4h 30m                     |1h 30m                    |1h 30m                  |
+|2025-03|13h 35m                  |0h 00m                            |6h 30m                  |4h 30m                     |1h 30m                    |2h 10m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 494h 30m
+* **total spent**: 495h 10m
 
 * **Josef Rabmer @11911128**: 91h 15m
 * **Alexander Stromberger @11915290**: 94h 40m
 * **Alex Ploner @12024704**: 81h 55m
 * **Leonhard Ender @12027408**: 63h 50m
 * **Marko Vranjes @12402384**: 74h 00m
-* **Ilija Kulic @12433704**: 88h 50m
+* **Ilija Kulic @12433704**: 89h 30m
 
 ### ISSUES
 
@@ -117,7 +117,7 @@
 |37 |Resolve "Frontend does not work with environment variables"                     |0h 00m |0h 00m        |
 |36 |Resolve "Fix search issues with Buildings and Wings" and added Importer Tests   |0h 45m |0h 00m        |
 |35 |Resolve "Person Search Frontend"                                                |0h 55m |0h 00m        |
-|34 |Fix python library version in importer service                                  |0h 00m |0h 00m        |
+|34 |Fix python library version in importer service                                  |0h 40m |0h 00m        |
 |33 |Implemented Personal Calendar API                                               |1h 45m |0h 00m        |
 |32 |Resolve "Frontend: Explore Page"                                                |0h 10m |0h 00m        |
 |31 |Draft: Resolve "Fetch Wing and Building Geoobject for Room Info Window + People"|3h 00m |0h 00m        |
@@ -156,6 +156,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Ilija Kulic @12433704          |2025-01-15 18:38:30.611|Merge Request|34 |0h 40m |
 |Alex Ploner @12024704          |2025-01-15 11:45:46.612|Issue        |70 |4h 00m |
 |Josef Rabmer @11911128         |2025-01-15 01:09:52.909|Issue        |67 |2h 00m |
 |Alex Ploner @12024704          |2025-01-14 22:02:44.109|Issue        |70 |1h 00m |
