@@ -15,17 +15,17 @@
 |2024-52|0h 45m                   |0h 00m                            |3h 30m                  |0h 00m                     |4h 00m                    |6h 00m                  |
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
 |2025-02|11h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
-|2025-03|13h 35m                  |0h 00m                            |9h 00m                  |4h 30m                     |1h 30m                    |2h 10m                  |
+|2025-03|13h 35m                  |0h 00m                            |9h 00m                  |5h 30m                     |1h 30m                    |2h 10m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 497h 40m
+* **total spent**: 498h 40m
 
 * **Josef Rabmer @11911128**: 91h 15m
 * **Alexander Stromberger @11915290**: 94h 40m
 * **Alex Ploner @12024704**: 84h 25m
-* **Leonhard Ender @12027408**: 63h 50m
+* **Leonhard Ender @12027408**: 64h 50m
 * **Marko Vranjes @12402384**: 74h 00m
 * **Ilija Kulic @12433704**: 89h 30m
 
@@ -114,8 +114,8 @@
 |iid|title                                                                           |spent  |total estimate|
 |---|---                                                                             |---    |---           |
 |38 |Draft: Resolve "Room Share Link"                                                |0h 00m |0h 00m        |
-|37 |Resolve "Frontend does not work with environment variables"                     |0h 00m |0h 00m        |
-|36 |Resolve "Fix search issues with Buildings and Wings" and added Importer Tests   |0h 45m |0h 00m        |
+|37 |Resolve "Frontend does not work with environment variables"                     |0h 30m |0h 00m        |
+|36 |Resolve "Fix search issues with Buildings and Wings" and added Importer Tests   |1h 15m |0h 00m        |
 |35 |Resolve "Person Search Frontend"                                                |0h 55m |0h 00m        |
 |34 |Fix python library version in importer service                                  |0h 40m |0h 00m        |
 |33 |Implemented Personal Calendar API                                               |1h 45m |0h 00m        |
@@ -156,6 +156,8 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Leonhard Ender @12027408       |2025-01-16 11:56:53.782|Merge Request|36 |0h 30m |
+|Leonhard Ender @12027408       |2025-01-16 11:30:22.649|Merge Request|37 |0h 30m |
 |Alex Ploner @12024704          |2025-01-16 09:35:36.317|Issue        |70 |1h 00m |
 |Alex Ploner @12024704          |2025-01-15 21:10:52.585|Issue        |70 |1h 30m |
 |Ilija Kulic @12433704          |2025-01-15 18:38:30.611|Merge Request|34 |0h 40m |
