@@ -15,16 +15,16 @@
 |2024-52|0h 45m                   |0h 00m                            |3h 30m                  |0h 00m                     |4h 00m                    |6h 00m                  |
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
 |2025-02|11h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
-|2025-03|13h 35m                  |0h 00m                            |9h 00m                  |11h 30m                    |2h 30m                    |4h 30m                  |
+|2025-03|13h 35m                  |0h 00m                            |10h 00m                 |11h 30m                    |2h 30m                    |4h 30m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 508h 00m
+* **total spent**: 509h 00m
 
 * **Josef Rabmer @11911128**: 91h 15m
 * **Alexander Stromberger @11915290**: 94h 40m
-* **Alex Ploner @12024704**: 84h 25m
+* **Alex Ploner @12024704**: 85h 25m
 * **Leonhard Ender @12027408**: 70h 50m
 * **Marko Vranjes @12402384**: 75h 00m
 * **Ilija Kulic @12433704**: 91h 50m
@@ -113,6 +113,7 @@
 
 |iid|title                                                                           |spent  |total estimate|
 |---|---                                                                             |---    |---           |
+|42 |Backend enum fix                                                                |0h 00m |0h 00m        |
 |41 |Importer fails to merge objects - fix backed importing config                   |2h 00m |0h 00m        |
 |40 |fix building search results                                                     |1h 00m |0h 00m        |
 |39 |Draft: Resolve "Routing UI"                                                     |0h 00m |0h 00m        |
@@ -124,7 +125,7 @@
 |33 |Implemented Personal Calendar API                                               |1h 45m |0h 00m        |
 |32 |Resolve "Frontend: Explore Page"                                                |0h 10m |0h 00m        |
 |31 |Draft: Resolve "Fetch Wing and Building Geoobject for Room Info Window + People"|3h 00m |0h 00m        |
-|30 |Mensa Importer                                                                  |1h 30m |0h 00m        |
+|30 |Mensa Importer                                                                  |2h 30m |0h 00m        |
 |29 |Resolve "Importer service person data"                                          |9h 05m |0h 00m        |
 |28 |Resolve "Verify backend against spec and propose spec additions"                |0h 30m |0h 00m        |
 |27 |Resolve "Try to get ES Service running in pipeline"                             |0h 00m |0h 00m        |
@@ -159,6 +160,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Alex Ploner @12024704          |2025-01-16 22:34:59.808|Merge Request|30 |1h 00m |
 |Ilija Kulic @12433704          |2025-01-16 20:46:17.829|Merge Request|41 |2h 00m |
 |Leonhard Ender @12027408       |2025-01-16 19:15:26.636|Issue        |69 |5h 00m |
 |Marko Vranjes @12402384        |2025-01-16 17:43:53.905|Merge Request|30 |1h 00m |
