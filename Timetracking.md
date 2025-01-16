@@ -113,6 +113,7 @@
 
 |iid|title                                                                           |spent  |total estimate|
 |---|---                                                                             |---    |---           |
+|40 |fix building search results                                                     |0h 00m |0h 00m        |
 |39 |Draft: Resolve "Routing UI"                                                     |0h 00m |0h 00m        |
 |38 |Draft: Resolve "Room Share Link"                                                |0h 00m |0h 00m        |
 |37 |Resolve "Frontend does not work with environment variables"                     |0h 30m |0h 00m        |
