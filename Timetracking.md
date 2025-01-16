@@ -15,18 +15,18 @@
 |2024-52|0h 45m                   |0h 00m                            |3h 30m                  |0h 00m                     |4h 00m                    |6h 00m                  |
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
 |2025-02|11h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
-|2025-03|13h 35m                  |0h 00m                            |9h 00m                  |6h 30m                     |1h 30m                    |2h 30m                  |
+|2025-03|13h 35m                  |0h 00m                            |9h 00m                  |11h 30m                    |2h 30m                    |2h 30m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 500h 00m
+* **total spent**: 506h 00m
 
 * **Josef Rabmer @11911128**: 91h 15m
 * **Alexander Stromberger @11915290**: 94h 40m
 * **Alex Ploner @12024704**: 84h 25m
-* **Leonhard Ender @12027408**: 65h 50m
-* **Marko Vranjes @12402384**: 74h 00m
+* **Leonhard Ender @12027408**: 70h 50m
+* **Marko Vranjes @12402384**: 75h 00m
 * **Ilija Kulic @12433704**: 89h 50m
 
 ### ISSUES
@@ -43,7 +43,7 @@
 |72 |Room Info Window: Fix Display Building Name and Wing           |0h 00m |0h 00m        |
 |71 |Search for room by lecture                                     |0h 00m |0h 00m        |
 |70 |TUW Veranstaltungskalender Import                              |7h 30m |0h 00m        |
-|69 |Routing UI                                                     |0h 00m |0h 00m        |
+|69 |Routing UI                                                     |5h 00m |0h 00m        |
 |68 |Room Info Window: Display room schedule                        |0h 00m |0h 00m        |
 |67 |Room Share Link                                                |2h 00m |0h 00m        |
 |66 |Indoor Routing Analysis                                        |10h 00m|0h 00m        |
@@ -113,6 +113,7 @@
 
 |iid|title                                                                           |spent  |total estimate|
 |---|---                                                                             |---    |---           |
+|41 |Draft: Importer fails to merge objects - fix backed importing config            |0h 00m |0h 00m        |
 |40 |fix building search results                                                     |1h 00m |0h 00m        |
 |39 |Draft: Resolve "Routing UI"                                                     |0h 00m |0h 00m        |
 |38 |Draft: Resolve "Room Share Link"                                                |0h 00m |0h 00m        |
@@ -123,7 +124,7 @@
 |33 |Implemented Personal Calendar API                                               |1h 45m |0h 00m        |
 |32 |Resolve "Frontend: Explore Page"                                                |0h 10m |0h 00m        |
 |31 |Draft: Resolve "Fetch Wing and Building Geoobject for Room Info Window + People"|3h 00m |0h 00m        |
-|30 |Mensa Importer                                                                  |0h 30m |0h 00m        |
+|30 |Mensa Importer                                                                  |1h 30m |0h 00m        |
 |29 |Resolve "Importer service person data"                                          |9h 05m |0h 00m        |
 |28 |Resolve "Verify backend against spec and propose spec additions"                |0h 30m |0h 00m        |
 |27 |Resolve "Try to get ES Service running in pipeline"                             |0h 00m |0h 00m        |
@@ -158,6 +159,8 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Leonhard Ender @12027408       |2025-01-16 19:15:26.636|Issue        |69 |5h 00m |
+|Marko Vranjes @12402384        |2025-01-16 17:43:53.905|Merge Request|30 |1h 00m |
 |Leonhard Ender @12027408       |2025-01-16 15:46:59.588|Merge Request|40 |1h 00m |
 |Ilija Kulic @12433704          |2025-01-16 14:40:35.664|Merge Request|34 |0h 20m |
 |Leonhard Ender @12027408       |2025-01-16 11:56:53.782|Merge Request|36 |0h 30m |
