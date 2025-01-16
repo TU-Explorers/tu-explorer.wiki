@@ -15,19 +15,19 @@
 |2024-52|0h 45m                   |0h 00m                            |3h 30m                  |0h 00m                     |4h 00m                    |6h 00m                  |
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
 |2025-02|11h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
-|2025-03|13h 35m                  |0h 00m                            |9h 00m                  |11h 30m                    |2h 30m                    |2h 30m                  |
+|2025-03|13h 35m                  |0h 00m                            |9h 00m                  |11h 30m                    |2h 30m                    |4h 30m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 506h 00m
+* **total spent**: 508h 00m
 
 * **Josef Rabmer @11911128**: 91h 15m
 * **Alexander Stromberger @11915290**: 94h 40m
 * **Alex Ploner @12024704**: 84h 25m
 * **Leonhard Ender @12027408**: 70h 50m
 * **Marko Vranjes @12402384**: 75h 00m
-* **Ilija Kulic @12433704**: 89h 50m
+* **Ilija Kulic @12433704**: 91h 50m
 
 ### ISSUES
 
@@ -113,7 +113,7 @@
 
 |iid|title                                                                           |spent  |total estimate|
 |---|---                                                                             |---    |---           |
-|41 |Draft: Importer fails to merge objects - fix backed importing config            |0h 00m |0h 00m        |
+|41 |Importer fails to merge objects - fix backed importing config                   |2h 00m |0h 00m        |
 |40 |fix building search results                                                     |1h 00m |0h 00m        |
 |39 |Draft: Resolve "Routing UI"                                                     |0h 00m |0h 00m        |
 |38 |Draft: Resolve "Room Share Link"                                                |0h 00m |0h 00m        |
@@ -159,6 +159,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Ilija Kulic @12433704          |2025-01-16 20:46:17.829|Merge Request|41 |2h 00m |
 |Leonhard Ender @12027408       |2025-01-16 19:15:26.636|Issue        |69 |5h 00m |
 |Marko Vranjes @12402384        |2025-01-16 17:43:53.905|Merge Request|30 |1h 00m |
 |Leonhard Ender @12027408       |2025-01-16 15:46:59.588|Merge Request|40 |1h 00m |
