@@ -15,17 +15,17 @@
 |2024-52|0h 45m                   |0h 00m                            |3h 30m                  |0h 00m                     |4h 00m                    |6h 00m                  |
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
 |2025-02|11h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
-|2025-03|18h 05m                  |0h 00m                            |11h 30m                 |11h 50m                    |7h 30m                    |7h 30m                  |
+|2025-03|18h 05m                  |0h 00m                            |11h 30m                 |15h 50m                    |7h 30m                    |7h 30m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 523h 20m
+* **total spent**: 527h 20m
 
 * **Josef Rabmer @11911128**: 95h 45m
 * **Alexander Stromberger @11915290**: 94h 40m
 * **Alex Ploner @12024704**: 86h 55m
-* **Leonhard Ender @12027408**: 71h 10m
+* **Leonhard Ender @12027408**: 75h 10m
 * **Marko Vranjes @12402384**: 80h 00m
 * **Ilija Kulic @12433704**: 94h 50m
 
@@ -43,7 +43,7 @@
 |72 |Room Info Window: Fix Display Building Name and Wing           |0h 00m |0h 00m        |
 |71 |Search for room by lecture                                     |0h 00m |0h 00m        |
 |70 |TUW Veranstaltungskalender Import                              |8h 30m |0h 00m        |
-|69 |Routing UI                                                     |5h 00m |0h 00m        |
+|69 |Routing UI                                                     |9h 00m |0h 00m        |
 |68 |Room Info Window: Display room schedule                        |0h 00m |0h 00m        |
 |67 |Room Share Link                                                |6h 30m |0h 00m        |
 |66 |Indoor Routing Analysis                                        |10h 00m|0h 00m        |
@@ -113,6 +113,7 @@
 
 |iid|title                                                                           |spent  |total estimate|
 |---|---                                                                             |---    |---           |
+|43 |Draft: TUWien Veranstalltungskalender Importer                                  |0h 00m |0h 00m        |
 |42 |Backend enum fix                                                                |0h 00m |0h 00m        |
 |41 |Importer fails to merge objects - fix backed importing config                   |4h 30m |0h 00m        |
 |40 |fix building search results                                                     |1h 00m |0h 00m        |
@@ -160,6 +161,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Leonhard Ender @12027408       |2025-01-17 16:37:56.107|Issue        |69 |4h 00m |
 |Alex Ploner @12024704          |2025-01-17 16:31:51.057|Issue        |70 |1h 00m |
 |Alex Ploner @12024704          |2025-01-17 16:24:09.200|Merge Request|34 |0h 30m |
 |Leonhard Ender @12027408       |2025-01-17 15:26:31.351|Merge Request|38 |0h 20m |
