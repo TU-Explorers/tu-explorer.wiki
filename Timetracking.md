@@ -15,17 +15,17 @@
 |2024-52|0h 45m                   |0h 00m                            |3h 30m                  |0h 00m                     |4h 00m                    |6h 00m                  |
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
 |2025-02|11h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
-|2025-03|18h 05m                  |0h 00m                            |10h 00m                 |11h 30m                    |7h 30m                    |7h 30m                  |
+|2025-03|18h 05m                  |0h 00m                            |11h 30m                 |11h 50m                    |7h 30m                    |7h 30m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 521h 30m
+* **total spent**: 523h 20m
 
 * **Josef Rabmer @11911128**: 95h 45m
 * **Alexander Stromberger @11915290**: 94h 40m
-* **Alex Ploner @12024704**: 85h 25m
-* **Leonhard Ender @12027408**: 70h 50m
+* **Alex Ploner @12024704**: 86h 55m
+* **Leonhard Ender @12027408**: 71h 10m
 * **Marko Vranjes @12402384**: 80h 00m
 * **Ilija Kulic @12433704**: 94h 50m
 
@@ -42,7 +42,7 @@
 |73 |Fix python library version in importer service                 |0h 00m |0h 00m        |
 |72 |Room Info Window: Fix Display Building Name and Wing           |0h 00m |0h 00m        |
 |71 |Search for room by lecture                                     |0h 00m |0h 00m        |
-|70 |TUW Veranstaltungskalender Import                              |7h 30m |0h 00m        |
+|70 |TUW Veranstaltungskalender Import                              |8h 30m |0h 00m        |
 |69 |Routing UI                                                     |5h 00m |0h 00m        |
 |68 |Room Info Window: Display room schedule                        |0h 00m |0h 00m        |
 |67 |Room Share Link                                                |6h 30m |0h 00m        |
@@ -117,11 +117,11 @@
 |41 |Importer fails to merge objects - fix backed importing config                   |4h 30m |0h 00m        |
 |40 |fix building search results                                                     |1h 00m |0h 00m        |
 |39 |Draft: Resolve "Routing UI"                                                     |0h 00m |0h 00m        |
-|38 |Draft: Resolve "Room Share Link"                                                |0h 00m |0h 00m        |
+|38 |Draft: Resolve "Room Share Link"                                                |0h 20m |0h 00m        |
 |37 |Resolve "Frontend does not work with environment variables"                     |0h 30m |0h 00m        |
 |36 |Resolve "Fix search issues with Buildings and Wings" and added Importer Tests   |1h 15m |0h 00m        |
 |35 |Resolve "Person Search Frontend"                                                |0h 55m |0h 00m        |
-|34 |Fix python library version in importer service                                  |1h 00m |0h 00m        |
+|34 |Fix python library version in importer service                                  |1h 30m |0h 00m        |
 |33 |Implemented Personal Calendar API                                               |1h 45m |0h 00m        |
 |32 |Resolve "Frontend: Explore Page"                                                |0h 10m |0h 00m        |
 |31 |Draft: Resolve "Fetch Wing and Building Geoobject for Room Info Window + People"|3h 00m |0h 00m        |
@@ -160,6 +160,9 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Alex Ploner @12024704          |2025-01-17 16:31:51.057|Issue        |70 |1h 00m |
+|Alex Ploner @12024704          |2025-01-17 16:24:09.200|Merge Request|34 |0h 30m |
+|Leonhard Ender @12027408       |2025-01-17 15:26:31.351|Merge Request|38 |0h 20m |
 |Josef Rabmer @11911128         |2025-01-17 14:31:15.123|Issue        |67 |1h 30m |
 |Josef Rabmer @11911128         |2025-01-17 10:05:07.243|Issue        |67 |3h 00m |
 |Ilija Kulic @12433704          |2025-01-17 02:48:13.453|Issue        |78 |0h 20m |
