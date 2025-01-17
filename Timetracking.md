@@ -15,28 +15,28 @@
 |2024-52|0h 45m                   |0h 00m                            |3h 30m                  |0h 00m                     |4h 00m                    |6h 00m                  |
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
 |2025-02|11h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
-|2025-03|13h 35m                  |0h 00m                            |10h 00m                 |11h 30m                    |7h 30m                    |4h 30m                  |
+|2025-03|13h 35m                  |0h 00m                            |10h 00m                 |11h 30m                    |7h 30m                    |7h 10m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 514h 00m
+* **total spent**: 516h 40m
 
 * **Josef Rabmer @11911128**: 91h 15m
 * **Alexander Stromberger @11915290**: 94h 40m
 * **Alex Ploner @12024704**: 85h 25m
 * **Leonhard Ender @12027408**: 70h 50m
 * **Marko Vranjes @12402384**: 80h 00m
-* **Ilija Kulic @12433704**: 91h 50m
+* **Ilija Kulic @12433704**: 94h 30m
 
 ### ISSUES
 
 |iid|title                                                          |spent  |total estimate|
 |---|---                                                            |---    |---           |
 |79 |Path Tracing Arsenal and Atomic Institute                      |0h 00m |0h 00m        |
-|78 |Some rooms do not have a boundary                              |1h 00m |0h 00m        |
+|78 |Some rooms do not have a boundary                              |1h 05m |0h 00m        |
 |77 |Fix search issues with Buildings and Wings                     |3h 00m |0h 00m        |
-|76 |Employees with no Office assigned to Wall Cavity               |1h 00m |0h 00m        |
+|76 |Employees with no Office assigned to Wall Cavity               |1h 05m |0h 00m        |
 |75 |Frontend does not work with environment variables              |3h 00m |0h 00m        |
 |74 |Importer fails to merge objects - fix backed importing config  |1h 15m |0h 00m        |
 |73 |Fix python library version in importer service                 |0h 00m |0h 00m        |
@@ -114,7 +114,7 @@
 |iid|title                                                                           |spent  |total estimate|
 |---|---                                                                             |---    |---           |
 |42 |Backend enum fix                                                                |0h 00m |0h 00m        |
-|41 |Importer fails to merge objects - fix backed importing config                   |2h 00m |0h 00m        |
+|41 |Importer fails to merge objects - fix backed importing config                   |4h 30m |0h 00m        |
 |40 |fix building search results                                                     |1h 00m |0h 00m        |
 |39 |Draft: Resolve "Routing UI"                                                     |0h 00m |0h 00m        |
 |38 |Draft: Resolve "Room Share Link"                                                |0h 00m |0h 00m        |
@@ -160,6 +160,9 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Ilija Kulic @12433704          |2025-01-17 02:33:27.629|Issue        |76 |0h 05m |
+|Ilija Kulic @12433704          |2025-01-17 02:33:11.873|Issue        |78 |0h 05m |
+|Ilija Kulic @12433704          |2025-01-17 02:14:48.206|Merge Request|41 |2h 30m |
 |Marko Vranjes @12402384        |2025-01-17 00:50:39.306|Issue        |44 |5h 00m |
 |Alex Ploner @12024704          |2025-01-16 22:34:59.808|Merge Request|30 |1h 00m |
 |Ilija Kulic @12433704          |2025-01-16 20:46:17.829|Merge Request|41 |2h 00m |
