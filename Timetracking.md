@@ -118,7 +118,7 @@
 |41 |Importer fails to merge objects - fix backed importing config                   |4h 30m |0h 00m        |
 |40 |fix building search results                                                     |1h 00m |0h 00m        |
 |39 |Draft: Resolve "Routing UI"                                                     |0h 00m |0h 00m        |
-|38 |Draft: Resolve "Room Share Link"                                                |0h 20m |0h 00m        |
+|38 |Resolve "Room Share Link"                                                       |0h 20m |0h 00m        |
 |37 |Resolve "Frontend does not work with environment variables"                     |0h 30m |0h 00m        |
 |36 |Resolve "Fix search issues with Buildings and Wings" and added Importer Tests   |1h 15m |0h 00m        |
 |35 |Resolve "Person Search Frontend"                                                |0h 55m |0h 00m        |
