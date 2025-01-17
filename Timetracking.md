@@ -15,14 +15,14 @@
 |2024-52|0h 45m                   |0h 00m                            |3h 30m                  |0h 00m                     |4h 00m                    |6h 00m                  |
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
 |2025-02|11h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
-|2025-03|20h 05m                  |2h 15m                            |11h 30m                 |15h 50m                    |7h 30m                    |9h 10m                  |
+|2025-03|24h 05m                  |2h 15m                            |11h 30m                 |15h 50m                    |7h 30m                    |9h 10m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 533h 15m
+* **total spent**: 537h 15m
 
-* **Josef Rabmer @11911128**: 97h 45m
+* **Josef Rabmer @11911128**: 101h 45m
 * **Alexander Stromberger @11915290**: 96h 55m
 * **Alex Ploner @12024704**: 86h 55m
 * **Leonhard Ender @12027408**: 75h 10m
@@ -34,7 +34,7 @@
 |iid|title                                                          |spent  |total estimate|
 |---|---                                                            |---    |---           |
 |79 |Path Tracing Arsenal and Atomic Institute                      |0h 00m |0h 00m        |
-|78 |Some rooms do not have a boundary                              |1h 25m |0h 00m        |
+|78 |Some rooms do not have a boundary                              |5h 25m |0h 00m        |
 |77 |Fix search issues with Buildings and Wings                     |3h 00m |0h 00m        |
 |76 |Employees with no Office assigned to Wall Cavity               |2h 05m |0h 00m        |
 |75 |Frontend does not work with environment variables              |3h 00m |0h 00m        |
@@ -162,6 +162,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Josef Rabmer @11911128         |2025-01-18 00:39:20.185|Issue        |78 |4h 00m |
 |Ilija Kulic @12433704          |2025-01-18 00:30:19.614|Issue        |76 |1h 00m |
 |Alexander Stromberger @11915290|2025-01-18 00:26:34.115|Issue        |65 |0h 30m |
 |Alexander Stromberger @11915290|2025-01-18 00:25:29.612|Issue        |1  |1h 00m |
