@@ -15,14 +15,14 @@
 |2024-52|0h 45m                   |0h 00m                            |3h 30m                  |0h 00m                     |4h 00m                    |6h 00m                  |
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
 |2025-02|11h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
-|2025-03|16h 35m                  |0h 00m                            |10h 00m                 |11h 30m                    |7h 30m                    |7h 30m                  |
+|2025-03|18h 05m                  |0h 00m                            |10h 00m                 |11h 30m                    |7h 30m                    |7h 30m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 520h 00m
+* **total spent**: 521h 30m
 
-* **Josef Rabmer @11911128**: 94h 15m
+* **Josef Rabmer @11911128**: 95h 45m
 * **Alexander Stromberger @11915290**: 94h 40m
 * **Alex Ploner @12024704**: 85h 25m
 * **Leonhard Ender @12027408**: 70h 50m
@@ -45,7 +45,7 @@
 |70 |TUW Veranstaltungskalender Import                              |7h 30m |0h 00m        |
 |69 |Routing UI                                                     |5h 00m |0h 00m        |
 |68 |Room Info Window: Display room schedule                        |0h 00m |0h 00m        |
-|67 |Room Share Link                                                |5h 00m |0h 00m        |
+|67 |Room Share Link                                                |6h 30m |0h 00m        |
 |66 |Indoor Routing Analysis                                        |10h 00m|0h 00m        |
 |65 |Personal Calender Integration                                  |0h 00m |0h 00m        |
 |64 |Person Search Frontend                                         |6h 15m |0h 00m        |
@@ -160,6 +160,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Josef Rabmer @11911128         |2025-01-17 14:31:15.123|Issue        |67 |1h 30m |
 |Josef Rabmer @11911128         |2025-01-17 10:05:07.243|Issue        |67 |3h 00m |
 |Ilija Kulic @12433704          |2025-01-17 02:48:13.453|Issue        |78 |0h 20m |
 |Ilija Kulic @12433704          |2025-01-17 02:33:27.629|Issue        |76 |0h 05m |
