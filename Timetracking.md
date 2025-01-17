@@ -15,18 +15,18 @@
 |2024-52|0h 45m                   |0h 00m                            |3h 30m                  |0h 00m                     |4h 00m                    |6h 00m                  |
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
 |2025-02|11h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
-|2025-03|24h 05m                  |2h 15m                            |11h 30m                 |15h 50m                    |7h 30m                    |9h 40m                  |
+|2025-03|24h 05m                  |2h 15m                            |11h 30m                 |15h 50m                    |10h 30m                   |9h 40m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 537h 45m
+* **total spent**: 540h 45m
 
 * **Josef Rabmer @11911128**: 101h 45m
 * **Alexander Stromberger @11915290**: 96h 55m
 * **Alex Ploner @12024704**: 86h 55m
 * **Leonhard Ender @12027408**: 75h 10m
-* **Marko Vranjes @12402384**: 80h 00m
+* **Marko Vranjes @12402384**: 83h 00m
 * **Ilija Kulic @12433704**: 97h 00m
 
 ### ISSUES
@@ -68,7 +68,7 @@
 |47 |Burn-Down Chart                                                |1h 30m |0h 00m        |
 |46 |Integrate all components                                       |12h 00m|0h 00m        |
 |45 |HTU Event Import                                               |6h 30m |0h 00m        |
-|44 |Frontend: Explore Page                                         |29h 00m|0h 00m        |
+|44 |Frontend: Explore Page                                         |32h 00m|0h 00m        |
 |43 |Extended Search Functionality                                  |12h 00m|0h 00m        |
 |42 |Importer service person data                                   |0h 00m |0h 00m        |
 |41 |frontend test issues                                           |3h 30m |0h 00m        |
@@ -162,6 +162,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Marko Vranjes @12402384        |2025-01-18 00:56:16.662|Issue        |44 |3h 00m |
 |Ilija Kulic @12433704          |2025-01-18 00:47:50.598|Issue        |76 |0h 30m |
 |Josef Rabmer @11911128         |2025-01-18 00:39:20.185|Issue        |78 |4h 00m |
 |Ilija Kulic @12433704          |2025-01-18 00:30:19.614|Issue        |76 |1h 00m |
