@@ -15,19 +15,19 @@
 |2024-52|0h 45m                   |0h 00m                            |3h 30m                  |0h 00m                     |4h 00m                    |6h 00m                  |
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
 |2025-02|11h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
-|2025-03|20h 05m                  |0h 00m                            |11h 30m                 |15h 50m                    |7h 30m                    |7h 30m                  |
+|2025-03|20h 05m                  |2h 15m                            |11h 30m                 |15h 50m                    |7h 30m                    |8h 10m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 529h 20m
+* **total spent**: 532h 15m
 
 * **Josef Rabmer @11911128**: 97h 45m
-* **Alexander Stromberger @11915290**: 94h 40m
+* **Alexander Stromberger @11915290**: 96h 55m
 * **Alex Ploner @12024704**: 86h 55m
 * **Leonhard Ender @12027408**: 75h 10m
 * **Marko Vranjes @12402384**: 80h 00m
-* **Ilija Kulic @12433704**: 94h 50m
+* **Ilija Kulic @12433704**: 95h 30m
 
 ### ISSUES
 
@@ -47,7 +47,7 @@
 |68 |Room Info Window: Display room schedule                        |0h 00m |0h 00m        |
 |67 |Room Share Link                                                |8h 30m |0h 00m        |
 |66 |Indoor Routing Analysis                                        |10h 00m|0h 00m        |
-|65 |Personal Calender Integration                                  |0h 00m |0h 00m        |
+|65 |Personal Calender Integration                                  |0h 30m |0h 00m        |
 |64 |Person Search Frontend                                         |6h 15m |0h 00m        |
 |63 |Personal TISS Calendar Backend                                 |10h 00m|0h 00m        |
 |62 |Search Result Wrong Floor                                      |0h 00m |0h 00m        |
@@ -104,25 +104,26 @@
 |7  |Document Testing Strategy                                      |1h 30m |0h 00m        |
 |6  |Information Slider Prototype                                   |0h 00m |0h 00m        |
 |5  |Floor Change UI Prototype                                      |0h 00m |0h 00m        |
-|4  |Internal Meetings                                              |51h 25m|0h 00m        |
+|4  |Internal Meetings                                              |52h 10m|0h 00m        |
 |3  |Management Reviews (MR)                                        |12h 00m|0h 00m        |
 |2  |Project Proposal                                               |56h 15m|0h 00m        |
-|1  |Weekly Standups (Jour Fixe)                                    |29h 10m|0h 00m        |
+|1  |Weekly Standups (Jour Fixe)                                    |30h 10m|0h 00m        |
 
 ### MERGE REQUESTS
 
 |iid|title                                                                           |spent  |total estimate|
 |---|---                                                                             |---    |---           |
+|44 |Draft: Resolve "Employees with no Office assigned to Wall Cavity"               |0h 00m |0h 00m        |
 |43 |Draft: TUWien Veranstalltungskalender Importer                                  |0h 00m |0h 00m        |
 |42 |Backend enum fix                                                                |0h 00m |0h 00m        |
-|41 |Importer fails to merge objects - fix backed importing config                   |4h 30m |0h 00m        |
+|41 |Importer fails to merge objects - fix backed importing config                   |4h 40m |0h 00m        |
 |40 |fix building search results                                                     |1h 00m |0h 00m        |
 |39 |Draft: Resolve "Routing UI"                                                     |0h 00m |0h 00m        |
 |38 |Resolve "Room Share Link"                                                       |0h 20m |0h 00m        |
 |37 |Resolve "Frontend does not work with environment variables"                     |0h 30m |0h 00m        |
 |36 |Resolve "Fix search issues with Buildings and Wings" and added Importer Tests   |1h 15m |0h 00m        |
 |35 |Resolve "Person Search Frontend"                                                |0h 55m |0h 00m        |
-|34 |Fix python library version in importer service                                  |1h 30m |0h 00m        |
+|34 |Fix python library version in importer service                                  |2h 00m |0h 00m        |
 |33 |Implemented Personal Calendar API                                               |1h 45m |0h 00m        |
 |32 |Resolve "Frontend: Explore Page"                                                |0h 10m |0h 00m        |
 |31 |Draft: Resolve "Fetch Wing and Building Geoobject for Room Info Window + People"|3h 00m |0h 00m        |
@@ -161,6 +162,11 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Alexander Stromberger @11915290|2025-01-18 00:26:34.115|Issue        |65 |0h 30m |
+|Alexander Stromberger @11915290|2025-01-18 00:25:29.612|Issue        |1  |1h 00m |
+|Alexander Stromberger @11915290|2025-01-18 00:24:59.266|Issue        |4  |0h 45m |
+|Ilija Kulic @12433704          |2025-01-17 23:19:53.674|Merge Request|34 |0h 30m |
+|Ilija Kulic @12433704          |2025-01-17 22:36:44.408|Merge Request|41 |0h 10m |
 |Josef Rabmer @11911128         |2025-01-17 18:33:24.334|Issue        |67 |2h 00m |
 |Leonhard Ender @12027408       |2025-01-17 16:37:56.107|Issue        |69 |4h 00m |
 |Alex Ploner @12024704          |2025-01-17 16:31:51.057|Issue        |70 |1h 00m |
