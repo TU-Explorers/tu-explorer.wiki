@@ -15,19 +15,19 @@
 |2024-52|0h 45m                   |0h 00m                            |3h 30m                  |0h 00m                     |4h 00m                    |6h 00m                  |
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
 |2025-02|11h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
-|2025-03|24h 05m                  |2h 15m                            |11h 30m                 |19h 55m                    |10h 30m                   |11h 40m                 |
+|2025-03|24h 05m                  |2h 15m                            |11h 30m                 |19h 55m                    |15h 30m                   |12h 10m                 |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 546h 50m
+* **total spent**: 552h 20m
 
 * **Josef Rabmer @11911128**: 101h 45m
 * **Alexander Stromberger @11915290**: 96h 55m
 * **Alex Ploner @12024704**: 86h 55m
 * **Leonhard Ender @12027408**: 79h 15m
-* **Marko Vranjes @12402384**: 83h 00m
-* **Ilija Kulic @12433704**: 99h 00m
+* **Marko Vranjes @12402384**: 88h 00m
+* **Ilija Kulic @12433704**: 99h 30m
 
 ### ISSUES
 
@@ -69,7 +69,7 @@
 |47 |Burn-Down Chart                                                |1h 30m |0h 00m        |
 |46 |Integrate all components                                       |12h 00m|0h 00m        |
 |45 |HTU Event Import                                               |6h 30m |0h 00m        |
-|44 |Frontend: Explore Page                                         |32h 00m|0h 00m        |
+|44 |Frontend: Explore Page                                         |37h 00m|0h 00m        |
 |43 |Extended Search Functionality                                  |12h 00m|0h 00m        |
 |42 |Importer service person data                                   |0h 00m |0h 00m        |
 |41 |frontend test issues                                           |3h 30m |0h 00m        |
@@ -128,7 +128,7 @@
 |34 |Fix python library version in importer service                                  |2h 00m |0h 00m        |
 |33 |Implemented Personal Calendar API                                               |1h 45m |0h 00m        |
 |32 |Resolve "Frontend: Explore Page"                                                |0h 10m |0h 00m        |
-|31 |Draft: Resolve "Fetch Wing and Building Geoobject for Room Info Window + People"|3h 00m |0h 00m        |
+|31 |Draft: Resolve "Fetch Wing and Building Geoobject for Room Info Window + People"|3h 30m |0h 00m        |
 |30 |Mensa Importer                                                                  |2h 30m |0h 00m        |
 |29 |Resolve "Importer service person data"                                          |9h 05m |0h 00m        |
 |28 |Resolve "Verify backend against spec and propose spec additions"                |0h 30m |0h 00m        |
@@ -164,6 +164,8 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Marko Vranjes @12402384        |2025-01-18 21:56:00.756|Issue        |44 |5h 00m |
+|Ilija Kulic @12433704          |2025-01-18 17:11:49.569|Merge Request|31 |0h 30m |
 |Leonhard Ender @12027408       |2025-01-18 16:32:37.120|Issue        |69 |3h 00m |
 |Leonhard Ender @12027408       |2025-01-18 12:28:14.475|Merge Request|38 |0h 10m |
 |Leonhard Ender @12027408       |2025-01-18 11:58:02.655|Merge Request|45 |0h 30m |
