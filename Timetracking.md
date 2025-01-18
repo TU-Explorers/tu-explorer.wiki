@@ -113,6 +113,7 @@
 
 |iid|title                                                                           |spent  |total estimate|
 |---|---                                                                             |---    |---           |
+|45 |Resolve "Some rooms do not have a boundary"                                     |0h 00m |0h 00m        |
 |44 |Draft: Resolve "Employees with no Office assigned to Wall Cavity"               |0h 00m |0h 00m        |
 |43 |Draft: TUWien Veranstalltungskalender Importer                                  |0h 00m |0h 00m        |
 |42 |Backend enum fix                                                                |0h 00m |0h 00m        |
