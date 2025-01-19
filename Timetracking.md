@@ -15,19 +15,19 @@
 |2024-52|0h 45m                   |0h 00m                            |3h 30m                  |0h 00m                     |4h 00m                    |6h 00m                  |
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
 |2025-02|11h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
-|2025-03|24h 05m                  |2h 15m                            |11h 30m                 |19h 55m                    |18h 30m                   |12h 10m                 |
+|2025-03|25h 35m                  |2h 15m                            |11h 30m                 |20h 25m                    |18h 30m                   |13h 10m                 |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 555h 20m
+* **total spent**: 558h 20m
 
-* **Josef Rabmer @11911128**: 101h 45m
+* **Josef Rabmer @11911128**: 103h 15m
 * **Alexander Stromberger @11915290**: 96h 55m
 * **Alex Ploner @12024704**: 86h 55m
-* **Leonhard Ender @12027408**: 79h 15m
+* **Leonhard Ender @12027408**: 79h 45m
 * **Marko Vranjes @12402384**: 91h 00m
-* **Ilija Kulic @12433704**: 99h 30m
+* **Ilija Kulic @12433704**: 100h 30m
 
 ### ISSUES
 
@@ -46,7 +46,7 @@
 |70 |TUW Veranstaltungskalender Import                              |8h 30m |0h 00m        |
 |69 |Routing UI                                                     |12h 00m|0h 00m        |
 |68 |Room Info Window: Display room schedule                        |0h 00m |0h 00m        |
-|67 |Room Share Link                                                |8h 30m |0h 00m        |
+|67 |Room Share Link                                                |9h 00m |0h 00m        |
 |66 |Indoor Routing Analysis                                        |10h 00m|0h 00m        |
 |65 |Personal Calender Integration                                  |3h 30m |0h 00m        |
 |64 |Person Search Frontend                                         |6h 15m |0h 00m        |
@@ -112,58 +112,62 @@
 
 ### MERGE REQUESTS
 
-|iid|title                                                                           |spent  |total estimate|
-|---|---                                                                             |---    |---           |
-|45 |Resolve "Some rooms do not have a boundary"                                     |0h 30m |0h 00m        |
-|44 |Resolve "Employees with no Office assigned to Wall Cavity"                      |2h 00m |0h 00m        |
-|43 |Draft: TUWien Veranstalltungskalender Importer                                  |0h 00m |0h 00m        |
-|42 |Backend enum fix                                                                |0h 00m |0h 00m        |
-|41 |Importer fails to merge objects - fix backed importing config                   |4h 40m |0h 00m        |
-|40 |fix building search results                                                     |1h 00m |0h 00m        |
-|39 |Draft: Resolve "Routing UI"                                                     |0h 00m |0h 00m        |
-|38 |Resolve "Room Share Link"                                                       |0h 55m |0h 00m        |
-|37 |Resolve "Frontend does not work with environment variables"                     |0h 30m |0h 00m        |
-|36 |Resolve "Fix search issues with Buildings and Wings" and added Importer Tests   |1h 15m |0h 00m        |
-|35 |Resolve "Person Search Frontend"                                                |0h 55m |0h 00m        |
-|34 |Fix python library version in importer service                                  |2h 00m |0h 00m        |
-|33 |Implemented Personal Calendar API                                               |1h 45m |0h 00m        |
-|32 |Resolve "Frontend: Explore Page"                                                |0h 10m |0h 00m        |
-|31 |Draft: Resolve "Fetch Wing and Building Geoobject for Room Info Window + People"|3h 30m |0h 00m        |
-|30 |Mensa Importer                                                                  |2h 30m |0h 00m        |
-|29 |Resolve "Importer service person data"                                          |9h 05m |0h 00m        |
-|28 |Resolve "Verify backend against spec and propose spec additions"                |0h 30m |0h 00m        |
-|27 |Resolve "Try to get ES Service running in pipeline"                             |0h 00m |0h 00m        |
-|26 |HTU Event Import                                                                |1h 45m |0h 00m        |
-|25 |Importer: Datasources TISS + GeoServer for room data                            |17h 45m|0h 00m        |
-|24 |Disable room info window buttons                                                |0h 00m |0h 00m        |
-|23 |Added additional query params for explore page & fixed indexing issues          |0h 00m |0h 00m        |
-|22 |Resolve "Fix Search Issues" and tune search                                     |2h 05m |0h 00m        |
-|21 |Resolve "pipeline fix backend dependencies"                                     |0h 00m |0h 00m        |
-|20 |Resolve "Make ES index creation idempotent"                                     |0h 00m |0h 00m        |
-|19 |merge #43                                                                       |0h 00m |0h 00m        |
-|18 |Draft: Resolve "Extended Search Functionality"                                  |0h 00m |0h 00m        |
-|17 |Action when search result clicked                                               |0h 00m |0h 00m        |
-|16 |Resolve "frontend test issues"                                                  |0h 00m |0h 00m        |
-|15 |Finished setup of basic elastic search functionality                            |0h 00m |0h 00m        |
-|14 |Implemented API Spec + Elastic Integration                                      |0h 30m |0h 00m        |
-|13 |Implements fetching room info data and showing room info window.                |0h 00m |0h 00m        |
-|12 |Resolve "Frontend Better Map Integration"                                       |0h 00m |0h 00m        |
-|11 |Frontend Search                                                                 |0h 00m |0h 00m        |
-|10 |Ci Pipeline                                                                     |0h 00m |0h 00m        |
-|9  |Importer: Datasources TISS + GeoServer for room data                            |27h 50m|0h 00m        |
-|8  |Implemented basic template integration test                                     |0h 00m |0h 00m        |
-|7  |Frontend app dockerfile                                                         |0h 15m |0h 00m        |
-|6  |multistage build dockerfile - quarkus jvm mode                                  |0h 10m |0h 00m        |
-|5  |Importer service setup                                                          |0h 00m |0h 00m        |
-|4  |Frontend app repository skeleton with map library PoC                           |0h 15m |0h 00m        |
-|3  |Added docker-compose file for local deployment                                  |0h 00m |0h 00m        |
-|2  |Added initial backend API spec                                                  |0h 20m |0h 00m        |
-|1  |Backend setup                                                                   |0h 10m |0h 00m        |
+|iid|title                                                                        |spent  |total estimate|
+|---|---                                                                          |---    |---           |
+|45 |Resolve "Some rooms do not have a boundary"                                  |0h 30m |0h 00m        |
+|44 |Resolve "Employees with no Office assigned to Wall Cavity"                   |2h 00m |0h 00m        |
+|43 |Draft: TUWien Veranstalltungskalender Importer                               |0h 00m |0h 00m        |
+|42 |Backend enum fix                                                             |0h 00m |0h 00m        |
+|41 |Importer fails to merge objects - fix backed importing config                |4h 40m |0h 00m        |
+|40 |fix building search results                                                  |1h 00m |0h 00m        |
+|39 |Draft: Resolve "Routing UI"                                                  |0h 00m |0h 00m        |
+|38 |Resolve "Room Share Link"                                                    |0h 55m |0h 00m        |
+|37 |Resolve "Frontend does not work with environment variables"                  |0h 30m |0h 00m        |
+|36 |Resolve "Fix search issues with Buildings and Wings" and added Importer Tests|1h 15m |0h 00m        |
+|35 |Resolve "Person Search Frontend"                                             |0h 55m |0h 00m        |
+|34 |Fix python library version in importer service                               |2h 00m |0h 00m        |
+|33 |Implemented Personal Calendar API                                            |1h 45m |0h 00m        |
+|32 |Resolve "Frontend: Explore Page"                                             |1h 40m |0h 00m        |
+|31 |Resolve "Fetch Wing and Building Geoobject for Room Info Window + People"    |4h 30m |0h 00m        |
+|30 |Mensa Importer                                                               |2h 30m |0h 00m        |
+|29 |Resolve "Importer service person data"                                       |9h 05m |0h 00m        |
+|28 |Resolve "Verify backend against spec and propose spec additions"             |0h 30m |0h 00m        |
+|27 |Resolve "Try to get ES Service running in pipeline"                          |0h 00m |0h 00m        |
+|26 |HTU Event Import                                                             |1h 45m |0h 00m        |
+|25 |Importer: Datasources TISS + GeoServer for room data                         |17h 45m|0h 00m        |
+|24 |Disable room info window buttons                                             |0h 00m |0h 00m        |
+|23 |Added additional query params for explore page & fixed indexing issues       |0h 00m |0h 00m        |
+|22 |Resolve "Fix Search Issues" and tune search                                  |2h 05m |0h 00m        |
+|21 |Resolve "pipeline fix backend dependencies"                                  |0h 00m |0h 00m        |
+|20 |Resolve "Make ES index creation idempotent"                                  |0h 00m |0h 00m        |
+|19 |merge #43                                                                    |0h 00m |0h 00m        |
+|18 |Draft: Resolve "Extended Search Functionality"                               |0h 00m |0h 00m        |
+|17 |Action when search result clicked                                            |0h 00m |0h 00m        |
+|16 |Resolve "frontend test issues"                                               |0h 00m |0h 00m        |
+|15 |Finished setup of basic elastic search functionality                         |0h 00m |0h 00m        |
+|14 |Implemented API Spec + Elastic Integration                                   |0h 30m |0h 00m        |
+|13 |Implements fetching room info data and showing room info window.             |0h 00m |0h 00m        |
+|12 |Resolve "Frontend Better Map Integration"                                    |0h 00m |0h 00m        |
+|11 |Frontend Search                                                              |0h 00m |0h 00m        |
+|10 |Ci Pipeline                                                                  |0h 00m |0h 00m        |
+|9  |Importer: Datasources TISS + GeoServer for room data                         |27h 50m|0h 00m        |
+|8  |Implemented basic template integration test                                  |0h 00m |0h 00m        |
+|7  |Frontend app dockerfile                                                      |0h 15m |0h 00m        |
+|6  |multistage build dockerfile - quarkus jvm mode                               |0h 10m |0h 00m        |
+|5  |Importer service setup                                                       |0h 00m |0h 00m        |
+|4  |Frontend app repository skeleton with map library PoC                        |0h 15m |0h 00m        |
+|3  |Added docker-compose file for local deployment                               |0h 00m |0h 00m        |
+|2  |Added initial backend API spec                                               |0h 20m |0h 00m        |
+|1  |Backend setup                                                                |0h 10m |0h 00m        |
 
 ### TIME RECORDS
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Josef Rabmer @11911128         |2025-01-19 16:53:15.705|Merge Request|32 |1h 00m |
+|Josef Rabmer @11911128         |2025-01-19 16:52:58.142|Issue        |67 |0h 30m |
+|Ilija Kulic @12433704          |2025-01-19 16:42:07.666|Merge Request|31 |1h 00m |
+|Leonhard Ender @12027408       |2025-01-19 07:54:08.938|Merge Request|32 |0h 30m |
 |Marko Vranjes @12402384        |2025-01-18 22:13:31.751|Issue        |65 |3h 00m |
 |Marko Vranjes @12402384        |2025-01-18 21:56:00.756|Issue        |44 |5h 00m |
 |Ilija Kulic @12433704          |2025-01-18 17:11:49.569|Merge Request|31 |0h 30m |
