@@ -15,19 +15,20 @@
 |2024-52|0h 45m                   |0h 00m                            |3h 30m                  |0h 00m                     |4h 00m                    |6h 00m                  |
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
 |2025-02|11h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
-|2025-03|27h 45m                  |2h 15m                            |13h 45m                 |21h 55m                    |22h 30m                   |13h 10m                 |
+|2025-03|28h 30m                  |2h 15m                            |13h 45m                 |21h 55m                    |22h 30m                   |13h 10m                 |
+|2025-04|0h 00m                   |0h 00m                            |0h 00m                  |0h 00m                     |0h 00m                    |7h 10m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 568h 15m
+* **total spent**: 576h 10m
 
-* **Josef Rabmer @11911128**: 105h 25m
+* **Josef Rabmer @11911128**: 106h 10m
 * **Alexander Stromberger @11915290**: 96h 55m
 * **Alex Ploner @12024704**: 89h 10m
 * **Leonhard Ender @12027408**: 81h 15m
 * **Marko Vranjes @12402384**: 95h 00m
-* **Ilija Kulic @12433704**: 100h 30m
+* **Ilija Kulic @12433704**: 107h 40m
 
 ### ISSUES
 
@@ -114,8 +115,8 @@
 
 |iid|title                                                                        |spent  |total estimate|
 |---|---                                                                          |---    |---           |
-|45 |Resolve "Some rooms do not have a boundary"                                  |0h 30m |0h 00m        |
-|44 |Resolve "Employees with no Office assigned to Wall Cavity"                   |2h 10m |0h 00m        |
+|45 |Resolve "Some rooms do not have a boundary"                                  |7h 30m |0h 00m        |
+|44 |Resolve "Employees with no Office assigned to Wall Cavity"                   |2h 20m |0h 00m        |
 |43 |Draft: TUWien Veranstalltungskalender Importer                               |0h 00m |0h 00m        |
 |42 |Backend enum fix                                                             |0h 00m |0h 00m        |
 |41 |Importer fails to merge objects - fix backed importing config                |4h 40m |0h 00m        |
@@ -127,7 +128,7 @@
 |35 |Resolve "Person Search Frontend"                                             |0h 55m |0h 00m        |
 |34 |Fix python library version in importer service                               |2h 00m |0h 00m        |
 |33 |Implemented Personal Calendar API                                            |1h 45m |0h 00m        |
-|32 |Resolve "Frontend: Explore Page"                                             |4h 40m |0h 00m        |
+|32 |Resolve "Frontend: Explore Page"                                             |5h 25m |0h 00m        |
 |31 |Resolve "Fetch Wing and Building Geoobject for Room Info Window + People"    |4h 30m |0h 00m        |
 |30 |Mensa Importer                                                               |2h 30m |0h 00m        |
 |29 |Resolve "Importer service person data"                                       |9h 05m |0h 00m        |
@@ -164,6 +165,9 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Ilija Kulic @12433704          |2025-01-20 00:25:16.646|Merge Request|44 |0h 10m |
+|Ilija Kulic @12433704          |2025-01-20 00:21:21.432|Merge Request|45 |7h 00m |
+|Josef Rabmer @11911128         |2025-01-19 23:21:32.409|Merge Request|32 |0h 45m |
 |Josef Rabmer @11911128         |2025-01-19 22:00:56.924|Issue        |71 |2h 00m |
 |Alex Ploner @12024704          |2025-01-19 19:58:36.014|Issue        |70 |2h 15m |
 |Josef Rabmer @11911128         |2025-01-19 19:45:02.982|Merge Request|44 |0h 10m |
