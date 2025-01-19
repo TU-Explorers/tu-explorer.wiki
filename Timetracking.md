@@ -15,16 +15,16 @@
 |2024-52|0h 45m                   |0h 00m                            |3h 30m                  |0h 00m                     |4h 00m                    |6h 00m                  |
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
 |2025-02|11h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
-|2025-03|25h 35m                  |2h 15m                            |11h 30m                 |21h 55m                    |22h 30m                   |13h 10m                 |
+|2025-03|25h 45m                  |2h 15m                            |13h 45m                 |21h 55m                    |22h 30m                   |13h 10m                 |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 563h 50m
+* **total spent**: 566h 15m
 
-* **Josef Rabmer @11911128**: 103h 15m
+* **Josef Rabmer @11911128**: 103h 25m
 * **Alexander Stromberger @11915290**: 96h 55m
-* **Alex Ploner @12024704**: 86h 55m
+* **Alex Ploner @12024704**: 89h 10m
 * **Leonhard Ender @12027408**: 81h 15m
 * **Marko Vranjes @12402384**: 95h 00m
 * **Ilija Kulic @12433704**: 100h 30m
@@ -43,7 +43,7 @@
 |73 |Fix python library version in importer service                 |0h 00m |0h 00m        |
 |72 |Room Info Window: Fix Display Building Name and Wing           |0h 00m |0h 00m        |
 |71 |Search for room by lecture                                     |0h 00m |0h 00m        |
-|70 |TUW Veranstaltungskalender Import                              |8h 30m |0h 00m        |
+|70 |TUW Veranstaltungskalender Import                              |10h 45m|0h 00m        |
 |69 |Routing UI                                                     |12h 00m|0h 00m        |
 |68 |Room Info Window: Display room schedule                        |0h 00m |0h 00m        |
 |67 |Room Share Link                                                |9h 00m |0h 00m        |
@@ -115,7 +115,7 @@
 |iid|title                                                                        |spent  |total estimate|
 |---|---                                                                          |---    |---           |
 |45 |Resolve "Some rooms do not have a boundary"                                  |0h 30m |0h 00m        |
-|44 |Resolve "Employees with no Office assigned to Wall Cavity"                   |2h 00m |0h 00m        |
+|44 |Resolve "Employees with no Office assigned to Wall Cavity"                   |2h 10m |0h 00m        |
 |43 |Draft: TUWien Veranstalltungskalender Importer                               |0h 00m |0h 00m        |
 |42 |Backend enum fix                                                             |0h 00m |0h 00m        |
 |41 |Importer fails to merge objects - fix backed importing config                |4h 40m |0h 00m        |
@@ -164,6 +164,8 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Alex Ploner @12024704          |2025-01-19 19:58:36.014|Issue        |70 |2h 15m |
+|Josef Rabmer @11911128         |2025-01-19 19:45:02.982|Merge Request|44 |0h 10m |
 |Leonhard Ender @12027408       |2025-01-19 19:11:43.492|Merge Request|32 |1h 00m |
 |Marko Vranjes @12402384        |2025-01-19 19:09:57.143|Issue        |44 |2h 00m |
 |Leonhard Ender @12027408       |2025-01-19 19:08:46.879|Merge Request|38 |0h 30m |
