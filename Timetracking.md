@@ -34,6 +34,7 @@
 
 |iid|title                                                          |spent  |total estimate|
 |---|---                                                            |---    |---           |
+|81 |Create and specify manual test cases                           |0h 00m |0h 00m        |
 |80 |Missing Floors                                                 |0h 00m |0h 00m        |
 |79 |Path Tracing Arsenal and Atomic Institute                      |2h 00m |0h 00m        |
 |78 |Some rooms do not have a boundary                              |5h 25m |0h 00m        |
