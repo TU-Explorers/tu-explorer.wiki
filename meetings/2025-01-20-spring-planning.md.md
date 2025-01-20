@@ -1,6 +1,7 @@
 ---
 title: 01/20 Sprint Planning CW4
 ---
+
 # Sprint Planning, Week 4
 
 January 20th, 2025, 18:30 - 20:00
@@ -23,6 +24,7 @@ Attendance:
 - Routing UI: Is implemented, but getting a UI rework this week
 - Routing Backend: Atominstitut + Arsenal added, everything should work now
 - TUW Veranstaltungskalender Import: Done, in review now
+- Room sharing is done & merged
 
 ### Planning for Next Sprint:
 - search by lecture & room schedule get implemented by importing events
