@@ -16,19 +16,19 @@
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
 |2025-02|11h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
 |2025-03|28h 30m                  |2h 15m                            |13h 45m                 |21h 55m                    |22h 30m                   |13h 10m                 |
-|2025-04|0h 00m                   |2h 00m                            |0h 30m                  |4h 30m                     |3h 00m                    |7h 10m                  |
+|2025-04|0h 00m                   |2h 00m                            |0h 30m                  |4h 30m                     |3h 00m                    |8h 10m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 586h 10m
+* **total spent**: 587h 10m
 
 * **Josef Rabmer @11911128**: 106h 10m
 * **Alexander Stromberger @11915290**: 98h 55m
 * **Alex Ploner @12024704**: 89h 40m
 * **Leonhard Ender @12027408**: 85h 45m
 * **Marko Vranjes @12402384**: 98h 00m
-* **Ilija Kulic @12433704**: 107h 40m
+* **Ilija Kulic @12433704**: 108h 40m
 
 ### ISSUES
 
@@ -117,7 +117,7 @@
 |---|---                                                                          |---    |---           |
 |45 |Resolve "Some rooms do not have a boundary"                                  |7h 30m |0h 00m        |
 |44 |Resolve "Employees with no Office assigned to Wall Cavity"                   |2h 20m |0h 00m        |
-|43 |Draft: TUWien Veranstalltungskalender Importer                               |0h 00m |0h 00m        |
+|43 |TUWien Veranstalltungskalender Importer                                      |0h 00m |0h 00m        |
 |42 |Backend enum fix                                                             |0h 00m |0h 00m        |
 |41 |Importer fails to merge objects - fix backed importing config                |4h 40m |0h 00m        |
 |40 |fix building search results                                                  |1h 00m |0h 00m        |
@@ -129,7 +129,7 @@
 |34 |Fix python library version in importer service                               |2h 00m |0h 00m        |
 |33 |Implemented Personal Calendar API                                            |1h 45m |0h 00m        |
 |32 |Resolve "Frontend: Explore Page"                                             |5h 55m |0h 00m        |
-|31 |Resolve "Fetch Wing and Building Geoobject for Room Info Window + People"    |4h 30m |0h 00m        |
+|31 |Resolve "Fetch Wing and Building Geoobject for Room Info Window + People"    |5h 30m |0h 00m        |
 |30 |Mensa Importer                                                               |2h 30m |0h 00m        |
 |29 |Resolve "Importer service person data"                                       |9h 05m |0h 00m        |
 |28 |Resolve "Verify backend against spec and propose spec additions"             |0h 30m |0h 00m        |
@@ -165,6 +165,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Ilija Kulic @12433704          |2025-01-20 17:36:07.317|Merge Request|31 |1h 00m |
 |Alexander Stromberger @11915290|2025-01-20 15:22:05.595|Issue        |79 |2h 00m |
 |Leonhard Ender @12027408       |2025-01-20 14:49:01.790|Issue        |71 |2h 00m |
 |Leonhard Ender @12027408       |2025-01-20 12:18:21.489|Merge Request|32 |0h 30m |
