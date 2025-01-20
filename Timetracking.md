@@ -16,14 +16,14 @@
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
 |2025-02|11h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
 |2025-03|28h 30m                  |2h 15m                            |13h 45m                 |21h 55m                    |22h 30m                   |13h 10m                 |
-|2025-04|0h 00m                   |4h 00m                            |0h 30m                  |5h 00m                     |5h 30m                    |8h 10m                  |
+|2025-04|2h 30m                   |4h 00m                            |0h 30m                  |5h 00m                     |5h 30m                    |8h 10m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 592h 10m
+* **total spent**: 594h 40m
 
-* **Josef Rabmer @11911128**: 106h 10m
+* **Josef Rabmer @11911128**: 108h 40m
 * **Alexander Stromberger @11915290**: 100h 55m
 * **Alex Ploner @12024704**: 89h 40m
 * **Leonhard Ender @12027408**: 86h 15m
@@ -114,7 +114,7 @@
 |7  |Document Testing Strategy                                      |1h 30m |0h 00m        |
 |6  |Information Slider Prototype                                   |0h 00m |0h 00m        |
 |5  |Floor Change UI Prototype                                      |0h 00m |0h 00m        |
-|4  |Internal Meetings                                              |57h 10m|0h 00m        |
+|4  |Internal Meetings                                              |59h 40m|0h 00m        |
 |3  |Management Reviews (MR)                                        |12h 00m|0h 00m        |
 |2  |Project Proposal                                               |56h 15m|0h 00m        |
 |1  |Weekly Standups (Jour Fixe)                                    |30h 10m|0h 00m        |
@@ -174,6 +174,7 @@
 
 |user                           |date                   |type         |iid|time   |
 |---                            |---                    |---          |---|---    |
+|Josef Rabmer @11911128         |2025-01-20 19:56:37.762|Issue        |4  |2h 30m |
 |Marko Vranjes @12402384        |2025-01-20 19:56:01.288|Issue        |4  |2h 30m |
 |Alexander Stromberger @11915290|2025-01-20 19:55:59.034|Issue        |4  |2h 00m |
 |Leonhard Ender @12027408       |2025-01-20 19:54:22.787|Issue        |4  |-1h 00m|
