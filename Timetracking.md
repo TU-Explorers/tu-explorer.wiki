@@ -34,6 +34,8 @@
 
 |iid|title                                                          |spent  |total estimate|
 |---|---                                                            |---    |---           |
+|83 |Test Coverage Frontend                                         |0h 00m |0h 00m        |
+|82 |Test Coverage Backend                                          |0h 00m |0h 00m        |
 |81 |Create and specify manual test cases                           |0h 00m |0h 00m        |
 |80 |Missing Floors                                                 |0h 00m |0h 00m        |
 |79 |Path Tracing Arsenal and Atomic Institute                      |2h 00m |0h 00m        |
