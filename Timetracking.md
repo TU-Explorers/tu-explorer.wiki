@@ -34,6 +34,7 @@
 
 |iid|title                                                          |spent  |total estimate|
 |---|---                                                            |---    |---           |
+|84 |Import room schedule                                           |0h 00m |0h 00m        |
 |83 |Test Coverage Frontend                                         |0h 00m |0h 00m        |
 |82 |Test Coverage Backend                                          |0h 00m |0h 00m        |
 |81 |Create and specify manual test cases                           |0h 00m |0h 00m        |
