@@ -34,6 +34,7 @@
 
 |iid|title                                                          |spent  |total estimate|
 |---|---                                                            |---    |---           |
+|87 |Room Info Pictures                                             |0h 00m |0h 00m        |
 |86 |Room Info Window UI Rework                                     |0h 00m |0h 00m        |
 |85 |Activate Links in Room Info Window                             |0h 00m |0h 00m        |
 |84 |Import room schedule                                           |0h 00m |0h 00m        |
