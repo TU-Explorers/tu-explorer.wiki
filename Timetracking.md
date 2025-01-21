@@ -16,17 +16,17 @@
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
 |2025-02|11h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
 |2025-03|28h 30m                  |2h 15m                            |13h 45m                 |21h 55m                    |22h 30m                   |13h 10m                 |
-|2025-04|2h 30m                   |4h 00m                            |3h 00m                  |7h 00m                     |5h 30m                    |11h 00m                 |
+|2025-04|2h 30m                   |4h 00m                            |7h 30m                  |11h 00m                    |5h 30m                    |11h 00m                 |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 602h 00m
+* **total spent**: 610h 30m
 
 * **Josef Rabmer @11911128**: 108h 40m
 * **Alexander Stromberger @11915290**: 100h 55m
-* **Alex Ploner @12024704**: 92h 10m
-* **Leonhard Ender @12027408**: 88h 15m
+* **Alex Ploner @12024704**: 96h 40m
+* **Leonhard Ender @12027408**: 92h 15m
 * **Marko Vranjes @12402384**: 100h 30m
 * **Ilija Kulic @12433704**: 111h 30m
 
@@ -53,7 +53,7 @@
 |72 |Room Info Window: Fix Display Building Name and Wing           |0h 00m |0h 00m        |
 |71 |Search for room by lecture                                     |6h 00m |0h 00m        |
 |70 |TUW Veranstaltungskalender Import                              |11h 15m|0h 00m        |
-|69 |Routing UI                                                     |12h 00m|0h 00m        |
+|69 |Routing UI                                                     |15h 00m|0h 00m        |
 |68 |Room Info Window: Display room schedule                        |0h 00m |0h 00m        |
 |67 |Room Share Link                                                |9h 00m |0h 00m        |
 |66 |Indoor Routing Analysis                                        |10h 00m|0h 00m        |
@@ -123,6 +123,7 @@
 
 |iid|title                                                                        |spent  |total estimate|
 |---|---                                                                          |---    |---           |
+|47 |Draft: Room Info Window UI Rework                                            |4h 30m |0h 00m        |
 |46 |Draft: Routing Service                                                       |0h 00m |0h 00m        |
 |45 |Resolve "Some rooms do not have a boundary"                                  |7h 50m |0h 00m        |
 |44 |Resolve "Employees with no Office assigned to Wall Cavity"                   |2h 20m |0h 00m        |
@@ -137,7 +138,7 @@
 |35 |Resolve "Person Search Frontend"                                             |0h 55m |0h 00m        |
 |34 |Fix python library version in importer service                               |2h 00m |0h 00m        |
 |33 |Implemented Personal Calendar API                                            |1h 45m |0h 00m        |
-|32 |Resolve "Frontend: Explore Page"                                             |5h 55m |0h 00m        |
+|32 |Resolve "Frontend: Explore Page"                                             |6h 55m |0h 00m        |
 |31 |Resolve "Fetch Wing and Building Geoobject for Room Info Window + People"    |5h 30m |0h 00m        |
 |30 |Mensa Importer                                                               |2h 30m |0h 00m        |
 |29 |Resolve "Importer service person data"                                       |9h 05m |0h 00m        |
@@ -174,6 +175,9 @@
 
 |user                           |date                   |type         |iid|time    |
 |---                            |---                    |---          |---|---     |
+|Leonhard Ender @12027408       |2025-01-21 17:44:58.250|Issue        |69 |3h 00m  |
+|Alex Ploner @12024704          |2025-01-21 17:23:56.256|Merge Request|47 |4h 30m  |
+|Leonhard Ender @12027408       |2025-01-21 13:54:50.491|Merge Request|32 |1h 00m  |
 |Alex Ploner @12024704          |2025-01-21 09:19:08.549|Issue        |4  |2h 30m  |
 |Ilija Kulic @12433704          |2025-01-20 22:56:21.685|Merge Request|45 |0h 20m  |
 |Ilija Kulic @12433704          |2025-01-20 20:16:21.722|Issue        |4  |2h 30m  |
