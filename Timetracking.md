@@ -16,16 +16,16 @@
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
 |2025-02|11h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
 |2025-03|28h 30m                  |2h 15m                            |13h 45m                 |21h 55m                    |22h 30m                   |13h 10m                 |
-|2025-04|2h 30m                   |4h 00m                            |0h 30m                  |7h 00m                     |5h 30m                    |11h 00m                 |
+|2025-04|2h 30m                   |4h 00m                            |3h 00m                  |7h 00m                     |5h 30m                    |11h 00m                 |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 599h 30m
+* **total spent**: 602h 00m
 
 * **Josef Rabmer @11911128**: 108h 40m
 * **Alexander Stromberger @11915290**: 100h 55m
-* **Alex Ploner @12024704**: 89h 40m
+* **Alex Ploner @12024704**: 92h 10m
 * **Leonhard Ender @12027408**: 88h 15m
 * **Marko Vranjes @12402384**: 100h 30m
 * **Ilija Kulic @12433704**: 111h 30m
@@ -114,7 +114,7 @@
 |7  |Document Testing Strategy                                      |1h 30m |0h 00m        |
 |6  |Information Slider Prototype                                   |0h 00m |0h 00m        |
 |5  |Floor Change UI Prototype                                      |0h 00m |0h 00m        |
-|4  |Internal Meetings                                              |64h 10m|0h 00m        |
+|4  |Internal Meetings                                              |66h 40m|0h 00m        |
 |3  |Management Reviews (MR)                                        |12h 00m|0h 00m        |
 |2  |Project Proposal                                               |56h 15m|0h 00m        |
 |1  |Weekly Standups (Jour Fixe)                                    |30h 10m|0h 00m        |
@@ -174,6 +174,7 @@
 
 |user                           |date                   |type         |iid|time    |
 |---                            |---                    |---          |---|---     |
+|Alex Ploner @12024704          |2025-01-21 09:19:08.549|Issue        |4  |2h 30m  |
 |Ilija Kulic @12433704          |2025-01-20 22:56:21.685|Merge Request|45 |0h 20m  |
 |Ilija Kulic @12433704          |2025-01-20 20:16:21.722|Issue        |4  |2h 30m  |
 |Leonhard Ender @12027408       |2025-01-20 19:58:19.095|Issue        |4  |2h 30m  |
