@@ -34,6 +34,7 @@
 
 |iid|title                                                          |spent  |total estimate|
 |---|---                                                            |---    |---           |
+|90 |IOS Zooming when clicking on search bar issue                  |0h 00m |0h 00m        |
 |89 |disable map rotation                                           |0h 00m |0h 00m        |
 |88 |Improve Share Link                                             |0h 00m |0h 00m        |
 |87 |Room Info Pictures                                             |0h 00m |0h 00m        |
