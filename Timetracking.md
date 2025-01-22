@@ -16,15 +16,15 @@
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
 |2025-02|11h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
 |2025-03|28h 30m                  |2h 15m                            |13h 45m                 |21h 55m                    |22h 30m                   |13h 10m                 |
-|2025-04|2h 30m                   |4h 00m                            |9h 30m                  |11h 00m                    |5h 30m                    |11h 00m                 |
+|2025-04|2h 30m                   |6h 00m                            |9h 30m                  |11h 00m                    |5h 30m                    |11h 00m                 |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 612h 30m
+* **total spent**: 614h 30m
 
 * **Josef Rabmer @11911128**: 108h 40m
-* **Alexander Stromberger @11915290**: 100h 55m
+* **Alexander Stromberger @11915290**: 102h 55m
 * **Alex Ploner @12024704**: 98h 40m
 * **Leonhard Ender @12027408**: 92h 15m
 * **Marko Vranjes @12402384**: 100h 30m
@@ -115,7 +115,7 @@
 |7  |Document Testing Strategy                                      |1h 30m |0h 00m        |
 |6  |Information Slider Prototype                                   |0h 00m |0h 00m        |
 |5  |Floor Change UI Prototype                                      |0h 00m |0h 00m        |
-|4  |Internal Meetings                                              |66h 40m|0h 00m        |
+|4  |Internal Meetings                                              |68h 40m|0h 00m        |
 |3  |Management Reviews (MR)                                        |12h 00m|0h 00m        |
 |2  |Project Proposal                                               |56h 15m|0h 00m        |
 |1  |Weekly Standups (Jour Fixe)                                    |30h 10m|0h 00m        |
@@ -177,6 +177,7 @@
 
 |user                           |date                   |type         |iid|time    |
 |---                            |---                    |---          |---|---     |
+|Alexander Stromberger @11915290|2025-01-22 22:48:19.066|Issue        |4  |2h 00m  |
 |Alex Ploner @12024704          |2025-01-22 13:01:27.466|Issue        |81 |2h 00m  |
 |Alex Ploner @12024704          |2025-01-22 09:27:33.982|Issue        |86 |4h 30m  |
 |Alex Ploner @12024704          |2025-01-22 09:27:15.092|Merge Request|47 |-4h -30m|
