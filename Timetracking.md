@@ -34,6 +34,7 @@
 
 |iid|title                                                          |spent  |total estimate|
 |---|---                                                            |---    |---           |
+|89 |disable map rotation                                           |0h 00m |0h 00m        |
 |88 |Improve Share Link                                             |0h 00m |0h 00m        |
 |87 |Room Info Pictures                                             |0h 00m |0h 00m        |
 |86 |Room Info Window UI Rework                                     |4h 30m |0h 00m        |
