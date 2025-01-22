@@ -16,16 +16,16 @@
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
 |2025-02|11h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
 |2025-03|28h 30m                  |2h 15m                            |13h 45m                 |21h 55m                    |22h 30m                   |13h 10m                 |
-|2025-04|2h 30m                   |4h 00m                            |7h 30m                  |11h 00m                    |5h 30m                    |11h 00m                 |
+|2025-04|2h 30m                   |4h 00m                            |9h 30m                  |11h 00m                    |5h 30m                    |11h 00m                 |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 610h 30m
+* **total spent**: 612h 30m
 
 * **Josef Rabmer @11911128**: 108h 40m
 * **Alexander Stromberger @11915290**: 100h 55m
-* **Alex Ploner @12024704**: 96h 40m
+* **Alex Ploner @12024704**: 98h 40m
 * **Leonhard Ender @12027408**: 92h 15m
 * **Marko Vranjes @12402384**: 100h 30m
 * **Ilija Kulic @12433704**: 111h 30m
@@ -41,7 +41,7 @@
 |84 |Import room schedule                                           |0h 00m |0h 00m        |
 |83 |Test Coverage Frontend                                         |0h 00m |0h 00m        |
 |82 |Test Coverage Backend                                          |0h 00m |0h 00m        |
-|81 |Create and specify manual test cases                           |0h 00m |0h 00m        |
+|81 |Create and specify manual test cases                           |2h 00m |0h 00m        |
 |80 |Missing Floors                                                 |0h 00m |0h 00m        |
 |79 |Path Tracing Arsenal and Atomic Institute                      |2h 00m |0h 00m        |
 |78 |Some rooms do not have a boundary                              |5h 25m |0h 00m        |
@@ -176,6 +176,7 @@
 
 |user                           |date                   |type         |iid|time    |
 |---                            |---                    |---          |---|---     |
+|Alex Ploner @12024704          |2025-01-22 13:01:27.466|Issue        |81 |2h 00m  |
 |Alex Ploner @12024704          |2025-01-22 09:27:33.982|Issue        |86 |4h 30m  |
 |Alex Ploner @12024704          |2025-01-22 09:27:15.092|Merge Request|47 |-4h -30m|
 |Leonhard Ender @12027408       |2025-01-21 17:44:58.250|Issue        |69 |3h 00m  |
