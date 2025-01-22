@@ -36,7 +36,7 @@
 |---|---                                                            |---    |---           |
 |88 |Improve Share Link                                             |0h 00m |0h 00m        |
 |87 |Room Info Pictures                                             |0h 00m |0h 00m        |
-|86 |Room Info Window UI Rework                                     |0h 00m |0h 00m        |
+|86 |Room Info Window UI Rework                                     |4h 30m |0h 00m        |
 |85 |Activate Links in Room Info Window                             |0h 00m |0h 00m        |
 |84 |Import room schedule                                           |0h 00m |0h 00m        |
 |83 |Test Coverage Frontend                                         |0h 00m |0h 00m        |
@@ -123,7 +123,8 @@
 
 |iid|title                                                                        |spent  |total estimate|
 |---|---                                                                          |---    |---           |
-|47 |Draft: Room Info Window UI Rework                                            |4h 30m |0h 00m        |
+|48 |Draft: Resolve "Fix eventual k8s deployment issues"                          |0h 00m |0h 00m        |
+|47 |Draft: Room Info Window UI Rework                                            |0h 00m |0h 00m        |
 |46 |Draft: Routing Service                                                       |0h 00m |0h 00m        |
 |45 |Resolve "Some rooms do not have a boundary"                                  |7h 50m |0h 00m        |
 |44 |Resolve "Employees with no Office assigned to Wall Cavity"                   |2h 20m |0h 00m        |
@@ -175,6 +176,8 @@
 
 |user                           |date                   |type         |iid|time    |
 |---                            |---                    |---          |---|---     |
+|Alex Ploner @12024704          |2025-01-22 09:27:33.982|Issue        |86 |4h 30m  |
+|Alex Ploner @12024704          |2025-01-22 09:27:15.092|Merge Request|47 |-4h -30m|
 |Leonhard Ender @12027408       |2025-01-21 17:44:58.250|Issue        |69 |3h 00m  |
 |Alex Ploner @12024704          |2025-01-21 17:23:56.256|Merge Request|47 |4h 30m  |
 |Leonhard Ender @12027408       |2025-01-21 13:54:50.491|Merge Request|32 |1h 00m  |
