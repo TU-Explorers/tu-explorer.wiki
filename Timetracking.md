@@ -127,6 +127,7 @@
 
 |iid|title                                                                        |spent  |total estimate|
 |---|---                                                                          |---    |---           |
+|50 |Resolve "Explore page design fix"                                            |0h 00m |0h 00m        |
 |49 |Draft: Resolve "Explore page design fix"                                     |0h 00m |0h 00m        |
 |48 |Draft: Resolve "Fix eventual k8s deployment issues"                          |0h 00m |0h 00m        |
 |47 |Draft: Room Info Window UI Rework                                            |0h 00m |0h 00m        |
