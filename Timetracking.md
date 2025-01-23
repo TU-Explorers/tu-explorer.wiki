@@ -16,17 +16,17 @@
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
 |2025-02|11h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
 |2025-03|28h 30m                  |2h 15m                            |13h 45m                 |21h 55m                    |22h 30m                   |13h 10m                 |
-|2025-04|9h 00m                   |6h 00m                            |9h 30m                  |15h 00m                    |5h 30m                    |11h 00m                 |
+|2025-04|9h 00m                   |6h 00m                            |9h 30m                  |16h 00m                    |5h 30m                    |11h 00m                 |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 625h 00m
+* **total spent**: 626h 00m
 
 * **Josef Rabmer @11911128**: 115h 10m
 * **Alexander Stromberger @11915290**: 102h 55m
 * **Alex Ploner @12024704**: 98h 40m
-* **Leonhard Ender @12027408**: 96h 15m
+* **Leonhard Ender @12027408**: 97h 15m
 * **Marko Vranjes @12402384**: 100h 30m
 * **Ilija Kulic @12433704**: 111h 30m
 
@@ -61,7 +61,7 @@
 |72 |Room Info Window: Fix Display Building Name and Wing           |0h 00m |0h 00m        |
 |71 |Search for room by lecture                                     |6h 00m |0h 00m        |
 |70 |TUW Veranstaltungskalender Import                              |11h 15m|0h 00m        |
-|69 |Routing UI                                                     |16h 00m|0h 00m        |
+|69 |Routing UI                                                     |17h 00m|0h 00m        |
 |68 |Room Info Window: Display room schedule                        |0h 00m |0h 00m        |
 |67 |Room Share Link                                                |9h 00m |0h 00m        |
 |66 |Indoor Routing Analysis                                        |10h 00m|0h 00m        |
@@ -186,6 +186,7 @@
 
 |user                           |date                   |type         |iid|time    |
 |---                            |---                    |---          |---|---     |
+|Leonhard Ender @12027408       |2025-01-23 23:15:46.361|Issue        |69 |1h 00m  |
 |Josef Rabmer @11911128         |2025-01-23 22:51:43.936|Merge Request|48 |2h 00m  |
 |Leonhard Ender @12027408       |2025-01-23 18:22:32.530|Issue        |69 |1h 00m  |
 |Josef Rabmer @11911128         |2025-01-23 10:42:36.006|Issue        |56 |0h 30m  |
