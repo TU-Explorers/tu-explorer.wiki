@@ -2,6 +2,8 @@ We deploy our application to the k8s cluster provided by the lecture team. The l
 
 [https://24ws-ase-pr-qse-08.apps.student.inso-w.at/](https://24ws-ase-pr-qse-08.apps.student.inso-w.at/)
 
+To trigger the deployment, use the Gitlab Pipeline Screen and manually create a new pipeline on the branch you want to deploy. Choose between "test", "build" and "deploy" depending on what you want to achieve. 
+
 # Interactive Terminal
 As part of the k8s deployment, we got access to a properly secured (OAuth integration with GitLab) instance of VS Code / Gitpod hosted in the k8s cluster. We can use the built-in terminal to launch arbitrary `kubectl` commands. We can also edit ephemeral files in the editor but these will disappear if the pod crashes. For more info see Section Interactivity [here](https://reset.inso.tuwien.ac.at/repo/pub/instructions/-/wikis/k8s-ADVANCED).
 
