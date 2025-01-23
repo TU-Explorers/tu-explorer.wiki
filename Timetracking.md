@@ -16,14 +16,14 @@
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
 |2025-02|11h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
 |2025-03|28h 30m                  |2h 15m                            |13h 45m                 |21h 55m                    |22h 30m                   |13h 10m                 |
-|2025-04|7h 00m                   |6h 00m                            |9h 30m                  |15h 00m                    |5h 30m                    |11h 00m                 |
+|2025-04|9h 00m                   |6h 00m                            |9h 30m                  |15h 00m                    |5h 30m                    |11h 00m                 |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 623h 00m
+* **total spent**: 625h 00m
 
-* **Josef Rabmer @11911128**: 113h 10m
+* **Josef Rabmer @11911128**: 115h 10m
 * **Alexander Stromberger @11915290**: 102h 55m
 * **Alex Ploner @12024704**: 98h 40m
 * **Leonhard Ender @12027408**: 96h 15m
@@ -133,7 +133,7 @@
 |---|---                                                                          |---    |---           |
 |50 |Resolve "Explore page design fix"                                            |0h 00m |0h 00m        |
 |49 |Draft: Resolve "Explore page design fix"                                     |0h 00m |0h 00m        |
-|48 |Draft: Resolve "Fix eventual k8s deployment issues"                          |0h 00m |0h 00m        |
+|48 |Resolve "Fix eventual k8s deployment issues"                                 |2h 00m |0h 00m        |
 |47 |Draft: Room Info Window UI Rework                                            |0h 00m |0h 00m        |
 |46 |Draft: Routing Service                                                       |0h 00m |0h 00m        |
 |45 |Resolve "Some rooms do not have a boundary"                                  |7h 50m |0h 00m        |
@@ -186,6 +186,7 @@
 
 |user                           |date                   |type         |iid|time    |
 |---                            |---                    |---          |---|---     |
+|Josef Rabmer @11911128         |2025-01-23 22:51:43.936|Merge Request|48 |2h 00m  |
 |Leonhard Ender @12027408       |2025-01-23 18:22:32.530|Issue        |69 |1h 00m  |
 |Josef Rabmer @11911128         |2025-01-23 10:42:36.006|Issue        |56 |0h 30m  |
 |Leonhard Ender @12027408       |2025-01-22 23:24:52.396|Issue        |89 |1h 00m  |
