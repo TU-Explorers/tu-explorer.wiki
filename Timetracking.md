@@ -34,6 +34,7 @@
 
 |iid|title                                                          |spent  |total estimate|
 |---|---                                                            |---    |---           |
+|94 |Add key presses to search bar                                  |0h 00m |0h 00m        |
 |93 |Set correct browser title and favicon                          |0h 00m |0h 00m        |
 |92 |Explore page design fix                                        |0h 00m |0h 00m        |
 |91 |Explore page design fix                                        |0h 00m |0h 00m        |
