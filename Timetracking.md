@@ -34,6 +34,7 @@
 
 |iid|title                                                          |spent  |total estimate|
 |---|---                                                            |---    |---           |
+|97 |Backup Google Cloud Deployment                                 |0h 00m |0h 00m        |
 |96 |Investigate Mobile experience                                  |0h 00m |0h 00m        |
 |95 |Clicking on a room shifts too far up                           |0h 00m |0h 00m        |
 |94 |Add key presses to search bar                                  |0h 00m |0h 00m        |
