@@ -34,6 +34,7 @@
 
 |iid|title                                                          |spent  |total estimate|
 |---|---                                                            |---    |---           |
+|99 |Some rooms don't have building id                              |0h 00m |0h 00m        |
 |98 |Page refresh on room info windows close                        |0h 00m |0h 00m        |
 |97 |Backup Google Cloud Deployment                                 |0h 00m |0h 00m        |
 |96 |Investigate Mobile experience                                  |0h 00m |0h 00m        |
@@ -133,6 +134,7 @@
 
 |iid|title                                                                        |spent  |total estimate|
 |---|---                                                                          |---    |---           |
+|51 |Draft: Room Info Pictures                                                    |0h 00m |0h 00m        |
 |50 |Resolve "Explore page design fix"                                            |0h 00m |0h 00m        |
 |49 |Draft: Resolve "Explore page design fix"                                     |0h 00m |0h 00m        |
 |48 |Resolve "Fix eventual k8s deployment issues"                                 |2h 00m |0h 00m        |
