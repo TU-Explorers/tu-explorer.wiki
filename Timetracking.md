@@ -34,6 +34,7 @@
 
 |iid|title                                                          |spent  |total estimate|
 |---|---                                                            |---    |---           |
+|100|Fetch events for explore page                                  |0h 00m |0h 00m        |
 |99 |Some rooms don't have building id                              |0h 00m |0h 00m        |
 |98 |Page refresh on room info windows close                        |0h 00m |0h 00m        |
 |97 |Backup Google Cloud Deployment                                 |0h 00m |0h 00m        |
