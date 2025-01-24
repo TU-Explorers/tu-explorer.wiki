@@ -122,7 +122,7 @@ describe('ExpandableText', () => {
 
 # System Testing
 
-With the system tests we want to make sure that the core functionality of our app work from the perspective of a user.
+With the system tests we want to make sure that the core functionality of our app work from the perspective of a user. To document in [[End To End Tests|Development/Testing-Strategy/End-To-End-Tests]]
 
 **Test structure**:
 
