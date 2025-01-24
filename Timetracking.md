@@ -16,19 +16,19 @@
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
 |2025-02|11h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
 |2025-03|28h 30m                  |2h 15m                            |13h 45m                 |21h 55m                    |22h 30m                   |13h 10m                 |
-|2025-04|9h 30m                   |8h 30m                            |12h 00m                 |16h 30m                    |6h 00m                    |12h 00m                 |
+|2025-04|9h 30m                   |8h 30m                            |12h 00m                 |16h 30m                    |6h 30m                    |15h 40m                 |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 633h 30m
+* **total spent**: 637h 40m
 
 * **Josef Rabmer @11911128**: 115h 40m
 * **Alexander Stromberger @11915290**: 105h 25m
 * **Alex Ploner @12024704**: 101h 10m
 * **Leonhard Ender @12027408**: 97h 45m
-* **Marko Vranjes @12402384**: 101h 00m
-* **Ilija Kulic @12433704**: 112h 30m
+* **Marko Vranjes @12402384**: 101h 30m
+* **Ilija Kulic @12433704**: 116h 10m
 
 ### ISSUES
 
@@ -41,7 +41,7 @@
 |95 |Clicking on a room shifts too far up                           |0h 00m |0h 00m        |
 |94 |Add key presses to search bar                                  |0h 00m |0h 00m        |
 |93 |Set correct browser title and favicon                          |0h 00m |0h 00m        |
-|92 |Explore page design fix                                        |0h 00m |0h 00m        |
+|92 |Explore page design fix                                        |0h 30m |0h 00m        |
 |91 |Explore page design fix                                        |0h 00m |0h 00m        |
 |90 |IOS Zooming when clicking on search bar issue                  |0h 00m |0h 00m        |
 |89 |disable map rotation                                           |1h 00m |0h 00m        |
@@ -134,8 +134,8 @@
 
 |iid|title                                                                        |spent  |total estimate|
 |---|---                                                                          |---    |---           |
-|52 |Draft: Some rooms don't have building id                                     |1h 00m |0h 00m        |
-|51 |Draft: Room Info Pictures                                                    |0h 00m |0h 00m        |
+|52 |Some rooms don't have building id                                            |1h 00m |0h 00m        |
+|51 |Draft: Room Info Pictures                                                    |3h 00m |0h 00m        |
 |50 |Resolve "Explore page design fix"                                            |0h 00m |0h 00m        |
 |49 |Draft: Resolve "Explore page design fix"                                     |0h 00m |0h 00m        |
 |48 |Resolve "Fix eventual k8s deployment issues"                                 |2h 00m |0h 00m        |
@@ -143,7 +143,7 @@
 |46 |Draft: Routing Service                                                       |0h 00m |0h 00m        |
 |45 |Resolve "Some rooms do not have a boundary"                                  |7h 50m |0h 00m        |
 |44 |Resolve "Employees with no Office assigned to Wall Cavity"                   |2h 20m |0h 00m        |
-|43 |TUWien Veranstalltungskalender Importer                                      |0h 00m |0h 00m        |
+|43 |TUWien Veranstalltungskalender Importer                                      |0h 40m |0h 00m        |
 |42 |Backend enum fix                                                             |0h 00m |0h 00m        |
 |41 |Importer fails to merge objects - fix backed importing config                |4h 40m |0h 00m        |
 |40 |fix building search results                                                  |1h 00m |0h 00m        |
@@ -191,6 +191,9 @@
 
 |user                           |date                   |type         |iid|time    |
 |---                            |---                    |---          |---|---     |
+|Marko Vranjes @12402384        |2025-01-24 21:31:49.504|Issue        |92 |0h 30m  |
+|Ilija Kulic @12433704          |2025-01-24 19:40:22.590|Merge Request|51 |3h 00m  |
+|Ilija Kulic @12433704          |2025-01-24 16:46:02.333|Merge Request|43 |0h 40m  |
 |Ilija Kulic @12433704          |2025-01-24 15:19:02.827|Merge Request|52 |1h 00m  |
 |Alex Ploner @12024704          |2025-01-24 13:23:57.376|Issue        |81 |2h 00m  |
 |Alexander Stromberger @11915290|2025-01-24 11:08:22.069|Issue        |1  |0h 30m  |
