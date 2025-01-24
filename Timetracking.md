@@ -34,6 +34,7 @@
 
 |iid|title                                                          |spent  |total estimate|
 |---|---                                                            |---    |---           |
+|98 |Page refresh on room info windows close                        |0h 00m |0h 00m        |
 |97 |Backup Google Cloud Deployment                                 |0h 00m |0h 00m        |
 |96 |Investigate Mobile experience                                  |0h 00m |0h 00m        |
 |95 |Clicking on a room shifts too far up                           |0h 00m |0h 00m        |
