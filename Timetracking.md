@@ -136,6 +136,7 @@
 
 |iid|title                                                                        |spent  |total estimate|
 |---|---                                                                          |---    |---           |
+|54 |Draft: add support for share ui                                              |0h 00m |0h 00m        |
 |53 |Draft: Resolve "Fetch events for explore page"                               |0h 00m |0h 00m        |
 |52 |Some rooms don't have building id                                            |1h 00m |0h 00m        |
 |51 |Draft: Room Info Pictures                                                    |3h 00m |0h 00m        |
