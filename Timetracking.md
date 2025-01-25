@@ -16,17 +16,17 @@
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
 |2025-02|11h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
 |2025-03|28h 30m                  |2h 15m                            |13h 45m                 |21h 55m                    |22h 30m                   |13h 10m                 |
-|2025-04|9h 30m                   |8h 30m                            |12h 25m                 |21h 15m                    |11h 30m                   |15h 40m                 |
+|2025-04|9h 30m                   |8h 30m                            |14h 25m                 |22h 15m                    |11h 30m                   |15h 40m                 |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 647h 50m
+* **total spent**: 650h 50m
 
 * **Josef Rabmer @11911128**: 115h 40m
 * **Alexander Stromberger @11915290**: 105h 25m
-* **Alex Ploner @12024704**: 101h 35m
-* **Leonhard Ender @12027408**: 102h 30m
+* **Alex Ploner @12024704**: 103h 35m
+* **Leonhard Ender @12027408**: 103h 30m
 * **Marko Vranjes @12402384**: 106h 30m
 * **Ilija Kulic @12433704**: 116h 10m
 
@@ -136,6 +136,7 @@
 
 |iid|title                                                                        |spent  |total estimate|
 |---|---                                                                          |---    |---           |
+|57 |Draft: Add key presses to search bar                                         |2h 00m |0h 00m        |
 |56 |Draft: Resolve "Import room schedule"                                        |0h 00m |0h 00m        |
 |55 |Resolve "Missing Floors"                                                     |0h 00m |0h 00m        |
 |54 |Draft: add support for share ui                                              |0h 00m |0h 00m        |
@@ -145,7 +146,7 @@
 |50 |Resolve "Explore page design fix"                                            |0h 00m |0h 00m        |
 |49 |Draft: Resolve "Explore page design fix"                                     |0h 00m |0h 00m        |
 |48 |Resolve "Fix eventual k8s deployment issues"                                 |2h 00m |0h 00m        |
-|47 |Draft: Room Info Window UI Rework                                            |0h 00m |0h 00m        |
+|47 |Room Info Window UI Rework                                                   |0h 00m |0h 00m        |
 |46 |Draft: Routing Service                                                       |0h 00m |0h 00m        |
 |45 |Resolve "Some rooms do not have a boundary"                                  |7h 50m |0h 00m        |
 |44 |Resolve "Employees with no Office assigned to Wall Cavity"                   |2h 20m |0h 00m        |
@@ -153,7 +154,7 @@
 |42 |Backend enum fix                                                             |0h 00m |0h 00m        |
 |41 |Importer fails to merge objects - fix backed importing config                |4h 40m |0h 00m        |
 |40 |fix building search results                                                  |1h 00m |0h 00m        |
-|39 |Draft: Resolve "Routing UI"                                                  |0h 00m |0h 00m        |
+|39 |Draft: Resolve "Routing UI"                                                  |1h 00m |0h 00m        |
 |38 |Resolve "Room Share Link"                                                    |1h 25m |0h 00m        |
 |37 |Resolve "Frontend does not work with environment variables"                  |0h 30m |0h 00m        |
 |36 |Resolve "Fix search issues with Buildings and Wings" and added Importer Tests|1h 15m |0h 00m        |
@@ -197,6 +198,8 @@
 
 |user                           |date                   |type         |iid|time    |
 |---                            |---                    |---          |---|---     |
+|Leonhard Ender @12027408       |2025-01-25 16:38:43.934|Merge Request|39 |1h 00m  |
+|Alex Ploner @12024704          |2025-01-25 16:29:10.254|Merge Request|57 |2h 00m  |
 |Marko Vranjes @12402384        |2025-01-25 14:15:17.152|Issue        |100|3h 00m  |
 |Alex Ploner @12024704          |2025-01-25 11:27:16.254|Merge Request|43 |0h 25m  |
 |Marko Vranjes @12402384        |2025-01-25 00:38:31.574|Issue        |100|2h 00m  |
