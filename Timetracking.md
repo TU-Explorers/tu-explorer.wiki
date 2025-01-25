@@ -16,16 +16,16 @@
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
 |2025-02|11h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
 |2025-03|28h 30m                  |2h 15m                            |13h 45m                 |21h 55m                    |22h 30m                   |13h 10m                 |
-|2025-04|9h 30m                   |8h 30m                            |12h 00m                 |21h 15m                    |8h 30m                    |15h 40m                 |
+|2025-04|9h 30m                   |8h 30m                            |12h 25m                 |21h 15m                    |8h 30m                    |15h 40m                 |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 644h 25m
+* **total spent**: 644h 50m
 
 * **Josef Rabmer @11911128**: 115h 40m
 * **Alexander Stromberger @11915290**: 105h 25m
-* **Alex Ploner @12024704**: 101h 10m
+* **Alex Ploner @12024704**: 101h 35m
 * **Leonhard Ender @12027408**: 102h 30m
 * **Marko Vranjes @12402384**: 103h 30m
 * **Ilija Kulic @12433704**: 116h 10m
@@ -149,7 +149,7 @@
 |46 |Draft: Routing Service                                                       |0h 00m |0h 00m        |
 |45 |Resolve "Some rooms do not have a boundary"                                  |7h 50m |0h 00m        |
 |44 |Resolve "Employees with no Office assigned to Wall Cavity"                   |2h 20m |0h 00m        |
-|43 |TUWien Veranstalltungskalender Importer                                      |0h 40m |0h 00m        |
+|43 |TUWien Veranstalltungskalender Importer                                      |1h 05m |0h 00m        |
 |42 |Backend enum fix                                                             |0h 00m |0h 00m        |
 |41 |Importer fails to merge objects - fix backed importing config                |4h 40m |0h 00m        |
 |40 |fix building search results                                                  |1h 00m |0h 00m        |
@@ -197,6 +197,7 @@
 
 |user                           |date                   |type         |iid|time    |
 |---                            |---                    |---          |---|---     |
+|Alex Ploner @12024704          |2025-01-25 11:27:16.254|Merge Request|43 |0h 25m  |
 |Marko Vranjes @12402384        |2025-01-25 00:38:31.574|Issue        |100|2h 00m  |
 |Leonhard Ender @12027408       |2025-01-24 23:59:24.820|Issue        |80 |0h 15m  |
 |Leonhard Ender @12027408       |2025-01-24 23:47:11.445|Issue        |101|0h 30m  |
