@@ -16,18 +16,18 @@
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
 |2025-02|11h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
 |2025-03|28h 30m                  |2h 15m                            |13h 45m                 |21h 55m                    |22h 30m                   |13h 10m                 |
-|2025-04|9h 30m                   |8h 30m                            |15h 25m                 |24h 50m                    |11h 30m                   |17h 40m                 |
+|2025-04|9h 30m                   |8h 30m                            |15h 25m                 |24h 50m                    |15h 30m                   |17h 40m                 |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 656h 25m
+* **total spent**: 660h 25m
 
 * **Josef Rabmer @11911128**: 115h 40m
 * **Alexander Stromberger @11915290**: 105h 25m
 * **Alex Ploner @12024704**: 104h 35m
 * **Leonhard Ender @12027408**: 106h 05m
-* **Marko Vranjes @12402384**: 106h 30m
+* **Marko Vranjes @12402384**: 110h 30m
 * **Ilija Kulic @12433704**: 118h 10m
 
 ### ISSUES
@@ -36,7 +36,7 @@
 |---|---                                                            |---    |---           |
 |102|Import does not succed for events in k8s cluster               |0h 00m |0h 00m        |
 |101|Support for Share API                                          |0h 30m |0h 00m        |
-|100|Fetch events for explore page                                  |5h 00m |0h 00m        |
+|100|Fetch events for explore page                                  |9h 00m |0h 00m        |
 |99 |Some rooms don't have building id                              |0h 00m |0h 00m        |
 |98 |Page refresh on room info windows close                        |0h 00m |0h 00m        |
 |97 |Backup Google Cloud Deployment                                 |0h 00m |0h 00m        |
@@ -137,7 +137,7 @@
 
 |iid|title                                                                        |spent  |total estimate|
 |---|---                                                                          |---    |---           |
-|59 |Draft: Resolve "Import does not succed for events in k8s cluster"            |0h 00m |0h 00m        |
+|59 |Resolve "Import does not succed for events in k8s cluster"                   |0h 00m |0h 00m        |
 |58 |Added initial implementation of the Event API in the backend                 |0h 00m |0h 00m        |
 |57 |Draft: Add key presses to search bar                                         |0h 00m |0h 00m        |
 |56 |Resolve "Import room schedule"                                               |0h 00m |0h 00m        |
@@ -201,6 +201,7 @@
 
 |user                           |date                   |type         |iid|time    |
 |---                            |---                    |---          |---|---     |
+|Marko Vranjes @12402384        |2025-01-25 23:18:28.068|Issue        |100|4h 00m  |
 |Leonhard Ender @12027408       |2025-01-25 22:25:23.895|Merge Request|55 |0h 15m  |
 |Leonhard Ender @12027408       |2025-01-25 22:11:43.028|Issue        |84 |2h 00m  |
 |Ilija Kulic @12433704          |2025-01-25 20:47:57.684|Merge Request|51 |2h 00m  |
