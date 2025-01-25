@@ -25,7 +25,7 @@ data:
 
 # Trigger new deployment
 
-To trigger a new deployment, use the Gitlab Pipeline Screen and manually create a new pipeline on the branch you want to deploy. Choose between "test", "build" and "deploy" depending on what you want to achieve. When pushing changes to master, a new deployment is always created.
+To trigger a new deployment, use the [Gitlab Pipeline Screen](https://reset.inso-world.com/repo/2024ws-ase-pr-group/24ws-ase-pr-qse-08/-/pipelines/new) and manually create a new pipeline on the branch you want to deploy. Choose between "test", "build" and "deploy" depending on what you want to achieve. When pushing changes to master, a new deployment is always created.
 
 ## Import Data
 
