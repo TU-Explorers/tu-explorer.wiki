@@ -138,7 +138,7 @@
 |---|---                                                                          |---    |---           |
 |58 |Added initial implementation of the Event API in the backend                 |0h 00m |0h 00m        |
 |57 |Draft: Add key presses to search bar                                         |0h 00m |0h 00m        |
-|56 |Draft: Resolve "Import room schedule"                                        |0h 00m |0h 00m        |
+|56 |Resolve "Import room schedule"                                               |0h 00m |0h 00m        |
 |55 |Resolve "Missing Floors"                                                     |0h 00m |0h 00m        |
 |54 |Draft: add support for share ui                                              |0h 20m |0h 00m        |
 |53 |Draft: Resolve "Fetch events for explore page"                               |0h 00m |0h 00m        |
