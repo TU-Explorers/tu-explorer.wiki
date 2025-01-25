@@ -16,17 +16,17 @@
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
 |2025-02|11h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
 |2025-03|28h 30m                  |2h 15m                            |13h 45m                 |21h 55m                    |22h 30m                   |13h 10m                 |
-|2025-04|9h 30m                   |8h 30m                            |15h 25m                 |24h 35m                    |11h 30m                   |17h 40m                 |
+|2025-04|9h 30m                   |8h 30m                            |15h 25m                 |24h 50m                    |11h 30m                   |17h 40m                 |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 656h 10m
+* **total spent**: 656h 25m
 
 * **Josef Rabmer @11911128**: 115h 40m
 * **Alexander Stromberger @11915290**: 105h 25m
 * **Alex Ploner @12024704**: 104h 35m
-* **Leonhard Ender @12027408**: 105h 50m
+* **Leonhard Ender @12027408**: 106h 05m
 * **Marko Vranjes @12402384**: 106h 30m
 * **Ilija Kulic @12433704**: 118h 10m
 
@@ -34,6 +34,7 @@
 
 |iid|title                                                          |spent  |total estimate|
 |---|---                                                            |---    |---           |
+|102|Import does not succed for events in k8s cluster               |0h 00m |0h 00m        |
 |101|Support for Share API                                          |0h 30m |0h 00m        |
 |100|Fetch events for explore page                                  |5h 00m |0h 00m        |
 |99 |Some rooms don't have building id                              |0h 00m |0h 00m        |
@@ -136,14 +137,15 @@
 
 |iid|title                                                                        |spent  |total estimate|
 |---|---                                                                          |---    |---           |
+|59 |Draft: Resolve "Import does not succed for events in k8s cluster"            |0h 00m |0h 00m        |
 |58 |Added initial implementation of the Event API in the backend                 |0h 00m |0h 00m        |
 |57 |Draft: Add key presses to search bar                                         |0h 00m |0h 00m        |
 |56 |Resolve "Import room schedule"                                               |0h 00m |0h 00m        |
-|55 |Resolve "Missing Floors"                                                     |0h 00m |0h 00m        |
+|55 |Resolve "Missing Floors"                                                     |0h 15m |0h 00m        |
 |54 |Draft: add support for share ui                                              |0h 20m |0h 00m        |
 |53 |Draft: Resolve "Fetch events for explore page"                               |0h 00m |0h 00m        |
 |52 |Some rooms don't have building id                                            |1h 00m |0h 00m        |
-|51 |Draft: Room Info Pictures                                                    |5h 00m |0h 00m        |
+|51 |Room Info Pictures                                                           |5h 00m |0h 00m        |
 |50 |Resolve "Explore page design fix"                                            |0h 00m |0h 00m        |
 |49 |Draft: Resolve "Explore page design fix"                                     |0h 00m |0h 00m        |
 |48 |Resolve "Fix eventual k8s deployment issues"                                 |2h 00m |0h 00m        |
@@ -199,6 +201,7 @@
 
 |user                           |date                   |type         |iid|time    |
 |---                            |---                    |---          |---|---     |
+|Leonhard Ender @12027408       |2025-01-25 22:25:23.895|Merge Request|55 |0h 15m  |
 |Leonhard Ender @12027408       |2025-01-25 22:11:43.028|Issue        |84 |2h 00m  |
 |Ilija Kulic @12433704          |2025-01-25 20:47:57.684|Merge Request|51 |2h 00m  |
 |Leonhard Ender @12027408       |2025-01-25 19:37:04.535|Merge Request|54 |0h 20m  |
