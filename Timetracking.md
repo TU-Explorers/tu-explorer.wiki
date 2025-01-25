@@ -34,6 +34,7 @@
 
 |iid|title                                                          |spent  |total estimate|
 |---|---                                                            |---    |---           |
+|103|fix routing service cors issues                                |0h 00m |0h 00m        |
 |102|Import does not succed for events in k8s cluster               |0h 00m |0h 00m        |
 |101|Support for Share API                                          |0h 30m |0h 00m        |
 |100|Fetch events for explore page                                  |9h 00m |0h 00m        |
