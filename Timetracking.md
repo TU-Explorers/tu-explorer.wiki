@@ -16,17 +16,17 @@
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
 |2025-02|11h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
 |2025-03|28h 30m                  |2h 15m                            |13h 45m                 |21h 55m                    |22h 30m                   |13h 10m                 |
-|2025-04|9h 30m                   |8h 30m                            |15h 25m                 |22h 35m                    |11h 30m                   |17h 40m                 |
+|2025-04|9h 30m                   |8h 30m                            |15h 25m                 |24h 35m                    |11h 30m                   |17h 40m                 |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 654h 10m
+* **total spent**: 656h 10m
 
 * **Josef Rabmer @11911128**: 115h 40m
 * **Alexander Stromberger @11915290**: 105h 25m
 * **Alex Ploner @12024704**: 104h 35m
-* **Leonhard Ender @12027408**: 103h 50m
+* **Leonhard Ender @12027408**: 105h 50m
 * **Marko Vranjes @12402384**: 106h 30m
 * **Ilija Kulic @12433704**: 118h 10m
 
@@ -51,7 +51,7 @@
 |87 |Room Info Pictures                                             |0h 00m |0h 00m        |
 |86 |Room Info Window UI Rework                                     |4h 30m |0h 00m        |
 |85 |Activate Links in Room Info Window                             |0h 00m |0h 00m        |
-|84 |Import room schedule                                           |0h 00m |0h 00m        |
+|84 |Import room schedule                                           |2h 00m |0h 00m        |
 |83 |Test Coverage Frontend                                         |0h 00m |0h 00m        |
 |82 |Test Coverage Backend                                          |0h 00m |0h 00m        |
 |81 |Create and specify manual test cases                           |4h 00m |0h 00m        |
@@ -199,6 +199,7 @@
 
 |user                           |date                   |type         |iid|time    |
 |---                            |---                    |---          |---|---     |
+|Leonhard Ender @12027408       |2025-01-25 22:11:43.028|Issue        |84 |2h 00m  |
 |Ilija Kulic @12433704          |2025-01-25 20:47:57.684|Merge Request|51 |2h 00m  |
 |Leonhard Ender @12027408       |2025-01-25 19:37:04.535|Merge Request|54 |0h 20m  |
 |Alex Ploner @12024704          |2025-01-25 17:39:19.315|Issue        |94 |1h 00m  |
