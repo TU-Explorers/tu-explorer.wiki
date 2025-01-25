@@ -29,7 +29,7 @@ To trigger a new deployment, use the Gitlab Pipeline Screen and manually create 
 
 ## Import Data
 
-In order to import the data, you have to manually deploy a pod in the k8s cluster. You can do this by navigating to the terminal mentioned in the [Interactive Terminal Section](#interactive-terminal). Create a new file and call it something like `importer.yaml` and copy the contents of the [deployment/manual-import.yaml](url) into it. This should look something like this:
+In order to import the data, you have to manually deploy a pod in the k8s cluster. You can do this by navigating to the terminal mentioned in the [Interactive Terminal Section](#interactive-terminal). Create a new file and call it something like `importer.yaml` and copy the contents of the file [deployment/manual-import.yaml](https://reset.inso-world.com/repo/2024ws-ase-pr-group/24ws-ase-pr-qse-08/-/blob/integration/deployment/manual-import.yaml) into it. This should look something like this:
  
 ```yaml
 apiVersion: v1
