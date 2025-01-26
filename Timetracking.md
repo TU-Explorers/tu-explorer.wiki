@@ -16,19 +16,19 @@
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
 |2025-02|11h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
 |2025-03|28h 30m                  |2h 15m                            |13h 45m                 |21h 55m                    |22h 30m                   |13h 10m                 |
-|2025-04|9h 30m                   |8h 30m                            |15h 25m                 |24h 50m                    |15h 30m                   |17h 50m                 |
+|2025-04|9h 30m                   |8h 30m                            |15h 25m                 |26h 20m                    |15h 50m                   |19h 00m                 |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 660h 35m
+* **total spent**: 663h 35m
 
 * **Josef Rabmer @11911128**: 115h 40m
 * **Alexander Stromberger @11915290**: 105h 25m
 * **Alex Ploner @12024704**: 104h 35m
-* **Leonhard Ender @12027408**: 106h 05m
-* **Marko Vranjes @12402384**: 110h 30m
-* **Ilija Kulic @12433704**: 118h 20m
+* **Leonhard Ender @12027408**: 107h 35m
+* **Marko Vranjes @12402384**: 110h 50m
+* **Ilija Kulic @12433704**: 119h 30m
 
 ### ISSUES
 
@@ -51,7 +51,7 @@
 |89 |disable map rotation                                           |1h 00m |0h 00m        |
 |88 |Improve Share Link                                             |0h 00m |0h 00m        |
 |87 |Room Info Pictures                                             |0h 00m |0h 00m        |
-|86 |Room Info Window UI Rework                                     |4h 30m |0h 00m        |
+|86 |Room Info Window UI Rework                                     |4h 50m |0h 00m        |
 |85 |Activate Links in Room Info Window                             |0h 00m |0h 00m        |
 |84 |Import room schedule                                           |2h 00m |0h 00m        |
 |83 |Test Coverage Frontend                                         |0h 00m |0h 00m        |
@@ -141,12 +141,12 @@
 |59 |Resolve "Import does not succed for events in k8s cluster"                   |0h 10m |0h 00m        |
 |58 |Added initial implementation of the Event API in the backend                 |0h 00m |0h 00m        |
 |57 |Draft: Add key presses to search bar                                         |0h 00m |0h 00m        |
-|56 |Resolve "Import room schedule"                                               |0h 00m |0h 00m        |
+|56 |Resolve "Import room schedule"                                               |2h 10m |0h 00m        |
 |55 |Resolve "Missing Floors"                                                     |0h 15m |0h 00m        |
 |54 |Draft: add support for share ui                                              |0h 20m |0h 00m        |
 |53 |Draft: Resolve "Fetch events for explore page"                               |0h 00m |0h 00m        |
 |52 |Some rooms don't have building id                                            |1h 00m |0h 00m        |
-|51 |Room Info Pictures                                                           |5h 00m |0h 00m        |
+|51 |Room Info Pictures                                                           |5h 30m |0h 00m        |
 |50 |Resolve "Explore page design fix"                                            |0h 00m |0h 00m        |
 |49 |Draft: Resolve "Explore page design fix"                                     |0h 00m |0h 00m        |
 |48 |Resolve "Fix eventual k8s deployment issues"                                 |2h 00m |0h 00m        |
@@ -202,6 +202,10 @@
 
 |user                           |date                   |type         |iid|time    |
 |---                            |---                    |---          |---|---     |
+|Marko Vranjes @12402384        |2025-01-26 11:51:32.293|Issue        |86 |0h 20m  |
+|Leonhard Ender @12027408       |2025-01-26 01:07:05.001|Merge Request|56 |1h 30m  |
+|Ilija Kulic @12433704          |2025-01-26 00:41:36.458|Merge Request|56 |0h 40m  |
+|Ilija Kulic @12433704          |2025-01-26 00:39:28.547|Merge Request|51 |0h 30m  |
 |Ilija Kulic @12433704          |2025-01-26 00:08:13.545|Merge Request|59 |0h 10m  |
 |Marko Vranjes @12402384        |2025-01-25 23:18:28.068|Issue        |100|4h 00m  |
 |Leonhard Ender @12027408       |2025-01-25 22:25:23.895|Merge Request|55 |0h 15m  |
