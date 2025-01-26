@@ -144,7 +144,7 @@
 |56 |Resolve "Import room schedule"                                               |2h 10m |0h 00m        |
 |55 |Resolve "Missing Floors"                                                     |0h 15m |0h 00m        |
 |54 |Draft: add support for share ui                                              |0h 20m |0h 00m        |
-|53 |Draft: Resolve "Fetch events for explore page"                               |0h 00m |0h 00m        |
+|53 |Resolve "Fetch events for explore page"                                      |0h 00m |0h 00m        |
 |52 |Some rooms don't have building id                                            |1h 00m |0h 00m        |
 |51 |Room Info Pictures                                                           |5h 30m |0h 00m        |
 |50 |Resolve "Explore page design fix"                                            |0h 00m |0h 00m        |
