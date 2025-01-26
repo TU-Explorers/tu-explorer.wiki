@@ -16,24 +16,25 @@
 |2025-01|0h 45m                   |0h 00m                            |3h 00m                  |0h 00m                     |8h 00m                    |8h 45m                  |
 |2025-02|11h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
 |2025-03|28h 30m                  |2h 15m                            |13h 45m                 |21h 55m                    |22h 30m                   |13h 10m                 |
-|2025-04|9h 45m                   |8h 30m                            |16h 25m                 |26h 35m                    |20h 50m                   |20h 40m                 |
+|2025-04|9h 45m                   |8h 30m                            |16h 25m                 |26h 35m                    |20h 50m                   |21h 10m                 |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 671h 45m
+* **total spent**: 672h 15m
 
 * **Josef Rabmer @11911128**: 115h 55m
 * **Alexander Stromberger @11915290**: 105h 25m
 * **Alex Ploner @12024704**: 105h 35m
 * **Leonhard Ender @12027408**: 107h 50m
 * **Marko Vranjes @12402384**: 115h 50m
-* **Ilija Kulic @12433704**: 121h 10m
+* **Ilija Kulic @12433704**: 121h 40m
 
 ### ISSUES
 
 |iid|title                                                          |spent  |total estimate|
 |---|---                                                            |---    |---           |
+|104|GUT data import does not work on k8s                           |0h 30m |0h 00m        |
 |103|fix routing service cors issues                                |0h 00m |0h 00m        |
 |102|Import does not succed for events in k8s cluster               |0h 00m |0h 00m        |
 |101|Support for Share API                                          |0h 30m |0h 00m        |
@@ -202,6 +203,7 @@
 
 |user                           |date                   |type         |iid|time    |
 |---                            |---                    |---          |---|---     |
+|Ilija Kulic @12433704          |2025-01-26 22:54:04.562|Issue        |104|0h 30m  |
 |Marko Vranjes @12402384        |2025-01-26 21:11:37.670|Issue        |96 |2h 00m  |
 |Marko Vranjes @12402384        |2025-01-26 21:11:09.263|Issue        |98 |1h 00m  |
 |Ilija Kulic @12433704          |2025-01-26 20:38:12.429|Merge Request|52 |0h 30m  |
