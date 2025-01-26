@@ -34,6 +34,7 @@
 
 |iid|title                                                          |spent  |total estimate|
 |---|---                                                            |---    |---           |
+|105|Increase importer pod memory limit                             |0h 00m |0h 00m        |
 |104|GUT data import does not work on k8s                           |0h 30m |0h 00m        |
 |103|fix routing service cors issues                                |0h 00m |0h 00m        |
 |102|Import does not succed for events in k8s cluster               |0h 00m |0h 00m        |
