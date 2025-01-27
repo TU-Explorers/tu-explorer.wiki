@@ -48,7 +48,7 @@
 |96 |Investigate Mobile experience                                  |2h 00m |0h 00m        |
 |95 |Clicking on a room shifts too far up                           |0h 00m |0h 00m        |
 |94 |Add key presses to search bar                                  |4h 20m |0h 00m        |
-|93 |Set correct browser title and favicon                          |0h 00m |0h 00m        |
+|93 |Set correct browser favicon                                    |0h 00m |0h 00m        |
 |92 |Explore page design fix                                        |0h 30m |0h 00m        |
 |91 |Explore page design fix                                        |0h 00m |0h 00m        |
 |90 |IOS Zooming when clicking on search bar issue                  |0h 00m |0h 00m        |
