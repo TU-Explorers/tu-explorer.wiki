@@ -142,7 +142,7 @@
 
 |iid|title                                                                        |spent  |total estimate|
 |---|---                                                                          |---    |---           |
-|60 |Draft: Fix htu events location and tuwien events defualt picture             |0h 00m |0h 00m        |
+|60 |Fix htu events location and tuwien events defualt picture                    |0h 00m |0h 00m        |
 |59 |Resolve "Import does not succed for events in k8s cluster"                   |0h 10m |0h 00m        |
 |58 |Added initial implementation of the Event API in the backend                 |0h 00m |0h 00m        |
 |57 |Draft: Add key presses to search bar                                         |0h 00m |0h 00m        |
