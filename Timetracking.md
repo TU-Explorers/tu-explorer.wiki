@@ -17,18 +17,18 @@
 |2025-02|11h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
 |2025-03|28h 30m                  |2h 15m                            |13h 45m                 |21h 55m                    |22h 30m                   |13h 10m                 |
 |2025-04|9h 45m                   |8h 30m                            |16h 25m                 |29h 05m                    |20h 50m                   |21h 10m                 |
-|2025-05|4h 25m                   |2h 00m                            |3h 10m                  |2h 00m                     |2h 00m                    |3h 00m                  |
+|2025-05|4h 25m                   |2h 00m                            |3h 10m                  |2h 00m                     |5h 00m                    |3h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 691h 20m
+* **total spent**: 694h 20m
 
 * **Josef Rabmer @11911128**: 120h 20m
 * **Alexander Stromberger @11915290**: 107h 25m
 * **Alex Ploner @12024704**: 108h 45m
 * **Leonhard Ender @12027408**: 112h 20m
-* **Marko Vranjes @12402384**: 117h 50m
+* **Marko Vranjes @12402384**: 120h 50m
 * **Ilija Kulic @12433704**: 124h 40m
 
 ### ISSUES
@@ -74,7 +74,7 @@
 |71 |Search for room by lecture                                     |6h 00m |0h 00m        |
 |70 |TUW Veranstaltungskalender Import                              |11h 15m|0h 00m        |
 |69 |Routing UI                                                     |23h 30m|0h 00m        |
-|68 |Room Info Window: Display room schedule                        |0h 00m |0h 00m        |
+|68 |Room Info Window: Display room schedule                        |3h 00m |0h 00m        |
 |67 |Room Share Link                                                |9h 00m |0h 00m        |
 |66 |Indoor Routing Analysis                                        |10h 00m|0h 00m        |
 |65 |Personal Calender Integration                                  |3h 30m |0h 00m        |
@@ -143,6 +143,7 @@
 
 |iid|title                                                                        |spent  |total estimate|
 |---|---                                                                          |---    |---           |
+|64 |Resolve "Room Info Window: Display room schedule"                            |0h 00m |0h 00m        |
 |63 |Resolve "Generate Code Coverage report in Pipeline"                          |0h 00m |0h 00m        |
 |62 |Draft: Resolve "Increase importer pod memory limit"                          |0h 00m |0h 00m        |
 |61 |Resolve "GUT data import does not work on k8s"                               |1h 00m |0h 00m        |
@@ -211,6 +212,7 @@
 
 |user                           |date                   |type         |iid|time    |
 |---                            |---                    |---          |---|---     |
+|Marko Vranjes @12402384        |2025-01-27 23:45:33.243|Issue        |68 |3h 00m  |
 |Josef Rabmer @11911128         |2025-01-27 23:39:31.496|Issue        |107|2h 00m  |
 |Alex Ploner @12024704          |2025-01-27 22:35:30.314|Issue        |4  |2h 00m  |
 |Josef Rabmer @11911128         |2025-01-27 22:22:23.924|Merge Request|55 |0h 05m  |
