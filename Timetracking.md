@@ -35,6 +35,7 @@
 
 |iid|title                                                          |spent  |total estimate|
 |---|---                                                            |---    |---           |
+|107|Generate Code Coverage report in Pipeline                      |0h 00m |0h 00m        |
 |106|Fix htu events location and tuwien events defualt picture      |0h 20m |0h 00m        |
 |105|Increase importer pod memory limit                             |0h 00m |0h 00m        |
 |104|GUT data import does not work on k8s                           |0h 30m |0h 00m        |
