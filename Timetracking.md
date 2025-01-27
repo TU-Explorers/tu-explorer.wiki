@@ -17,19 +17,19 @@
 |2025-02|11h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
 |2025-03|28h 30m                  |2h 15m                            |13h 45m                 |21h 55m                    |22h 30m                   |13h 10m                 |
 |2025-04|9h 45m                   |8h 30m                            |16h 25m                 |29h 05m                    |20h 50m                   |21h 10m                 |
-|2025-05|0h 00m                   |0h 00m                            |1h 10m                  |0h 00m                     |0h 00m                    |0h 00m                  |
+|2025-05|0h 00m                   |0h 00m                            |1h 10m                  |0h 00m                     |0h 00m                    |1h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 675h 55m
+* **total spent**: 676h 55m
 
 * **Josef Rabmer @11911128**: 115h 55m
 * **Alexander Stromberger @11915290**: 105h 25m
 * **Alex Ploner @12024704**: 106h 45m
 * **Leonhard Ender @12027408**: 110h 20m
 * **Marko Vranjes @12402384**: 115h 50m
-* **Ilija Kulic @12433704**: 121h 40m
+* **Ilija Kulic @12433704**: 122h 40m
 
 ### ISSUES
 
@@ -142,7 +142,8 @@
 
 |iid|title                                                                        |spent  |total estimate|
 |---|---                                                                          |---    |---           |
-|61 |Resolve "GUT data import does not work on k8s"                               |0h 00m |0h 00m        |
+|62 |Draft: Resolve "Increase importer pod memory limit"                          |0h 00m |0h 00m        |
+|61 |Resolve "GUT data import does not work on k8s"                               |1h 00m |0h 00m        |
 |60 |Fix htu events location and tuwien events defualt picture                    |0h 00m |0h 00m        |
 |59 |Resolve "Import does not succed for events in k8s cluster"                   |0h 10m |0h 00m        |
 |58 |Added initial implementation of the Event API in the backend                 |0h 00m |0h 00m        |
@@ -208,6 +209,7 @@
 
 |user                           |date                   |type         |iid|time    |
 |---                            |---                    |---          |---|---     |
+|Ilija Kulic @12433704          |2025-01-27 15:14:16.482|Merge Request|61 |1h 00m  |
 |Alex Ploner @12024704          |2025-01-27 14:11:52.479|Issue        |94 |0h 20m  |
 |Alex Ploner @12024704          |2025-01-27 11:22:49.510|Issue        |106|0h 20m  |
 |Alex Ploner @12024704          |2025-01-27 09:18:04.193|Merge Request|39 |0h 30m  |
