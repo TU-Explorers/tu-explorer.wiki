@@ -17,16 +17,16 @@
 |2025-02|11h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
 |2025-03|28h 30m                  |2h 15m                            |13h 45m                 |21h 55m                    |22h 30m                   |13h 10m                 |
 |2025-04|9h 45m                   |8h 30m                            |16h 25m                 |29h 05m                    |20h 50m                   |21h 10m                 |
-|2025-05|2h 00m                   |2h 00m                            |1h 10m                  |2h 00m                     |2h 00m                    |3h 00m                  |
+|2025-05|2h 25m                   |2h 00m                            |3h 10m                  |2h 00m                     |2h 00m                    |3h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 686h 55m
+* **total spent**: 689h 20m
 
-* **Josef Rabmer @11911128**: 117h 55m
+* **Josef Rabmer @11911128**: 118h 20m
 * **Alexander Stromberger @11915290**: 107h 25m
-* **Alex Ploner @12024704**: 106h 45m
+* **Alex Ploner @12024704**: 108h 45m
 * **Leonhard Ender @12027408**: 112h 20m
 * **Marko Vranjes @12402384**: 117h 50m
 * **Ilija Kulic @12433704**: 124h 40m
@@ -134,7 +134,7 @@
 |7  |Document Testing Strategy                                      |1h 30m |0h 00m        |
 |6  |Information Slider Prototype                                   |0h 00m |0h 00m        |
 |5  |Floor Change UI Prototype                                      |0h 00m |0h 00m        |
-|4  |Internal Meetings                                              |80h 40m|0h 00m        |
+|4  |Internal Meetings                                              |82h 40m|0h 00m        |
 |3  |Management Reviews (MR)                                        |12h 00m|0h 00m        |
 |2  |Project Proposal                                               |56h 15m|0h 00m        |
 |1  |Weekly Standups (Jour Fixe)                                    |32h 40m|0h 00m        |
@@ -143,15 +143,15 @@
 
 |iid|title                                                                        |spent  |total estimate|
 |---|---                                                                          |---    |---           |
-|63 |Draft: Resolve "Generate Code Coverage report in Pipeline"                   |0h 00m |0h 00m        |
+|63 |Resolve "Generate Code Coverage report in Pipeline"                          |0h 00m |0h 00m        |
 |62 |Draft: Resolve "Increase importer pod memory limit"                          |0h 00m |0h 00m        |
 |61 |Resolve "GUT data import does not work on k8s"                               |1h 00m |0h 00m        |
 |60 |Fix htu events location and tuwien events defualt picture                    |0h 00m |0h 00m        |
 |59 |Resolve "Import does not succed for events in k8s cluster"                   |0h 10m |0h 00m        |
 |58 |Added initial implementation of the Event API in the backend                 |0h 00m |0h 00m        |
-|57 |Add key presses to search bar                                                |0h 00m |0h 00m        |
+|57 |Add key presses to search bar                                                |0h 20m |0h 00m        |
 |56 |Resolve "Import room schedule"                                               |2h 55m |0h 00m        |
-|55 |Resolve "Missing Floors"                                                     |0h 15m |0h 00m        |
+|55 |Resolve "Missing Floors"                                                     |0h 20m |0h 00m        |
 |54 |Draft: add support for share ui                                              |0h 20m |0h 00m        |
 |53 |Resolve "Fetch events for explore page"                                      |0h 15m |0h 00m        |
 |52 |Some rooms don't have building id                                            |1h 30m |0h 00m        |
@@ -211,6 +211,9 @@
 
 |user                           |date                   |type         |iid|time    |
 |---                            |---                    |---          |---|---     |
+|Alex Ploner @12024704          |2025-01-27 22:35:30.314|Issue        |4  |2h 00m  |
+|Josef Rabmer @11911128         |2025-01-27 22:22:23.924|Merge Request|55 |0h 05m  |
+|Josef Rabmer @11911128         |2025-01-27 22:22:10.706|Merge Request|57 |0h 20m  |
 |Leonhard Ender @12027408       |2025-01-27 20:18:28.849|Issue        |4  |2h 00m  |
 |Ilija Kulic @12433704          |2025-01-27 19:44:16.819|Issue        |4  |2h 00m  |
 |Alexander Stromberger @11915290|2025-01-27 19:43:56.075|Issue        |4  |2h 00m  |
