@@ -17,16 +17,16 @@
 |2025-02|11h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
 |2025-03|28h 30m                  |2h 15m                            |13h 45m                 |21h 55m                    |22h 30m                   |13h 10m                 |
 |2025-04|9h 45m                   |8h 30m                            |16h 25m                 |29h 05m                    |20h 50m                   |21h 10m                 |
-|2025-05|4h 25m                   |2h 00m                            |3h 10m                  |2h 00m                     |6h 00m                    |3h 00m                  |
+|2025-05|4h 25m                   |2h 00m                            |3h 50m                  |2h 00m                     |6h 00m                    |3h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 695h 20m
+* **total spent**: 696h 00m
 
 * **Josef Rabmer @11911128**: 120h 20m
 * **Alexander Stromberger @11915290**: 107h 25m
-* **Alex Ploner @12024704**: 108h 45m
+* **Alex Ploner @12024704**: 109h 25m
 * **Leonhard Ender @12027408**: 112h 20m
 * **Marko Vranjes @12402384**: 121h 50m
 * **Ilija Kulic @12433704**: 124h 40m
@@ -143,7 +143,7 @@
 
 |iid|title                                                                        |spent  |total estimate|
 |---|---                                                                          |---    |---           |
-|64 |Resolve "Room Info Window: Display room schedule"                            |0h 00m |0h 00m        |
+|64 |Resolve "Room Info Window: Display room schedule"                            |0h 40m |0h 00m        |
 |63 |Resolve "Generate Code Coverage report in Pipeline"                          |0h 00m |0h 00m        |
 |62 |Draft: Resolve "Increase importer pod memory limit"                          |0h 00m |0h 00m        |
 |61 |Resolve "GUT data import does not work on k8s"                               |1h 00m |0h 00m        |
@@ -212,6 +212,7 @@
 
 |user                           |date                   |type         |iid|time    |
 |---                            |---                    |---          |---|---     |
+|Alex Ploner @12024704          |2025-01-28 09:34:18.991|Merge Request|64 |0h 40m  |
 |Marko Vranjes @12402384        |2025-01-28 01:13:59.861|Issue        |68 |1h 00m  |
 |Marko Vranjes @12402384        |2025-01-27 23:45:33.243|Issue        |68 |3h 00m  |
 |Josef Rabmer @11911128         |2025-01-27 23:39:31.496|Issue        |107|2h 00m  |
