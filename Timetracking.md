@@ -17,16 +17,16 @@
 |2025-02|11h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
 |2025-03|28h 30m                  |2h 15m                            |13h 45m                 |21h 55m                    |22h 30m                   |13h 10m                 |
 |2025-04|9h 45m                   |8h 30m                            |16h 25m                 |29h 05m                    |20h 50m                   |21h 10m                 |
-|2025-05|4h 25m                   |2h 00m                            |3h 50m                  |2h 00m                     |6h 00m                    |3h 00m                  |
+|2025-05|4h 25m                   |2h 00m                            |5h 50m                  |2h 00m                     |6h 00m                    |3h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 696h 00m
+* **total spent**: 698h 00m
 
 * **Josef Rabmer @11911128**: 120h 20m
 * **Alexander Stromberger @11915290**: 107h 25m
-* **Alex Ploner @12024704**: 109h 25m
+* **Alex Ploner @12024704**: 111h 25m
 * **Leonhard Ender @12027408**: 112h 20m
 * **Marko Vranjes @12402384**: 121h 50m
 * **Ilija Kulic @12433704**: 124h 40m
@@ -59,7 +59,7 @@
 |86 |Room Info Window UI Rework                                     |4h 50m |0h 00m        |
 |85 |Activate Links in Room Info Window                             |0h 00m |0h 00m        |
 |84 |Import room schedule                                           |2h 00m |0h 00m        |
-|83 |Test Coverage Frontend                                         |0h 00m |0h 00m        |
+|83 |Test Coverage Frontend                                         |2h 00m |0h 00m        |
 |82 |Test Coverage Backend                                          |0h 00m |0h 00m        |
 |81 |Create and specify manual test cases                           |4h 00m |0h 00m        |
 |80 |Missing Floors                                                 |0h 15m |0h 00m        |
@@ -143,6 +143,7 @@
 
 |iid|title                                                                        |spent  |total estimate|
 |---|---                                                                          |---    |---           |
+|65 |Draft: Test Coverage Frontend                                                |0h 00m |0h 00m        |
 |64 |Resolve "Room Info Window: Display room schedule"                            |0h 40m |0h 00m        |
 |63 |Resolve "Generate Code Coverage report in Pipeline"                          |0h 00m |0h 00m        |
 |62 |Draft: Resolve "Increase importer pod memory limit"                          |0h 00m |0h 00m        |
@@ -212,6 +213,7 @@
 
 |user                           |date                   |type         |iid|time    |
 |---                            |---                    |---          |---|---     |
+|Alex Ploner @12024704          |2025-01-28 12:10:06.934|Issue        |83 |2h 00m  |
 |Alex Ploner @12024704          |2025-01-28 09:34:18.991|Merge Request|64 |0h 40m  |
 |Marko Vranjes @12402384        |2025-01-28 01:13:59.861|Issue        |68 |1h 00m  |
 |Marko Vranjes @12402384        |2025-01-27 23:45:33.243|Issue        |68 |3h 00m  |
