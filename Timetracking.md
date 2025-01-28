@@ -17,19 +17,19 @@
 |2025-02|11h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
 |2025-03|28h 30m                  |2h 15m                            |13h 45m                 |21h 55m                    |22h 30m                   |13h 10m                 |
 |2025-04|9h 45m                   |8h 30m                            |16h 25m                 |29h 05m                    |20h 50m                   |21h 10m                 |
-|2025-05|4h 25m                   |2h 00m                            |5h 50m                  |2h 00m                     |6h 00m                    |3h 00m                  |
+|2025-05|4h 25m                   |2h 00m                            |5h 50m                  |2h 00m                     |6h 00m                    |5h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 698h 00m
+* **total spent**: 700h 00m
 
 * **Josef Rabmer @11911128**: 120h 20m
 * **Alexander Stromberger @11915290**: 107h 25m
 * **Alex Ploner @12024704**: 111h 25m
 * **Leonhard Ender @12027408**: 112h 20m
 * **Marko Vranjes @12402384**: 121h 50m
-* **Ilija Kulic @12433704**: 124h 40m
+* **Ilija Kulic @12433704**: 126h 40m
 
 ### ISSUES
 
@@ -146,7 +146,7 @@
 |65 |Draft: Test Coverage Frontend                                                |0h 00m |0h 00m        |
 |64 |Resolve "Room Info Window: Display room schedule"                            |0h 40m |0h 00m        |
 |63 |Resolve "Generate Code Coverage report in Pipeline"                          |0h 00m |0h 00m        |
-|62 |Draft: Resolve "Increase importer pod memory limit"                          |0h 00m |0h 00m        |
+|62 |Resolve "Increase importer pod memory limit"                                 |2h 00m |0h 00m        |
 |61 |Resolve "GUT data import does not work on k8s"                               |1h 00m |0h 00m        |
 |60 |Fix htu events location and tuwien events defualt picture                    |0h 00m |0h 00m        |
 |59 |Resolve "Import does not succed for events in k8s cluster"                   |0h 10m |0h 00m        |
@@ -213,6 +213,7 @@
 
 |user                           |date                   |type         |iid|time    |
 |---                            |---                    |---          |---|---     |
+|Ilija Kulic @12433704          |2025-01-28 14:58:26.142|Merge Request|62 |2h 00m  |
 |Alex Ploner @12024704          |2025-01-28 12:10:06.934|Issue        |83 |2h 00m  |
 |Alex Ploner @12024704          |2025-01-28 09:34:18.991|Merge Request|64 |0h 40m  |
 |Marko Vranjes @12402384        |2025-01-28 01:13:59.861|Issue        |68 |1h 00m  |
