@@ -17,15 +17,15 @@
 |2025-02|11h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
 |2025-03|28h 30m                  |2h 15m                            |13h 45m                 |21h 55m                    |22h 30m                   |13h 10m                 |
 |2025-04|9h 45m                   |8h 30m                            |16h 25m                 |29h 05m                    |20h 50m                   |21h 10m                 |
-|2025-05|4h 25m                   |17h 00m                           |11h 25m                 |11h 10m                    |14h 00m                   |5h 00m                  |
+|2025-05|4h 25m                   |19h 00m                           |11h 25m                 |11h 10m                    |14h 00m                   |5h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 737h 45m
+* **total spent**: 739h 45m
 
 * **Josef Rabmer @11911128**: 120h 20m
-* **Alexander Stromberger @11915290**: 122h 25m
+* **Alexander Stromberger @11915290**: 124h 25m
 * **Alex Ploner @12024704**: 117h 00m
 * **Leonhard Ender @12027408**: 121h 30m
 * **Marko Vranjes @12402384**: 129h 50m
@@ -145,6 +145,8 @@
 
 |iid|title                                                                        |spent  |total estimate|
 |---|---                                                                          |---    |---           |
+|71 |Draft: Resolve "Small UI Fixes"                                              |0h 00m |0h 00m        |
+|70 |Improve Test Coverage                                                        |2h 00m |0h 00m        |
 |69 |Draft: Resolve "Small UI Fixes"                                              |0h 00m |0h 00m        |
 |68 |Routing service deployment                                                   |1h 00m |0h 00m        |
 |67 |Draft: Resolve "Search for room by lecture"                                  |4h 00m |0h 00m        |
@@ -219,6 +221,7 @@
 
 |user                           |date                   |type         |iid|time    |
 |---                            |---                    |---          |---|---     |
+|Alexander Stromberger @11915290|2025-01-30 00:28:33.805|Merge Request|70 |2h 00m  |
 |Leonhard Ender @12027408       |2025-01-29 23:58:15.202|Merge Request|67 |4h 00m  |
 |Leonhard Ender @12027408       |2025-01-29 22:55:10.367|Merge Request|68 |1h 00m  |
 |Alexander Stromberger @11915290|2025-01-29 20:51:19.968|Issue        |66 |6h 00m  |
