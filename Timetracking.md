@@ -17,25 +17,25 @@
 |2025-02|11h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
 |2025-03|28h 30m                  |2h 15m                            |13h 45m                 |21h 55m                    |22h 30m                   |13h 10m                 |
 |2025-04|9h 45m                   |8h 30m                            |16h 25m                 |29h 05m                    |20h 50m                   |21h 10m                 |
-|2025-05|4h 25m                   |2h 00m                            |9h 05m                  |5h 50m                     |12h 00m                   |5h 00m                  |
+|2025-05|4h 25m                   |2h 00m                            |9h 05m                  |5h 50m                     |14h 00m                   |5h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 713h 05m
+* **total spent**: 715h 05m
 
 * **Josef Rabmer @11911128**: 120h 20m
 * **Alexander Stromberger @11915290**: 107h 25m
 * **Alex Ploner @12024704**: 114h 40m
 * **Leonhard Ender @12027408**: 116h 10m
-* **Marko Vranjes @12402384**: 127h 50m
+* **Marko Vranjes @12402384**: 129h 50m
 * **Ilija Kulic @12433704**: 126h 40m
 
 ### ISSUES
 
 |iid|title                                                          |spent  |total estimate|
 |---|---                                                            |---    |---           |
-|108|Show person card                                               |4h 00m |0h 00m        |
+|108|Show person card                                               |6h 00m |0h 00m        |
 |107|Generate Code Coverage report in Pipeline                      |2h 00m |0h 00m        |
 |106|Fix htu events location and tuwien events defualt picture      |0h 20m |0h 00m        |
 |105|Increase importer pod memory limit                             |0h 00m |0h 00m        |
@@ -215,6 +215,7 @@
 
 |user                           |date                   |type         |iid|time    |
 |---                            |---                    |---          |---|---     |
+|Marko Vranjes @12402384        |2025-01-29 12:46:29.683|Issue        |108|2h 00m  |
 |Marko Vranjes @12402384        |2025-01-29 01:26:10.314|Issue        |108|4h 00m  |
 |Leonhard Ender @12027408       |2025-01-29 01:25:14.986|Issue        |69 |1h 30m  |
 |Leonhard Ender @12027408       |2025-01-28 23:39:47.749|Issue        |69 |2h 00m  |
