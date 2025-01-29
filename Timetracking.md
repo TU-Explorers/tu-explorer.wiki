@@ -145,6 +145,7 @@
 
 |iid|title                                                                        |spent  |total estimate|
 |---|---                                                                          |---    |---           |
+|69 |Draft: Resolve "Small UI Fixes"                                              |0h 00m |0h 00m        |
 |68 |Routing service deployment                                                   |1h 00m |0h 00m        |
 |67 |Draft: Resolve "Search for room by lecture"                                  |4h 00m |0h 00m        |
 |66 |Resolve "Show person card"                                                   |0h 00m |0h 00m        |
