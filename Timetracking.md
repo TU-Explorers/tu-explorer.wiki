@@ -17,24 +17,25 @@
 |2025-02|11h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
 |2025-03|28h 30m                  |2h 15m                            |13h 45m                 |21h 55m                    |22h 30m                   |13h 10m                 |
 |2025-04|9h 45m                   |8h 30m                            |16h 25m                 |29h 05m                    |20h 50m                   |21h 10m                 |
-|2025-05|4h 25m                   |2h 00m                            |6h 50m                  |2h 00m                     |8h 00m                    |5h 00m                  |
+|2025-05|4h 25m                   |2h 00m                            |9h 05m                  |5h 50m                     |12h 00m                   |5h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 703h 00m
+* **total spent**: 713h 05m
 
 * **Josef Rabmer @11911128**: 120h 20m
 * **Alexander Stromberger @11915290**: 107h 25m
-* **Alex Ploner @12024704**: 112h 25m
-* **Leonhard Ender @12027408**: 112h 20m
-* **Marko Vranjes @12402384**: 123h 50m
+* **Alex Ploner @12024704**: 114h 40m
+* **Leonhard Ender @12027408**: 116h 10m
+* **Marko Vranjes @12402384**: 127h 50m
 * **Ilija Kulic @12433704**: 126h 40m
 
 ### ISSUES
 
 |iid|title                                                          |spent  |total estimate|
 |---|---                                                            |---    |---           |
+|108|Show person card                                               |4h 00m |0h 00m        |
 |107|Generate Code Coverage report in Pipeline                      |2h 00m |0h 00m        |
 |106|Fix htu events location and tuwien events defualt picture      |0h 20m |0h 00m        |
 |105|Increase importer pod memory limit                             |0h 00m |0h 00m        |
@@ -59,7 +60,7 @@
 |86 |Room Info Window UI Rework                                     |4h 50m |0h 00m        |
 |85 |Activate Links in Room Info Window                             |0h 00m |0h 00m        |
 |84 |Import room schedule                                           |2h 00m |0h 00m        |
-|83 |Test Coverage Frontend                                         |3h 00m |0h 00m        |
+|83 |Test Coverage Frontend                                         |5h 00m |0h 00m        |
 |82 |Test Coverage Backend                                          |0h 00m |0h 00m        |
 |81 |Create and specify manual test cases                           |4h 00m |0h 00m        |
 |80 |Missing Floors                                                 |0h 15m |0h 00m        |
@@ -73,7 +74,7 @@
 |72 |Room Info Window: Fix Display Building Name and Wing           |0h 00m |0h 00m        |
 |71 |Search for room by lecture                                     |6h 00m |0h 00m        |
 |70 |TUW Veranstaltungskalender Import                              |11h 15m|0h 00m        |
-|69 |Routing UI                                                     |23h 30m|0h 00m        |
+|69 |Routing UI                                                     |27h 00m|0h 00m        |
 |68 |Room Info Window: Display room schedule                        |6h 00m |0h 00m        |
 |67 |Room Share Link                                                |9h 00m |0h 00m        |
 |66 |Indoor Routing Analysis                                        |10h 00m|0h 00m        |
@@ -143,8 +144,9 @@
 
 |iid|title                                                                        |spent  |total estimate|
 |---|---                                                                          |---    |---           |
+|66 |Resolve "Show person card"                                                   |0h 00m |0h 00m        |
 |65 |Draft: Test Coverage Frontend                                                |0h 00m |0h 00m        |
-|64 |Resolve "Room Info Window: Display room schedule"                            |0h 40m |0h 00m        |
+|64 |Resolve "Room Info Window: Display room schedule"                            |0h 55m |0h 00m        |
 |63 |Resolve "Generate Code Coverage report in Pipeline"                          |0h 00m |0h 00m        |
 |62 |Resolve "Increase importer pod memory limit"                                 |2h 00m |0h 00m        |
 |61 |Resolve "GUT data import does not work on k8s"                               |1h 00m |0h 00m        |
@@ -153,7 +155,7 @@
 |58 |Added initial implementation of the Event API in the backend                 |0h 00m |0h 00m        |
 |57 |Add key presses to search bar                                                |0h 20m |0h 00m        |
 |56 |Resolve "Import room schedule"                                               |2h 55m |0h 00m        |
-|55 |Resolve "Missing Floors"                                                     |0h 20m |0h 00m        |
+|55 |Resolve "Missing Floors"                                                     |0h 40m |0h 00m        |
 |54 |Draft: add support for share ui                                              |0h 20m |0h 00m        |
 |53 |Resolve "Fetch events for explore page"                                      |0h 15m |0h 00m        |
 |52 |Some rooms don't have building id                                            |1h 30m |0h 00m        |
@@ -169,7 +171,7 @@
 |42 |Backend enum fix                                                             |0h 00m |0h 00m        |
 |41 |Importer fails to merge objects - fix backed importing config                |4h 40m |0h 00m        |
 |40 |fix building search results                                                  |1h 00m |0h 00m        |
-|39 |Draft: Resolve "Routing UI"                                                  |1h 30m |0h 00m        |
+|39 |Resolve "Routing UI"                                                         |1h 30m |0h 00m        |
 |38 |Resolve "Room Share Link"                                                    |1h 25m |0h 00m        |
 |37 |Resolve "Frontend does not work with environment variables"                  |0h 30m |0h 00m        |
 |36 |Resolve "Fix search issues with Buildings and Wings" and added Importer Tests|1h 15m |0h 00m        |
@@ -213,6 +215,12 @@
 
 |user                           |date                   |type         |iid|time    |
 |---                            |---                    |---          |---|---     |
+|Marko Vranjes @12402384        |2025-01-29 01:26:10.314|Issue        |108|4h 00m  |
+|Leonhard Ender @12027408       |2025-01-29 01:25:14.986|Issue        |69 |1h 30m  |
+|Leonhard Ender @12027408       |2025-01-28 23:39:47.749|Issue        |69 |2h 00m  |
+|Alex Ploner @12024704          |2025-01-28 23:28:23.316|Issue        |83 |2h 00m  |
+|Alex Ploner @12024704          |2025-01-28 20:52:27.039|Merge Request|64 |0h 15m  |
+|Leonhard Ender @12027408       |2025-01-28 20:04:03.170|Merge Request|55 |0h 20m  |
 |Marko Vranjes @12402384        |2025-01-28 16:24:55.235|Issue        |68 |2h 00m  |
 |Alex Ploner @12024704          |2025-01-28 16:07:29.786|Issue        |83 |1h 00m  |
 |Ilija Kulic @12433704          |2025-01-28 14:58:26.142|Merge Request|62 |2h 00m  |
