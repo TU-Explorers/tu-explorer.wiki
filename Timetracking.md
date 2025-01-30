@@ -17,17 +17,17 @@
 |2025-02|11h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
 |2025-03|28h 30m                  |2h 15m                            |13h 45m                 |21h 55m                    |22h 30m                   |13h 10m                 |
 |2025-04|9h 45m                   |8h 30m                            |16h 25m                 |29h 05m                    |20h 50m                   |21h 10m                 |
-|2025-05|7h 52m                   |19h 00m                           |11h 25m                 |12h 50m                    |14h 00m                   |5h 30m                  |
+|2025-05|7h 52m                   |19h 00m                           |11h 25m                 |13h 50m                    |14h 00m                   |5h 30m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 745h 22m
+* **total spent**: 746h 22m
 
 * **Josef Rabmer @11911128**: 123h 47m
 * **Alexander Stromberger @11915290**: 124h 25m
 * **Alex Ploner @12024704**: 117h 00m
-* **Leonhard Ender @12027408**: 123h 10m
+* **Leonhard Ender @12027408**: 124h 10m
 * **Marko Vranjes @12402384**: 129h 50m
 * **Ilija Kulic @12433704**: 127h 10m
 
@@ -74,7 +74,7 @@
 |74 |Importer fails to merge objects - fix backed importing config  |1h 15m |0h 00m        |
 |73 |Fix python library version in importer service                 |0h 00m |0h 00m        |
 |72 |Room Info Window: Fix Display Building Name and Wing           |0h 00m |0h 00m        |
-|71 |Search for room by lecture                                     |7h 40m |0h 00m        |
+|71 |Search for room by lecture                                     |8h 40m |0h 00m        |
 |70 |TUW Veranstaltungskalender Import                              |11h 15m|0h 00m        |
 |69 |Routing UI                                                     |27h 00m|0h 00m        |
 |68 |Room Info Window: Display room schedule                        |6h 00m |0h 00m        |
@@ -146,6 +146,7 @@
 
 |iid|title                                                                        |spent  |total estimate|
 |---|---                                                                          |---    |---           |
+|72 |routing refactoring                                                          |0h 00m |0h 00m        |
 |71 |Draft: Resolve "Small UI Fixes"                                              |0h 57m |0h 00m        |
 |70 |Improve Test Coverage                                                        |2h 00m |0h 00m        |
 |69 |Draft: Resolve "Small UI Fixes"                                              |0h 00m |0h 00m        |
@@ -222,6 +223,7 @@
 
 |user                           |date                   |type         |iid|time    |
 |---                            |---                    |---          |---|---     |
+|Leonhard Ender @12027408       |2025-01-30 15:45:43    |Issue        |71 |1h 00m  |
 |Ilija Kulic @12433704          |2025-01-30 14:50:46.595|Merge Request|71 |0h 30m  |
 |Josef Rabmer @11911128         |2025-01-30 12:41:32.808|Merge Request|71 |0h 27m  |
 |Josef Rabmer @11911128         |2025-01-30 12:13:53.457|Issue        |109|1h 30m  |
