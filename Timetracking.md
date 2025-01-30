@@ -35,6 +35,7 @@
 
 |iid|title                                                          |spent  |total estimate|
 |---|---                                                            |---    |---           |
+|110|Navigate from explore page takes you to the wrong rooms        |0h 00m |0h 00m        |
 |109|Small UI Fixes                                                 |0h 00m |0h 00m        |
 |108|Show person card                                               |6h 00m |0h 00m        |
 |107|Generate Code Coverage report in Pipeline                      |2h 00m |0h 00m        |
