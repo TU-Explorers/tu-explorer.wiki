@@ -17,17 +17,17 @@
 |2025-02|11h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
 |2025-03|28h 30m                  |2h 15m                            |13h 45m                 |21h 55m                    |22h 30m                   |13h 10m                 |
 |2025-04|9h 45m                   |8h 30m                            |16h 25m                 |29h 05m                    |20h 50m                   |21h 10m                 |
-|2025-05|5h 55m                   |19h 00m                           |11h 25m                 |11h 10m                    |14h 00m                   |5h 00m                  |
+|2025-05|5h 55m                   |19h 00m                           |11h 25m                 |12h 50m                    |14h 00m                   |5h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 741h 15m
+* **total spent**: 742h 55m
 
 * **Josef Rabmer @11911128**: 121h 50m
 * **Alexander Stromberger @11915290**: 124h 25m
 * **Alex Ploner @12024704**: 117h 00m
-* **Leonhard Ender @12027408**: 121h 30m
+* **Leonhard Ender @12027408**: 123h 10m
 * **Marko Vranjes @12402384**: 129h 50m
 * **Ilija Kulic @12433704**: 126h 40m
 
@@ -74,7 +74,7 @@
 |74 |Importer fails to merge objects - fix backed importing config  |1h 15m |0h 00m        |
 |73 |Fix python library version in importer service                 |0h 00m |0h 00m        |
 |72 |Room Info Window: Fix Display Building Name and Wing           |0h 00m |0h 00m        |
-|71 |Search for room by lecture                                     |6h 00m |0h 00m        |
+|71 |Search for room by lecture                                     |7h 40m |0h 00m        |
 |70 |TUW Veranstaltungskalender Import                              |11h 15m|0h 00m        |
 |69 |Routing UI                                                     |27h 00m|0h 00m        |
 |68 |Room Info Window: Display room schedule                        |6h 00m |0h 00m        |
@@ -150,7 +150,7 @@
 |70 |Improve Test Coverage                                                        |2h 00m |0h 00m        |
 |69 |Draft: Resolve "Small UI Fixes"                                              |0h 00m |0h 00m        |
 |68 |Routing service deployment                                                   |1h 00m |0h 00m        |
-|67 |Draft: Resolve "Search for room by lecture"                                  |4h 00m |0h 00m        |
+|67 |Resolve "Search for room by lecture"                                         |4h 00m |0h 00m        |
 |66 |Resolve "Show person card"                                                   |0h 00m |0h 00m        |
 |65 |Draft: Test Coverage Frontend                                                |0h 00m |0h 00m        |
 |64 |Resolve "Room Info Window: Display room schedule"                            |0h 55m |0h 00m        |
@@ -222,6 +222,7 @@
 
 |user                           |date                   |type         |iid|time    |
 |---                            |---                    |---          |---|---     |
+|Leonhard Ender @12027408       |2025-01-30 03:15:21.878|Issue        |71 |1h 40m  |
 |Josef Rabmer @11911128         |2025-01-30 01:10:22.281|Issue        |109|1h 30m  |
 |Alexander Stromberger @11915290|2025-01-30 00:28:33.805|Merge Request|70 |2h 00m  |
 |Leonhard Ender @12027408       |2025-01-29 23:58:15.202|Merge Request|67 |4h 00m  |
