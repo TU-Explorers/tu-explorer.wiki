@@ -146,6 +146,7 @@
 
 |iid|title                                                                        |spent  |total estimate|
 |---|---                                                                          |---    |---           |
+|76 |Merge finished version into master                                           |0h 00m |0h 00m        |
 |75 |Nav loading icon                                                             |0h 00m |0h 00m        |
 |74 |Lecture search results improvement                                           |0h 00m |0h 00m        |
 |73 |fixed wrong paths                                                            |0h 00m |0h 00m        |
@@ -156,7 +157,7 @@
 |68 |Routing service deployment                                                   |1h 00m |0h 00m        |
 |67 |Resolve "Search for room by lecture"                                         |4h 00m |0h 00m        |
 |66 |Resolve "Show person card"                                                   |0h 00m |0h 00m        |
-|65 |Draft: Test Coverage Frontend                                                |0h 00m |0h 00m        |
+|65 |Test Coverage Frontend                                                       |0h 00m |0h 00m        |
 |64 |Resolve "Room Info Window: Display room schedule"                            |0h 55m |0h 00m        |
 |63 |Resolve "Generate Code Coverage report in Pipeline"                          |0h 00m |0h 00m        |
 |62 |Resolve "Increase importer pod memory limit"                                 |4h 00m |0h 00m        |
