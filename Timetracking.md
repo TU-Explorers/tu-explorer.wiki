@@ -17,14 +17,14 @@
 |2025-02|11h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
 |2025-03|28h 30m                  |2h 15m                            |13h 45m                 |21h 55m                    |22h 30m                   |13h 10m                 |
 |2025-04|9h 45m                   |8h 30m                            |16h 25m                 |29h 05m                    |20h 50m                   |21h 10m                 |
-|2025-05|7h 25m                   |19h 00m                           |11h 25m                 |12h 50m                    |14h 00m                   |5h 00m                  |
+|2025-05|7h 52m                   |19h 00m                           |11h 25m                 |12h 50m                    |14h 00m                   |5h 00m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 744h 25m
+* **total spent**: 744h 52m
 
-* **Josef Rabmer @11911128**: 123h 20m
+* **Josef Rabmer @11911128**: 123h 47m
 * **Alexander Stromberger @11915290**: 124h 25m
 * **Alex Ploner @12024704**: 117h 00m
 * **Leonhard Ender @12027408**: 123h 10m
@@ -146,7 +146,7 @@
 
 |iid|title                                                                        |spent  |total estimate|
 |---|---                                                                          |---    |---           |
-|71 |Draft: Resolve "Small UI Fixes"                                              |0h 00m |0h 00m        |
+|71 |Draft: Resolve "Small UI Fixes"                                              |0h 27m |0h 00m        |
 |70 |Improve Test Coverage                                                        |2h 00m |0h 00m        |
 |69 |Draft: Resolve "Small UI Fixes"                                              |0h 00m |0h 00m        |
 |68 |Routing service deployment                                                   |1h 00m |0h 00m        |
@@ -222,6 +222,7 @@
 
 |user                           |date                   |type         |iid|time    |
 |---                            |---                    |---          |---|---     |
+|Josef Rabmer @11911128         |2025-01-30 12:41:32.808|Merge Request|71 |0h 27m  |
 |Josef Rabmer @11911128         |2025-01-30 12:13:53.457|Issue        |109|1h 30m  |
 |Leonhard Ender @12027408       |2025-01-30 03:15:21.878|Issue        |71 |1h 40m  |
 |Josef Rabmer @11911128         |2025-01-30 01:10:22.281|Issue        |109|1h 30m  |
