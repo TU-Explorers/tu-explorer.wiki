@@ -146,10 +146,11 @@
 
 |iid|title                                                                        |spent  |total estimate|
 |---|---                                                                          |---    |---           |
+|75 |Nav loading icon                                                             |0h 00m |0h 00m        |
 |74 |Lecture search results improvement                                           |0h 00m |0h 00m        |
 |73 |fixed wrong paths                                                            |0h 00m |0h 00m        |
 |72 |routing refactoring                                                          |0h 00m |0h 00m        |
-|71 |Draft: Resolve "Small UI Fixes"                                              |0h 57m |0h 00m        |
+|71 |Resolve "Small UI Fixes"                                                     |0h 57m |0h 00m        |
 |70 |Improve Test Coverage                                                        |2h 00m |0h 00m        |
 |69 |Draft: Resolve "Small UI Fixes"                                              |0h 00m |0h 00m        |
 |68 |Routing service deployment                                                   |1h 00m |0h 00m        |
