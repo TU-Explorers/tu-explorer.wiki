@@ -17,18 +17,18 @@
 |2025-02|11h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
 |2025-03|28h 30m                  |2h 15m                            |13h 45m                 |21h 55m                    |22h 30m                   |13h 10m                 |
 |2025-04|9h 45m                   |8h 30m                            |16h 25m                 |29h 05m                    |20h 50m                   |21h 10m                 |
-|2025-05|7h 52m                   |19h 00m                           |14h 25m                 |13h 50m                    |14h 00m                   |7h 30m                  |
+|2025-05|13h 22m                  |25h 00m                           |14h 25m                 |18h 50m                    |19h 30m                   |7h 30m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 751h 22m
+* **total spent**: 773h 22m
 
-* **Josef Rabmer @11911128**: 123h 47m
-* **Alexander Stromberger @11915290**: 124h 25m
+* **Josef Rabmer @11911128**: 129h 17m
+* **Alexander Stromberger @11915290**: 130h 25m
 * **Alex Ploner @12024704**: 120h 00m
-* **Leonhard Ender @12027408**: 124h 10m
-* **Marko Vranjes @12402384**: 129h 50m
+* **Leonhard Ender @12027408**: 129h 10m
+* **Marko Vranjes @12402384**: 135h 20m
 * **Ilija Kulic @12433704**: 129h 10m
 
 ### ISSUES
@@ -137,7 +137,7 @@
 |7  |Document Testing Strategy                                      |1h 30m |0h 00m        |
 |6  |Information Slider Prototype                                   |0h 00m |0h 00m        |
 |5  |Floor Change UI Prototype                                      |0h 00m |0h 00m        |
-|4  |Internal Meetings                                              |82h 40m|0h 00m        |
+|4  |Internal Meetings                                              |98h 40m|0h 00m        |
 |3  |Management Reviews (MR)                                        |12h 00m|0h 00m        |
 |2  |Project Proposal                                               |56h 15m|0h 00m        |
 |1  |Weekly Standups (Jour Fixe)                                    |32h 40m|0h 00m        |
@@ -227,6 +227,10 @@
 
 |user                           |date                   |type         |iid|time    |
 |---                            |---                    |---          |---|---     |
+|Alexander Stromberger @11915290|2025-01-30 20:24:39.506|Issue        |4  |6h 00m  |
+|Leonhard Ender @12027408       |2025-01-30 20:24:11.899|Issue        |4  |5h 00m  |
+|Marko Vranjes @12402384        |2025-01-30 20:24:11.779|Issue        |4  |5h 30m  |
+|Josef Rabmer @11911128         |2025-01-30 20:24:07.865|Issue        |4  |5h 30m  |
 |Alex Ploner @12024704          |2025-01-30 17:48:11.471|Issue        |83 |2h 00m  |
 |Ilija Kulic @12433704          |2025-01-30 17:28:15.678|Merge Request|62 |2h 00m  |
 |Alex Ploner @12024704          |2025-01-30 16:36:35.603|Issue        |81 |1h 00m  |
