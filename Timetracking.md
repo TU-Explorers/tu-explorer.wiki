@@ -17,130 +17,130 @@
 |2025-02|11h 50m                  |36h 30m                           |16h 45m                 |8h 00m                     |15h 45m                   |8h 00m                  |
 |2025-03|28h 30m                  |2h 15m                            |13h 45m                 |21h 55m                    |22h 30m                   |13h 10m                 |
 |2025-04|9h 45m                   |8h 30m                            |16h 25m                 |29h 05m                    |20h 50m                   |21h 10m                 |
-|2025-05|13h 22m                  |25h 00m                           |14h 25m                 |18h 50m                    |19h 30m                   |7h 30m                  |
+|2025-05|13h 22m                  |25h 00m                           |20h 25m                 |18h 50m                    |19h 30m                   |7h 30m                  |
 
 ### TIME STATS
 
 * **total estimate**: 0h 00m
-* **total spent**: 773h 22m
+* **total spent**: 779h 22m
 
 * **Josef Rabmer @11911128**: 129h 17m
 * **Alexander Stromberger @11915290**: 130h 25m
-* **Alex Ploner @12024704**: 120h 00m
+* **Alex Ploner @12024704**: 126h 00m
 * **Leonhard Ender @12027408**: 129h 10m
 * **Marko Vranjes @12402384**: 135h 20m
 * **Ilija Kulic @12433704**: 129h 10m
 
 ### ISSUES
 
-|iid|title                                                          |spent  |total estimate|
-|---|---                                                            |---    |---           |
-|110|Navigate from explore page takes you to the wrong rooms        |0h 00m |0h 00m        |
-|109|Small UI Fixes                                                 |3h 00m |0h 00m        |
-|108|Show person card                                               |6h 00m |0h 00m        |
-|107|Generate Code Coverage report in Pipeline                      |2h 00m |0h 00m        |
-|106|Fix htu events location and tuwien events defualt picture      |0h 20m |0h 00m        |
-|105|Increase importer pod memory limit                             |0h 00m |0h 00m        |
-|104|GUT data import does not work on k8s                           |0h 30m |0h 00m        |
-|103|fix routing service cors issues                                |1h 00m |0h 00m        |
-|102|Import does not succed for events in k8s cluster               |0h 00m |0h 00m        |
-|101|Support for Share API                                          |0h 30m |0h 00m        |
-|100|Fetch events for explore page                                  |11h 00m|0h 00m        |
-|99 |Some rooms don't have building id                              |0h 00m |0h 00m        |
-|98 |Page refresh on room info windows close                        |1h 00m |0h 00m        |
-|97 |Backup Google Cloud Deployment                                 |0h 00m |0h 00m        |
-|96 |Investigate Mobile experience                                  |2h 00m |0h 00m        |
-|95 |Clicking on a room shifts too far up                           |0h 00m |0h 00m        |
-|94 |Add key presses to search bar                                  |4h 20m |0h 00m        |
-|93 |Set correct browser favicon                                    |0h 00m |0h 00m        |
-|92 |Explore page design fix                                        |0h 30m |0h 00m        |
-|91 |Explore page design fix                                        |0h 00m |0h 00m        |
-|90 |IOS Zooming when clicking on search bar issue                  |0h 00m |0h 00m        |
-|89 |disable map rotation                                           |1h 00m |0h 00m        |
-|88 |Improve Share Link                                             |0h 00m |0h 00m        |
-|87 |Room Info Pictures                                             |0h 00m |0h 00m        |
-|86 |Room Info Window UI Rework                                     |4h 50m |0h 00m        |
-|85 |Activate Links in Room Info Window                             |0h 00m |0h 00m        |
-|84 |Import room schedule                                           |2h 00m |0h 00m        |
-|83 |Test Coverage Frontend                                         |9h 00m |0h 00m        |
-|82 |Test Coverage Backend                                          |0h 00m |0h 00m        |
-|81 |Create and specify manual test cases                           |5h 00m |0h 00m        |
-|80 |Missing Floors                                                 |0h 15m |0h 00m        |
-|79 |Path Tracing Arsenal and Atomic Institute                      |4h 00m |0h 00m        |
-|78 |Some rooms do not have a boundary                              |5h 25m |0h 00m        |
-|77 |Fix search issues with Buildings and Wings                     |3h 00m |0h 00m        |
-|76 |Employees with no Office assigned to Wall Cavity               |2h 35m |0h 00m        |
-|75 |Frontend does not work with environment variables              |3h 00m |0h 00m        |
-|74 |Importer fails to merge objects - fix backed importing config  |1h 15m |0h 00m        |
-|73 |Fix python library version in importer service                 |0h 00m |0h 00m        |
-|72 |Room Info Window: Fix Display Building Name and Wing           |0h 00m |0h 00m        |
-|71 |Search for room by lecture                                     |8h 40m |0h 00m        |
-|70 |TUW Veranstaltungskalender Import                              |11h 15m|0h 00m        |
-|69 |Routing UI                                                     |27h 00m|0h 00m        |
-|68 |Room Info Window: Display room schedule                        |6h 00m |0h 00m        |
-|67 |Room Share Link                                                |9h 00m |0h 00m        |
-|66 |Indoor Routing Analysis                                        |24h 00m|0h 00m        |
-|65 |Personal Calender Integration                                  |3h 30m |0h 00m        |
-|64 |Person Search Frontend                                         |6h 15m |0h 00m        |
-|63 |Personal TISS Calendar Backend                                 |10h 00m|0h 00m        |
-|62 |Search Result Wrong Floor                                      |0h 00m |0h 00m        |
-|61 |Define k8s Cron Job for Importer                               |0h 00m |0h 00m        |
-|60 |Fetch Wing and Building Geoobject for Room Info Window + People|0h 00m |0h 00m        |
-|59 |Try to get ES Service running in pipeline                      |0h 45m |0h 00m        |
-|58 |Room Info Window: Add room schedule link                       |0h 00m |0h 00m        |
-|57 |Mensa Importer                                                 |20h 00m|0h 00m        |
-|56 |Fix eventual k8s deployment issues                             |7h 00m |0h 00m        |
-|55 |Indexing error in searchService.upsertGeoObjects(geoObjects);  |0h 00m |0h 00m        |
-|54 |Verify backend against spec and propose spec additions         |2h 00m |0h 00m        |
-|53 |Backend: Explore Page                                          |10h 00m|0h 00m        |
-|52 |Fix Search Issues and tune search                              |1h 30m |0h 00m        |
-|51 |Action when search result clicked                              |4h 00m |0h 00m        |
-|50 |Make ES index creation idempotent                              |0h 50m |0h 00m        |
-|49 |API Spec: Fix GeoObject Type                                   |4h 00m |0h 00m        |
-|48 |MR2 Presentation                                               |2h 45m |0h 00m        |
-|47 |Burn-Down Chart                                                |1h 30m |0h 00m        |
-|46 |Integrate all components                                       |12h 00m|0h 00m        |
-|45 |HTU Event Import                                               |6h 30m |0h 00m        |
-|44 |Frontend: Explore Page                                         |42h 00m|0h 00m        |
-|43 |Extended Search Functionality                                  |12h 00m|0h 00m        |
-|42 |Importer service person data                                   |0h 00m |0h 00m        |
-|41 |frontend test issues                                           |3h 30m |0h 00m        |
-|40 |UI Redesign                                                    |4h 00m |0h 00m        |
-|39 |pipeline fix backend dependencies                              |2h 00m |0h 00m        |
-|38 |Add fifth pod to k8s deployment                                |0h 15m |0h 00m        |
-|37 |Backend GeoObject Query Floor Parameter                        |2h 00m |0h 00m        |
-|36 |Naming Conventions                                             |0h 10m |0h 00m        |
-|31 |Integration Test Setup for Importer                            |0h 30m |0h 00m        |
-|30 |Multi-Stage Dockerfile - frontend                              |0h 30m |0h 00m        |
-|29 |Wiki Logs for Meetings                                         |0h 40m |0h 00m        |
-|28 |wiki: add ant design to tech stack docs                        |0h 00m |0h 00m        |
-|27 |Importer: Datasources TISS + GeoServer for room data           |1h 00m |0h 00m        |
-|26 |Frontend Better Map Integration                                |7h 00m |0h 00m        |
-|25 |Multi-Stage Docker File - backend                              |0h 30m |0h 00m        |
-|24 |Room Info Window                                               |14h 00m|0h 00m        |
-|23 |Frontend Search                                                |9h 00m |0h 00m        |
-|22 |Elasticsearch Setup                                            |3h 00m |0h 00m        |
-|21 |Backend: Implement API spec (scope GeoObjects and Importer)    |18h 00m|0h 00m        |
-|20 |CI/CD Pipeline                                                 |5h 00m |0h 00m        |
-|19 |Kubernetes Deployment                                          |7h 00m |0h 00m        |
-|18 |Docker Compose                                                 |3h 00m |0h 00m        |
-|17 |Advanced Mockups                                               |2h 00m |0h 00m        |
-|16 |Importer Setup                                                 |2h 00m |0h 00m        |
-|15 |Backend: API Specification                                     |4h 30m |0h 00m        |
-|14 |Backend Setup                                                  |2h 30m |0h 00m        |
-|13 |Frontend Setup                                                 |4h 00m |0h 00m        |
-|12 |TU Wien Veranstaltungskalender Analysis                        |1h 30m |0h 00m        |
-|11 |Project Contract                                               |26h 00m|0h 00m        |
-|10 |Web App Mockups                                                |1h 30m |0h 00m        |
-|9  |Project Management (SCRUM) Guidelines                          |1h 30m |0h 00m        |
-|8  |Wiki/Documentation Setup                                       |3h 00m |0h 00m        |
-|7  |Document Testing Strategy                                      |1h 30m |0h 00m        |
-|6  |Information Slider Prototype                                   |0h 00m |0h 00m        |
-|5  |Floor Change UI Prototype                                      |0h 00m |0h 00m        |
-|4  |Internal Meetings                                              |98h 40m|0h 00m        |
-|3  |Management Reviews (MR)                                        |12h 00m|0h 00m        |
-|2  |Project Proposal                                               |56h 15m|0h 00m        |
-|1  |Weekly Standups (Jour Fixe)                                    |32h 40m|0h 00m        |
+|iid|title                                                          |spent   |total estimate|
+|---|---                                                            |---     |---           |
+|110|Navigate from explore page takes you to the wrong rooms        |0h 00m  |0h 00m        |
+|109|Small UI Fixes                                                 |3h 00m  |0h 00m        |
+|108|Show person card                                               |6h 00m  |0h 00m        |
+|107|Generate Code Coverage report in Pipeline                      |2h 00m  |0h 00m        |
+|106|Fix htu events location and tuwien events defualt picture      |0h 20m  |0h 00m        |
+|105|Increase importer pod memory limit                             |0h 00m  |0h 00m        |
+|104|GUT data import does not work on k8s                           |0h 30m  |0h 00m        |
+|103|fix routing service cors issues                                |1h 00m  |0h 00m        |
+|102|Import does not succed for events in k8s cluster               |0h 00m  |0h 00m        |
+|101|Support for Share API                                          |0h 30m  |0h 00m        |
+|100|Fetch events for explore page                                  |11h 00m |0h 00m        |
+|99 |Some rooms don't have building id                              |0h 00m  |0h 00m        |
+|98 |Page refresh on room info windows close                        |1h 00m  |0h 00m        |
+|97 |Backup Google Cloud Deployment                                 |0h 00m  |0h 00m        |
+|96 |Investigate Mobile experience                                  |2h 00m  |0h 00m        |
+|95 |Clicking on a room shifts too far up                           |0h 00m  |0h 00m        |
+|94 |Add key presses to search bar                                  |4h 20m  |0h 00m        |
+|93 |Set correct browser favicon                                    |0h 00m  |0h 00m        |
+|92 |Explore page design fix                                        |0h 30m  |0h 00m        |
+|91 |Explore page design fix                                        |0h 00m  |0h 00m        |
+|90 |IOS Zooming when clicking on search bar issue                  |0h 00m  |0h 00m        |
+|89 |disable map rotation                                           |1h 00m  |0h 00m        |
+|88 |Improve Share Link                                             |0h 00m  |0h 00m        |
+|87 |Room Info Pictures                                             |0h 00m  |0h 00m        |
+|86 |Room Info Window UI Rework                                     |4h 50m  |0h 00m        |
+|85 |Activate Links in Room Info Window                             |0h 00m  |0h 00m        |
+|84 |Import room schedule                                           |2h 00m  |0h 00m        |
+|83 |Test Coverage Frontend                                         |9h 00m  |0h 00m        |
+|82 |Test Coverage Backend                                          |0h 00m  |0h 00m        |
+|81 |Create and specify manual test cases                           |5h 00m  |0h 00m        |
+|80 |Missing Floors                                                 |0h 15m  |0h 00m        |
+|79 |Path Tracing Arsenal and Atomic Institute                      |4h 00m  |0h 00m        |
+|78 |Some rooms do not have a boundary                              |5h 25m  |0h 00m        |
+|77 |Fix search issues with Buildings and Wings                     |3h 00m  |0h 00m        |
+|76 |Employees with no Office assigned to Wall Cavity               |2h 35m  |0h 00m        |
+|75 |Frontend does not work with environment variables              |3h 00m  |0h 00m        |
+|74 |Importer fails to merge objects - fix backed importing config  |1h 15m  |0h 00m        |
+|73 |Fix python library version in importer service                 |0h 00m  |0h 00m        |
+|72 |Room Info Window: Fix Display Building Name and Wing           |0h 00m  |0h 00m        |
+|71 |Search for room by lecture                                     |8h 40m  |0h 00m        |
+|70 |TUW Veranstaltungskalender Import                              |11h 15m |0h 00m        |
+|69 |Routing UI                                                     |27h 00m |0h 00m        |
+|68 |Room Info Window: Display room schedule                        |6h 00m  |0h 00m        |
+|67 |Room Share Link                                                |9h 00m  |0h 00m        |
+|66 |Indoor Routing Analysis                                        |24h 00m |0h 00m        |
+|65 |Personal Calender Integration                                  |3h 30m  |0h 00m        |
+|64 |Person Search Frontend                                         |6h 15m  |0h 00m        |
+|63 |Personal TISS Calendar Backend                                 |10h 00m |0h 00m        |
+|62 |Search Result Wrong Floor                                      |0h 00m  |0h 00m        |
+|61 |Define k8s Cron Job for Importer                               |0h 00m  |0h 00m        |
+|60 |Fetch Wing and Building Geoobject for Room Info Window + People|0h 00m  |0h 00m        |
+|59 |Try to get ES Service running in pipeline                      |0h 45m  |0h 00m        |
+|58 |Room Info Window: Add room schedule link                       |0h 00m  |0h 00m        |
+|57 |Mensa Importer                                                 |20h 00m |0h 00m        |
+|56 |Fix eventual k8s deployment issues                             |7h 00m  |0h 00m        |
+|55 |Indexing error in searchService.upsertGeoObjects(geoObjects);  |0h 00m  |0h 00m        |
+|54 |Verify backend against spec and propose spec additions         |2h 00m  |0h 00m        |
+|53 |Backend: Explore Page                                          |10h 00m |0h 00m        |
+|52 |Fix Search Issues and tune search                              |1h 30m  |0h 00m        |
+|51 |Action when search result clicked                              |4h 00m  |0h 00m        |
+|50 |Make ES index creation idempotent                              |0h 50m  |0h 00m        |
+|49 |API Spec: Fix GeoObject Type                                   |4h 00m  |0h 00m        |
+|48 |MR2 Presentation                                               |2h 45m  |0h 00m        |
+|47 |Burn-Down Chart                                                |1h 30m  |0h 00m        |
+|46 |Integrate all components                                       |12h 00m |0h 00m        |
+|45 |HTU Event Import                                               |6h 30m  |0h 00m        |
+|44 |Frontend: Explore Page                                         |42h 00m |0h 00m        |
+|43 |Extended Search Functionality                                  |12h 00m |0h 00m        |
+|42 |Importer service person data                                   |0h 00m  |0h 00m        |
+|41 |frontend test issues                                           |3h 30m  |0h 00m        |
+|40 |UI Redesign                                                    |4h 00m  |0h 00m        |
+|39 |pipeline fix backend dependencies                              |2h 00m  |0h 00m        |
+|38 |Add fifth pod to k8s deployment                                |0h 15m  |0h 00m        |
+|37 |Backend GeoObject Query Floor Parameter                        |2h 00m  |0h 00m        |
+|36 |Naming Conventions                                             |0h 10m  |0h 00m        |
+|31 |Integration Test Setup for Importer                            |0h 30m  |0h 00m        |
+|30 |Multi-Stage Dockerfile - frontend                              |0h 30m  |0h 00m        |
+|29 |Wiki Logs for Meetings                                         |0h 40m  |0h 00m        |
+|28 |wiki: add ant design to tech stack docs                        |0h 00m  |0h 00m        |
+|27 |Importer: Datasources TISS + GeoServer for room data           |1h 00m  |0h 00m        |
+|26 |Frontend Better Map Integration                                |7h 00m  |0h 00m        |
+|25 |Multi-Stage Docker File - backend                              |0h 30m  |0h 00m        |
+|24 |Room Info Window                                               |14h 00m |0h 00m        |
+|23 |Frontend Search                                                |9h 00m  |0h 00m        |
+|22 |Elasticsearch Setup                                            |3h 00m  |0h 00m        |
+|21 |Backend: Implement API spec (scope GeoObjects and Importer)    |18h 00m |0h 00m        |
+|20 |CI/CD Pipeline                                                 |5h 00m  |0h 00m        |
+|19 |Kubernetes Deployment                                          |7h 00m  |0h 00m        |
+|18 |Docker Compose                                                 |3h 00m  |0h 00m        |
+|17 |Advanced Mockups                                               |2h 00m  |0h 00m        |
+|16 |Importer Setup                                                 |2h 00m  |0h 00m        |
+|15 |Backend: API Specification                                     |4h 30m  |0h 00m        |
+|14 |Backend Setup                                                  |2h 30m  |0h 00m        |
+|13 |Frontend Setup                                                 |4h 00m  |0h 00m        |
+|12 |TU Wien Veranstaltungskalender Analysis                        |1h 30m  |0h 00m        |
+|11 |Project Contract                                               |26h 00m |0h 00m        |
+|10 |Web App Mockups                                                |1h 30m  |0h 00m        |
+|9  |Project Management (SCRUM) Guidelines                          |1h 30m  |0h 00m        |
+|8  |Wiki/Documentation Setup                                       |3h 00m  |0h 00m        |
+|7  |Document Testing Strategy                                      |1h 30m  |0h 00m        |
+|6  |Information Slider Prototype                                   |0h 00m  |0h 00m        |
+|5  |Floor Change UI Prototype                                      |0h 00m  |0h 00m        |
+|4  |Internal Meetings                                              |104h 40m|0h 00m        |
+|3  |Management Reviews (MR)                                        |12h 00m |0h 00m        |
+|2  |Project Proposal                                               |56h 15m |0h 00m        |
+|1  |Weekly Standups (Jour Fixe)                                    |32h 40m |0h 00m        |
 
 ### MERGE REQUESTS
 
@@ -227,6 +227,7 @@
 
 |user                           |date                   |type         |iid|time    |
 |---                            |---                    |---          |---|---     |
+|Alex Ploner @12024704          |2025-01-30 20:25:14.146|Issue        |4  |6h 00m  |
 |Alexander Stromberger @11915290|2025-01-30 20:24:39.506|Issue        |4  |6h 00m  |
 |Leonhard Ender @12027408       |2025-01-30 20:24:11.899|Issue        |4  |5h 00m  |
 |Marko Vranjes @12402384        |2025-01-30 20:24:11.779|Issue        |4  |5h 30m  |
